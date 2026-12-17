@@ -748,108 +748,204 @@
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
       "permissible_values": [
         {
-          "text": "US: New York",
-          "meaning": "GAZ:00002514"
+          "text": "Italy",
+          "meaning": "GAZ:00002650"
         },
         {
-          "text": "US: California",
-          "meaning": "GAZ:00002461"
+          "text": "Sierra Leone",
+          "meaning": "GAZ:00000914"
         },
         {
-          "text": "US: Connecticut",
-          "meaning": "GAZ:00002591"
+          "text": "United Kingdom",
+          "meaning": "GAZ:00002637"
         },
         {
-          "text": "US: Georgia",
-          "meaning": "GAZ:00002611"
+          "text": "Russia",
+          "meaning": "GAZ:00002721"
         },
         {
-          "text": "US: Texas",
-          "meaning": "GAZ:00002580"
-        },
-        {
-          "text": "Canada",
-          "meaning": "GAZ:00002560"
-        },
-        {
-          "text": "Nicaragua",
-          "meaning": "GAZ:00002978"
-        },
-        {
-          "text": "US: Maryland",
-          "meaning": "GAZ:00002519"
-        },
-        {
-          "text": "US: Minnesota",
-          "meaning": "GAZ:00002539"
-        },
-        {
-          "text": "United States of America",
-          "meaning": "GAZ:00002459"
-        },
-        {
-          "text": "Uganda",
-          "meaning": "GAZ:00001102"
-        },
-        {
-          "text": "China",
-          "meaning": "GAZ:00002845"
+          "text": "Germany",
+          "meaning": "GAZ:00002646"
         },
         {
           "text": "England",
           "meaning": "GAZ:00002641"
         },
         {
+          "text": "Southwest Asia",
+          "meaning": "GAZ:00002464"
+        },
+        {
+          "text": "Mali",
+          "meaning": "GAZ:00000584"
+        },
+        {
           "text": "India",
           "meaning": "GAZ:00002839"
         },
         {
-          "text": "US: Massachusetts",
-          "meaning": "GAZ:00002537"
+          "text": "West Africa",
+          "meaning": "GAZ:00000554"
         },
         {
-          "text": "US: Colorado",
-          "meaning": "GAZ:00006254"
+          "text": "Austria",
+          "meaning": "GAZ:00002942"
         },
         {
-          "text": "Gambia",
-          "meaning": "GAZ:00000907"
+          "text": "Chile",
+          "meaning": "GAZ:00002825"
         },
         {
-          "text": "Papua New Guinea",
-          "meaning": "GAZ:00003922"
+          "text": "China",
+          "meaning": "GAZ:00002845"
         },
         {
-          "text": "Metropolitan France",
-          "meaning": "GAZ:00003940"
+          "text": "Africa",
+          "meaning": "GAZ:00000457"
         },
         {
-          "text": "Sri Lanka",
-          "meaning": "GAZ:00003924"
-        },
-        {
-          "text": "Switzerland",
-          "meaning": "GAZ:00002941"
-        },
-        {
-          "text": "US: Washington",
-          "meaning": "GAZ:00002553"
-        },
-        {
-          "text": "geographic location",
-          "meaning": "GAZ:00000448"
+          "text": "South America",
+          "meaning": "GAZ:00000459"
         },
         {
           "text": "Colombia",
           "meaning": "GAZ:00002929"
         },
         {
-          "text": "US: Florida",
-          "meaning": "GAZ:00002888"
+          "text": "contiguous United States of America",
+          "meaning": "GAZ:00003937"
         },
         {
-          "text": "US: Kansas",
-          "meaning": "GAZ:00004435"
+          "text": "South Africa",
+          "meaning": "GAZ:00000553"
+        },
+        {
+          "text": "Mexico",
+          "meaning": "GAZ:00002852"
+        },
+        {
+          "text": "Sweden",
+          "meaning": "GAZ:00002729"
+        },
+        {
+          "text": "Cambodia",
+          "meaning": "GAZ:00006888"
+        },
+        {
+          "text": "Democratic Republic of the Congo",
+          "meaning": "GAZ:00001086"
+        },
+        {
+          "text": "Guinea",
+          "meaning": "GAZ:00000909"
+        },
+        {
+          "text": "Kenya",
+          "meaning": "GAZ:00001101"
+        },
+        {
+          "text": "Tanzania",
+          "meaning": "GAZ:00001103"
+        },
+        {
+          "text": "Viet Nam",
+          "meaning": "GAZ:00003756"
+        },
+        {
+          "text": "Malawi",
+          "meaning": "GAZ:00001105"
+        },
+        {
+          "text": "Gabon",
+          "meaning": "GAZ:00001092"
+        },
+        {
+          "text": "Angola",
+          "meaning": "GAZ:00001095"
+        },
+        {
+          "text": "Brazil",
+          "meaning": "GAZ:00002828"
+        },
+        {
+          "text": "Australia",
+          "meaning": "GAZ:00000463"
+        },
+        {
+          "text": "Turkey",
+          "meaning": "GAZ:00000558"
+        },
+        {
+          "text": "Venezuela",
+          "meaning": "GAZ:00002931"
+        },
+        {
+          "text": "Singapore",
+          "meaning": "GAZ:00003923"
+        },
+        {
+          "text": "Nigeria",
+          "meaning": "GAZ:00000912"
+        },
+        {
+          "text": "Japan",
+          "meaning": "GAZ:00002747"
+        },
+        {
+          "text": "Haiti",
+          "meaning": "GAZ:00003953"
+        },
+        {
+          "text": "Uganda",
+          "meaning": "GAZ:00001102"
+        },
+        {
+          "text": "Indonesia",
+          "meaning": "GAZ:00003727"
+        },
+        {
+          "text": "Nicaragua",
+          "meaning": "GAZ:00002978"
+        },
+        {
+          "text": "The Netherlands",
+          "meaning": "GAZ:00002946"
+        },
+        {
+          "text": "Czech Republic",
+          "meaning": "GAZ:00002954"
+        },
+        {
+          "text": "Republic of Congo",
+          "meaning": "GAZ:00001088"
+        },
+        {
+          "text": "Switzerland",
+          "meaning": "GAZ:00002941"
+        },
+        {
+          "text": "Saudi Arabia",
+          "meaning": "GAZ:00005279"
+        },
+        {
+          "text": "Europe",
+          "meaning": "GAZ:00000464"
+        },
+        {
+          "text": "Israel",
+          "meaning": "GAZ:00002476"
+        },
+        {
+          "text": "Thailand",
+          "meaning": "GAZ:00003744"
+        },
+        {
+          "text": "South Korea",
+          "meaning": "GAZ:00002802"
+        },
+        {
+          "text": "Poland",
+          "meaning": "GAZ:00002939"
         }
       ]
     },
@@ -17954,9 +18050,9 @@
   ],
   "metamodel_version": "1.7.0",
   "source_file": "ak_schema.yaml",
-  "source_file_date": "2026-12-17T15:07:11",
-  "source_file_size": 237976,
-  "generation_date": "2026-12-17T15:07:12",
+  "source_file_date": "2026-12-17T15:24:31",
+  "source_file_size": 239516,
+  "generation_date": "2026-12-17T15:24:32",
   "@type": "SchemaDefinition",
   "@context": [
     "project/jsonld/ak_schema.context.jsonld",

@@ -551,84 +551,156 @@ enums:
     name: GeolocationOntology
     from_schema: https://github.com/airr-knowledge/ak-schema
     permissible_values:
-      'US: New York':
-        text: 'US: New York'
-        meaning: GAZ:00002514
-      'US: California':
-        text: 'US: California'
-        meaning: GAZ:00002461
-      'US: Connecticut':
-        text: 'US: Connecticut'
-        meaning: GAZ:00002591
-      'US: Georgia':
-        text: 'US: Georgia'
-        meaning: GAZ:00002611
-      'US: Texas':
-        text: 'US: Texas'
-        meaning: GAZ:00002580
-      Canada:
-        text: Canada
-        meaning: GAZ:00002560
-      Nicaragua:
-        text: Nicaragua
-        meaning: GAZ:00002978
-      'US: Maryland':
-        text: 'US: Maryland'
-        meaning: GAZ:00002519
-      'US: Minnesota':
-        text: 'US: Minnesota'
-        meaning: GAZ:00002539
-      United States of America:
-        text: United States of America
-        meaning: GAZ:00002459
-      Uganda:
-        text: Uganda
-        meaning: GAZ:00001102
-      China:
-        text: China
-        meaning: GAZ:00002845
+      Italy:
+        text: Italy
+        meaning: GAZ:00002650
+      Sierra Leone:
+        text: Sierra Leone
+        meaning: GAZ:00000914
+      United Kingdom:
+        text: United Kingdom
+        meaning: GAZ:00002637
+      Russia:
+        text: Russia
+        meaning: GAZ:00002721
+      Germany:
+        text: Germany
+        meaning: GAZ:00002646
       England:
         text: England
         meaning: GAZ:00002641
+      Southwest Asia:
+        text: Southwest Asia
+        meaning: GAZ:00002464
+      Mali:
+        text: Mali
+        meaning: GAZ:00000584
       India:
         text: India
         meaning: GAZ:00002839
-      'US: Massachusetts':
-        text: 'US: Massachusetts'
-        meaning: GAZ:00002537
-      'US: Colorado':
-        text: 'US: Colorado'
-        meaning: GAZ:00006254
-      Gambia:
-        text: Gambia
-        meaning: GAZ:00000907
-      Papua New Guinea:
-        text: Papua New Guinea
-        meaning: GAZ:00003922
-      Metropolitan France:
-        text: Metropolitan France
-        meaning: GAZ:00003940
-      Sri Lanka:
-        text: Sri Lanka
-        meaning: GAZ:00003924
-      Switzerland:
-        text: Switzerland
-        meaning: GAZ:00002941
-      'US: Washington':
-        text: 'US: Washington'
-        meaning: GAZ:00002553
-      geographic location:
-        text: geographic location
-        meaning: GAZ:00000448
+      West Africa:
+        text: West Africa
+        meaning: GAZ:00000554
+      Austria:
+        text: Austria
+        meaning: GAZ:00002942
+      Chile:
+        text: Chile
+        meaning: GAZ:00002825
+      China:
+        text: China
+        meaning: GAZ:00002845
+      Africa:
+        text: Africa
+        meaning: GAZ:00000457
+      South America:
+        text: South America
+        meaning: GAZ:00000459
       Colombia:
         text: Colombia
         meaning: GAZ:00002929
-      'US: Florida':
-        text: 'US: Florida'
-        meaning: GAZ:00002888
-      'US: Kansas':
-        text: 'US: Kansas'
-        meaning: GAZ:00004435
+      contiguous United States of America:
+        text: contiguous United States of America
+        meaning: GAZ:00003937
+      South Africa:
+        text: South Africa
+        meaning: GAZ:00000553
+      Mexico:
+        text: Mexico
+        meaning: GAZ:00002852
+      Sweden:
+        text: Sweden
+        meaning: GAZ:00002729
+      Cambodia:
+        text: Cambodia
+        meaning: GAZ:00006888
+      Democratic Republic of the Congo:
+        text: Democratic Republic of the Congo
+        meaning: GAZ:00001086
+      Guinea:
+        text: Guinea
+        meaning: GAZ:00000909
+      Kenya:
+        text: Kenya
+        meaning: GAZ:00001101
+      Tanzania:
+        text: Tanzania
+        meaning: GAZ:00001103
+      Viet Nam:
+        text: Viet Nam
+        meaning: GAZ:00003756
+      Malawi:
+        text: Malawi
+        meaning: GAZ:00001105
+      Gabon:
+        text: Gabon
+        meaning: GAZ:00001092
+      Angola:
+        text: Angola
+        meaning: GAZ:00001095
+      Brazil:
+        text: Brazil
+        meaning: GAZ:00002828
+      Australia:
+        text: Australia
+        meaning: GAZ:00000463
+      Turkey:
+        text: Turkey
+        meaning: GAZ:00000558
+      Venezuela:
+        text: Venezuela
+        meaning: GAZ:00002931
+      Singapore:
+        text: Singapore
+        meaning: GAZ:00003923
+      Nigeria:
+        text: Nigeria
+        meaning: GAZ:00000912
+      Japan:
+        text: Japan
+        meaning: GAZ:00002747
+      Haiti:
+        text: Haiti
+        meaning: GAZ:00003953
+      Uganda:
+        text: Uganda
+        meaning: GAZ:00001102
+      Indonesia:
+        text: Indonesia
+        meaning: GAZ:00003727
+      Nicaragua:
+        text: Nicaragua
+        meaning: GAZ:00002978
+      The Netherlands:
+        text: The Netherlands
+        meaning: GAZ:00002946
+      Czech Republic:
+        text: Czech Republic
+        meaning: GAZ:00002954
+      Republic of Congo:
+        text: Republic of Congo
+        meaning: GAZ:00001088
+      Switzerland:
+        text: Switzerland
+        meaning: GAZ:00002941
+      Saudi Arabia:
+        text: Saudi Arabia
+        meaning: GAZ:00005279
+      Europe:
+        text: Europe
+        meaning: GAZ:00000464
+      Israel:
+        text: Israel
+        meaning: GAZ:00002476
+      Thailand:
+        text: Thailand
+        meaning: GAZ:00003744
+      South Korea:
+        text: South Korea
+        meaning: GAZ:00002802
+      Poland:
+        text: Poland
+        meaning: GAZ:00002939
   StrainEnum:
     name: StrainEnum
     from_schema: https://github.com/airr-knowledge/ak-schema

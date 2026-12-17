@@ -1,5 +1,5 @@
 # Auto generated from ak_schema.yaml by pythongen.py version: 0.0.1
-# Generation date: 2026-12-17T15:07:13
+# Generation date: 2026-12-17T15:24:33
 # Schema: ak-schema
 #
 # id: https://github.com/airr-knowledge/ak-schema
@@ -7126,33 +7126,114 @@ class EthnicityOntology(EnumDefinitionImpl):
 
 class GeolocationOntology(EnumDefinitionImpl):
 
-    Canada = PermissibleValue(
-        text="Canada",
-        meaning=GAZ["00002560"])
-    Nicaragua = PermissibleValue(
-        text="Nicaragua",
-        meaning=GAZ["00002978"])
-    Uganda = PermissibleValue(
-        text="Uganda",
-        meaning=GAZ["00001102"])
-    China = PermissibleValue(
-        text="China",
-        meaning=GAZ["00002845"])
+    Italy = PermissibleValue(
+        text="Italy",
+        meaning=GAZ["00002650"])
+    Russia = PermissibleValue(
+        text="Russia",
+        meaning=GAZ["00002721"])
+    Germany = PermissibleValue(
+        text="Germany",
+        meaning=GAZ["00002646"])
     England = PermissibleValue(
         text="England",
         meaning=GAZ["00002641"])
+    Mali = PermissibleValue(
+        text="Mali",
+        meaning=GAZ["00000584"])
     India = PermissibleValue(
         text="India",
         meaning=GAZ["00002839"])
-    Gambia = PermissibleValue(
-        text="Gambia",
-        meaning=GAZ["00000907"])
-    Switzerland = PermissibleValue(
-        text="Switzerland",
-        meaning=GAZ["00002941"])
+    Austria = PermissibleValue(
+        text="Austria",
+        meaning=GAZ["00002942"])
+    Chile = PermissibleValue(
+        text="Chile",
+        meaning=GAZ["00002825"])
+    China = PermissibleValue(
+        text="China",
+        meaning=GAZ["00002845"])
+    Africa = PermissibleValue(
+        text="Africa",
+        meaning=GAZ["00000457"])
     Colombia = PermissibleValue(
         text="Colombia",
         meaning=GAZ["00002929"])
+    Mexico = PermissibleValue(
+        text="Mexico",
+        meaning=GAZ["00002852"])
+    Sweden = PermissibleValue(
+        text="Sweden",
+        meaning=GAZ["00002729"])
+    Cambodia = PermissibleValue(
+        text="Cambodia",
+        meaning=GAZ["00006888"])
+    Guinea = PermissibleValue(
+        text="Guinea",
+        meaning=GAZ["00000909"])
+    Kenya = PermissibleValue(
+        text="Kenya",
+        meaning=GAZ["00001101"])
+    Tanzania = PermissibleValue(
+        text="Tanzania",
+        meaning=GAZ["00001103"])
+    Malawi = PermissibleValue(
+        text="Malawi",
+        meaning=GAZ["00001105"])
+    Gabon = PermissibleValue(
+        text="Gabon",
+        meaning=GAZ["00001092"])
+    Angola = PermissibleValue(
+        text="Angola",
+        meaning=GAZ["00001095"])
+    Brazil = PermissibleValue(
+        text="Brazil",
+        meaning=GAZ["00002828"])
+    Australia = PermissibleValue(
+        text="Australia",
+        meaning=GAZ["00000463"])
+    Turkey = PermissibleValue(
+        text="Turkey",
+        meaning=GAZ["00000558"])
+    Venezuela = PermissibleValue(
+        text="Venezuela",
+        meaning=GAZ["00002931"])
+    Singapore = PermissibleValue(
+        text="Singapore",
+        meaning=GAZ["00003923"])
+    Nigeria = PermissibleValue(
+        text="Nigeria",
+        meaning=GAZ["00000912"])
+    Japan = PermissibleValue(
+        text="Japan",
+        meaning=GAZ["00002747"])
+    Haiti = PermissibleValue(
+        text="Haiti",
+        meaning=GAZ["00003953"])
+    Uganda = PermissibleValue(
+        text="Uganda",
+        meaning=GAZ["00001102"])
+    Indonesia = PermissibleValue(
+        text="Indonesia",
+        meaning=GAZ["00003727"])
+    Nicaragua = PermissibleValue(
+        text="Nicaragua",
+        meaning=GAZ["00002978"])
+    Switzerland = PermissibleValue(
+        text="Switzerland",
+        meaning=GAZ["00002941"])
+    Europe = PermissibleValue(
+        text="Europe",
+        meaning=GAZ["00000464"])
+    Israel = PermissibleValue(
+        text="Israel",
+        meaning=GAZ["00002476"])
+    Thailand = PermissibleValue(
+        text="Thailand",
+        meaning=GAZ["00003744"])
+    Poland = PermissibleValue(
+        text="Poland",
+        meaning=GAZ["00002939"])
 
     _defn = EnumDefinition(
         name="GeolocationOntology",
@@ -7160,74 +7241,62 @@ class GeolocationOntology(EnumDefinitionImpl):
 
     @classmethod
     def _addvals(cls):
-        setattr(cls, "US: New York",
+        setattr(cls, "Sierra Leone",
             PermissibleValue(
-                text="US: New York",
-                meaning=GAZ["00002514"]))
-        setattr(cls, "US: California",
+                text="Sierra Leone",
+                meaning=GAZ["00000914"]))
+        setattr(cls, "United Kingdom",
             PermissibleValue(
-                text="US: California",
-                meaning=GAZ["00002461"]))
-        setattr(cls, "US: Connecticut",
+                text="United Kingdom",
+                meaning=GAZ["00002637"]))
+        setattr(cls, "Southwest Asia",
             PermissibleValue(
-                text="US: Connecticut",
-                meaning=GAZ["00002591"]))
-        setattr(cls, "US: Georgia",
+                text="Southwest Asia",
+                meaning=GAZ["00002464"]))
+        setattr(cls, "West Africa",
             PermissibleValue(
-                text="US: Georgia",
-                meaning=GAZ["00002611"]))
-        setattr(cls, "US: Texas",
+                text="West Africa",
+                meaning=GAZ["00000554"]))
+        setattr(cls, "South America",
             PermissibleValue(
-                text="US: Texas",
-                meaning=GAZ["00002580"]))
-        setattr(cls, "US: Maryland",
+                text="South America",
+                meaning=GAZ["00000459"]))
+        setattr(cls, "contiguous United States of America",
             PermissibleValue(
-                text="US: Maryland",
-                meaning=GAZ["00002519"]))
-        setattr(cls, "US: Minnesota",
+                text="contiguous United States of America",
+                meaning=GAZ["00003937"]))
+        setattr(cls, "South Africa",
             PermissibleValue(
-                text="US: Minnesota",
-                meaning=GAZ["00002539"]))
-        setattr(cls, "United States of America",
+                text="South Africa",
+                meaning=GAZ["00000553"]))
+        setattr(cls, "Democratic Republic of the Congo",
             PermissibleValue(
-                text="United States of America",
-                meaning=GAZ["00002459"]))
-        setattr(cls, "US: Massachusetts",
+                text="Democratic Republic of the Congo",
+                meaning=GAZ["00001086"]))
+        setattr(cls, "Viet Nam",
             PermissibleValue(
-                text="US: Massachusetts",
-                meaning=GAZ["00002537"]))
-        setattr(cls, "US: Colorado",
+                text="Viet Nam",
+                meaning=GAZ["00003756"]))
+        setattr(cls, "The Netherlands",
             PermissibleValue(
-                text="US: Colorado",
-                meaning=GAZ["00006254"]))
-        setattr(cls, "Papua New Guinea",
+                text="The Netherlands",
+                meaning=GAZ["00002946"]))
+        setattr(cls, "Czech Republic",
             PermissibleValue(
-                text="Papua New Guinea",
-                meaning=GAZ["00003922"]))
-        setattr(cls, "Metropolitan France",
+                text="Czech Republic",
+                meaning=GAZ["00002954"]))
+        setattr(cls, "Republic of Congo",
             PermissibleValue(
-                text="Metropolitan France",
-                meaning=GAZ["00003940"]))
-        setattr(cls, "Sri Lanka",
+                text="Republic of Congo",
+                meaning=GAZ["00001088"]))
+        setattr(cls, "Saudi Arabia",
             PermissibleValue(
-                text="Sri Lanka",
-                meaning=GAZ["00003924"]))
-        setattr(cls, "US: Washington",
+                text="Saudi Arabia",
+                meaning=GAZ["00005279"]))
+        setattr(cls, "South Korea",
             PermissibleValue(
-                text="US: Washington",
-                meaning=GAZ["00002553"]))
-        setattr(cls, "geographic location",
-            PermissibleValue(
-                text="geographic location",
-                meaning=GAZ["00000448"]))
-        setattr(cls, "US: Florida",
-            PermissibleValue(
-                text="US: Florida",
-                meaning=GAZ["00002888"]))
-        setattr(cls, "US: Kansas",
-            PermissibleValue(
-                text="US: Kansas",
-                meaning=GAZ["00004435"]))
+                text="South Korea",
+                meaning=GAZ["00002802"]))
 
 class StrainEnum(EnumDefinitionImpl):
 

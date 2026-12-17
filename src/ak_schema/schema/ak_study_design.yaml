@@ -352,58 +352,106 @@ enums:
       White:
   GeolocationOntology:
     permissible_values:
-      "US: New York":
-        meaning: GAZ:00002514
-      "US: California":
-        meaning: GAZ:00002461
-      "US: Connecticut":
-        meaning: GAZ:00002591
-      "US: Georgia":
-        meaning: GAZ:00002611
-      "US: Texas":
-        meaning: GAZ:00002580
-      Canada:
-        meaning: GAZ:00002560
-      Nicaragua:
-        meaning: GAZ:00002978
-      "US: Maryland":
-        meaning: GAZ:00002519
-      "US: Minnesota":
-        meaning: GAZ:00002539
-      United States of America:
-        meaning: GAZ:00002459
-      Uganda:
-        meaning: GAZ:00001102
-      China:
-        meaning: GAZ:00002845
+      Italy:
+        meaning: GAZ:00002650
+      "Sierra Leone":
+        meaning: GAZ:00000914
+      "United Kingdom":
+        meaning: GAZ:00002637
+      Russia:
+        meaning: GAZ:00002721
+      Germany:
+        meaning: GAZ:00002646
       England:
         meaning: GAZ:00002641
+      "Southwest Asia":
+        meaning: GAZ:00002464
+      Mali:
+        meaning: GAZ:00000584
       India:
         meaning: GAZ:00002839
-      "US: Massachusetts":
-        meaning: GAZ:00002537
-      "US: Colorado":
-        meaning: GAZ:00006254
-      Gambia:
-        meaning: GAZ:00000907
-      Papua New Guinea:
-        meaning: GAZ:00003922
-      Metropolitan France:
-        meaning: GAZ:00003940
-      Sri Lanka:
-        meaning: GAZ:00003924
-      Switzerland:
-        meaning: GAZ:00002941
-      "US: Washington":
-        meaning: GAZ:00002553
-      geographic location:
-        meaning: GAZ:00000448
+      "West Africa":
+        meaning: GAZ:00000554
+      Austria:
+        meaning: GAZ:00002942
+      Chile:
+        meaning: GAZ:00002825
+      China:
+        meaning: GAZ:00002845
+      Africa:
+        meaning: GAZ:00000457
+      "South America":
+        meaning: GAZ:00000459
       Colombia:
         meaning: GAZ:00002929
-      "US: Florida":
-        meaning: GAZ:00002888
-      "US: Kansas":
-        meaning: GAZ:00004435
+      "contiguous United States of America":
+        meaning: GAZ:00003937
+      "South Africa":
+        meaning: GAZ:00000553
+      Mexico:
+        meaning: GAZ:00002852
+      Sweden:
+        meaning: GAZ:00002729
+      Cambodia:
+        meaning: GAZ:00006888
+      "Democratic Republic of the Congo":
+        meaning: GAZ:00001086
+      Guinea:
+        meaning: GAZ:00000909
+      Kenya:
+        meaning: GAZ:00001101
+      Tanzania:
+        meaning: GAZ:00001103
+      "Viet Nam":
+        meaning: GAZ:00003756
+      Malawi:
+        meaning: GAZ:00001105
+      Gabon:
+        meaning: GAZ:00001092
+      Angola:
+        meaning: GAZ:00001095
+      Brazil:
+        meaning: GAZ:00002828
+      Australia:
+        meaning: GAZ:00000463
+      Turkey:
+        meaning: GAZ:00000558
+      Venezuela:
+        meaning: GAZ:00002931
+      Singapore:
+        meaning: GAZ:00003923
+      Nigeria:
+        meaning: GAZ:00000912
+      Japan:
+        meaning: GAZ:00002747
+      Haiti:
+        meaning: GAZ:00003953
+      Uganda:
+        meaning: GAZ:00001102
+      Indonesia:
+        meaning: GAZ:00003727
+      Nicaragua:
+        meaning: GAZ:00002978
+      "The Netherlands":
+        meaning: GAZ:00002946
+      "Czech Republic":
+        meaning: GAZ:00002954
+      "Republic of Congo":
+        meaning: GAZ:00001088
+      Switzerland:
+        meaning: GAZ:00002941
+      "Saudi Arabia":
+        meaning: GAZ:00005279
+      Europe:
+        meaning: GAZ:00000464
+      Israel:
+        meaning: GAZ:00002476
+      Thailand:
+        meaning: GAZ:00003744
+      "South Korea":
+        meaning: GAZ:00002802
+      Poland:
+        meaning: GAZ:00002939
   StrainEnum:
     permissible_values:
       1D2beta:
