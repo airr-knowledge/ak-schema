@@ -1,5 +1,5 @@
 # Auto generated from ak_schema.yaml by pythongen.py version: 0.0.1
-# Generation date: 2026-12-17T12:27:57
+# Generation date: 2026-12-17T14:58:59
 # Schema: ak-schema
 #
 # id: https://github.com/airr-knowledge/ak-schema
@@ -65,8 +65,10 @@ version = None
 AKC = CurieNamespace('AKC', 'https://airr-knowledge.org/airrkb/api/v1/id/')
 APOLLO_SV = CurieNamespace('APOLLO_SV', 'http://purl.obolibrary.org/obo/APOLLO_SV_')
 BFO = CurieNamespace('BFO', 'http://purl.obolibrary.org/obo/BFO_')
+CHEBI = CurieNamespace('CHEBI', 'http://purl.obolibrary.org/obo/CHEBI_')
 CL = CurieNamespace('CL', 'http://purl.obolibrary.org/obo/CL_')
 DOID = CurieNamespace('DOID', 'http://purl.obolibrary.org/obo/DOID_')
+ECO = CurieNamespace('ECO', 'http://purl.obolibrary.org/obo/ECO_')
 EXO = CurieNamespace('EXO', 'http://purl.obolibrary.org/obo/EXO_')
 GAZ = CurieNamespace('GAZ', 'http://purl.obolibrary.org/obo/GAZ_')
 GO = CurieNamespace('GO', 'http://purl.obolibrary.org/obo/GO_')
@@ -77,6 +79,7 @@ IEDB_RECEPTOR = CurieNamespace('IEDB_RECEPTOR', 'http://www.iedb.org/receptor/')
 IEDB_REFERENCE = CurieNamespace('IEDB_REFERENCE', 'http://www.iedb.org/reference/')
 MRO = CurieNamespace('MRO', 'http://purl.obolibrary.org/obo/MRO_')
 NCBITAXON = CurieNamespace('NCBITAXON', 'http://purl.obolibrary.org/obo/NCBITaxon_')
+NCBI_PROTEIN = CurieNamespace('NCBI_PROTEIN', 'http://www.ncbi.nlm.nih.gov/protein/')
 NCIT = CurieNamespace('NCIT', 'http://purl.obolibrary.org/obo/NCIT_')
 OBI = CurieNamespace('OBI', 'http://purl.obolibrary.org/obo/OBI_')
 OGMS = CurieNamespace('OGMS', 'http://purl.obolibrary.org/obo/OGMS_')

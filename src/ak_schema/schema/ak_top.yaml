@@ -36,6 +36,9 @@ prefixes:
   VO: http://purl.obolibrary.org/obo/VO_
   ONTIE: https://ontology.iedb.org/ontology/ONTIE_
   UNIPROT: http://www.uniprot.org/uniprot/
+  NCBI_PROTEIN: http://www.ncbi.nlm.nih.gov/protein/
+  CHEBI: http://purl.obolibrary.org/obo/CHEBI_
+  ECO: http://purl.obolibrary.org/obo/ECO_
   IEDB_REFERENCE: http://www.iedb.org/reference/
   IEDB_EPITOPE: http://www.iedb.org/epitope/
   IEDB_ASSAY: http://www.iedb.org/assay/

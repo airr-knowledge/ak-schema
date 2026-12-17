@@ -117,6 +117,18 @@
       "prefix_reference": "http://www.uniprot.org/uniprot/"
     },
     {
+      "prefix_prefix": "NCBI_PROTEIN",
+      "prefix_reference": "http://www.ncbi.nlm.nih.gov/protein/"
+    },
+    {
+      "prefix_prefix": "CHEBI",
+      "prefix_reference": "http://purl.obolibrary.org/obo/CHEBI_"
+    },
+    {
+      "prefix_prefix": "ECO",
+      "prefix_reference": "http://purl.obolibrary.org/obo/ECO_"
+    },
+    {
       "prefix_prefix": "IEDB_REFERENCE",
       "prefix_reference": "http://www.iedb.org/reference/"
     },
@@ -17942,9 +17954,9 @@
   ],
   "metamodel_version": "1.7.0",
   "source_file": "ak_schema.yaml",
-  "source_file_date": "2026-12-17T12:27:54",
-  "source_file_size": 237689,
-  "generation_date": "2026-12-17T12:27:55",
+  "source_file_date": "2026-12-17T14:58:57",
+  "source_file_size": 237978,
+  "generation_date": "2026-12-17T14:58:58",
   "@type": "SchemaDefinition",
   "@context": [
     "project/jsonld/ak_schema.context.jsonld",

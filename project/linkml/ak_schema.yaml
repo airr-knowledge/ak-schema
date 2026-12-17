@@ -87,6 +87,15 @@ prefixes:
   UNIPROT:
     prefix_prefix: UNIPROT
     prefix_reference: http://www.uniprot.org/uniprot/
+  NCBI_PROTEIN:
+    prefix_prefix: NCBI_PROTEIN
+    prefix_reference: http://www.ncbi.nlm.nih.gov/protein/
+  CHEBI:
+    prefix_prefix: CHEBI
+    prefix_reference: http://purl.obolibrary.org/obo/CHEBI_
+  ECO:
+    prefix_prefix: ECO
+    prefix_reference: http://purl.obolibrary.org/obo/ECO_
   IEDB_REFERENCE:
     prefix_prefix: IEDB_REFERENCE
     prefix_reference: http://www.iedb.org/reference/
