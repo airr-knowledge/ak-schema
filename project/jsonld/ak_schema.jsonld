@@ -117,8 +117,20 @@
       "prefix_reference": "http://www.uniprot.org/uniprot/"
     },
     {
+      "prefix_prefix": "IEDB_REFERENCE",
+      "prefix_reference": "http://www.iedb.org/reference/"
+    },
+    {
       "prefix_prefix": "IEDB_EPITOPE",
       "prefix_reference": "http://www.iedb.org/epitope/"
+    },
+    {
+      "prefix_prefix": "IEDB_ASSAY",
+      "prefix_reference": "http://www.iedb.org/assay/"
+    },
+    {
+      "prefix_prefix": "IEDB_RECEPTOR",
+      "prefix_reference": "http://www.iedb.org/receptor/"
     },
     {
       "prefix_prefix": "example",
@@ -2843,6 +2855,7 @@
       "range": "InputOutputDataMap",
       "multivalued": true,
       "inlined": true,
+      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -6569,6 +6582,7 @@
       ],
       "range": "SubjectGenotype",
       "inlined": true,
+      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -8105,6 +8119,7 @@
       ],
       "range": "Subject",
       "inlined": true,
+      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -8170,6 +8185,7 @@
       ],
       "range": "TimePoint",
       "inlined": true,
+      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -11305,6 +11321,7 @@
       "range": "Node",
       "multivalued": true,
       "inlined": true,
+      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -12172,6 +12189,7 @@
       "range": "InputOutputDataMap",
       "multivalued": true,
       "inlined": true,
+      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -12661,6 +12679,7 @@
       ],
       "range": "QueryTCR",
       "inlined": true,
+      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -12674,6 +12693,7 @@
       ],
       "range": "QueryIG",
       "inlined": true,
+      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -17922,9 +17942,9 @@
   ],
   "metamodel_version": "1.7.0",
   "source_file": "ak_schema.yaml",
-  "source_file_date": "2026-11-18T00:04:14",
-  "source_file_size": 237098,
-  "generation_date": "2026-11-18T00:04:16",
+  "source_file_date": "2026-12-17T12:27:54",
+  "source_file_size": 237689,
+  "generation_date": "2026-12-17T12:27:55",
   "@type": "SchemaDefinition",
   "@context": [
     "project/jsonld/ak_schema.context.jsonld",
