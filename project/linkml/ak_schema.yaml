@@ -87,8 +87,8 @@ prefixes:
   UNIPROT:
     prefix_prefix: UNIPROT
     prefix_reference: http://www.uniprot.org/uniprot/
-  NCBI_PROTEIN:
-    prefix_prefix: NCBI_PROTEIN
+  NCBIPROTEIN:
+    prefix_prefix: NCBIPROTEIN
     prefix_reference: http://www.ncbi.nlm.nih.gov/protein/
   CHEBI:
     prefix_prefix: CHEBI

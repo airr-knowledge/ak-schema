@@ -1,5 +1,5 @@
 # Auto generated from ak_schema.yaml by pythongen.py version: 0.0.1
-# Generation date: 2026-12-17T14:58:59
+# Generation date: 2026-12-17T15:07:13
 # Schema: ak-schema
 #
 # id: https://github.com/airr-knowledge/ak-schema
@@ -78,8 +78,8 @@ IEDB_EPITOPE = CurieNamespace('IEDB_EPITOPE', 'http://www.iedb.org/epitope/')
 IEDB_RECEPTOR = CurieNamespace('IEDB_RECEPTOR', 'http://www.iedb.org/receptor/')
 IEDB_REFERENCE = CurieNamespace('IEDB_REFERENCE', 'http://www.iedb.org/reference/')
 MRO = CurieNamespace('MRO', 'http://purl.obolibrary.org/obo/MRO_')
+NCBIPROTEIN = CurieNamespace('NCBIPROTEIN', 'http://www.ncbi.nlm.nih.gov/protein/')
 NCBITAXON = CurieNamespace('NCBITAXON', 'http://purl.obolibrary.org/obo/NCBITaxon_')
-NCBI_PROTEIN = CurieNamespace('NCBI_PROTEIN', 'http://www.ncbi.nlm.nih.gov/protein/')
 NCIT = CurieNamespace('NCIT', 'http://purl.obolibrary.org/obo/NCIT_')
 OBI = CurieNamespace('OBI', 'http://purl.obolibrary.org/obo/OBI_')
 OGMS = CurieNamespace('OGMS', 'http://purl.obolibrary.org/obo/OGMS_')
