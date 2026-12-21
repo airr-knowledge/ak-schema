@@ -12,43 +12,78 @@ classes:
       - species
 
   AlphaChainComposite:
+    abstract: true
     is_a: ChainComposite
     slots:
+      - tra_akc_id
       - tra_sequence
+      - tra_sequence_aa
+      - tra_v_call
+      - tra_v_gene
+      - tra_v_subgroup
+      - tra_j_call
+      - tra_j_gene
+      - tra_j_subgroup
+      - tra_c_call
       - tra_junction_aa
+      - tra_cdr1_aa
+      - tra_cdr2_aa
 
   BetaChainComposite:
+    abstract: true
     is_a: ChainComposite
     slots:
+      - trb_akc_id
       - trb_sequence
+      - trb_sequence_aa
+      - trb_v_call
+      - trb_v_gene
+      - trb_v_subgroup
+      - trb_d_call
+      - trb_j_call
+      - trb_j_gene
+      - trb_j_subgroup
+      - trb_c_call
       - trb_junction_aa
+      - trb_cdr1_aa
+      - trb_cdr2_aa
 
   DeltaChainComposite:
+    abstract: true
     is_a: ChainComposite
     slots:
+      - trd_akc_id
       - trd_sequence
+      - trd_sequence_aa
+      - trd_v_call
+      - trd_v_gene
+      - trd_v_subgroup
+      - trd_d_call
+      - trd_j_call
+      - trd_j_gene
+      - trd_j_subgroup
+      - trd_c_call
       - trd_junction_aa
+      - trd_cdr1_aa
+      - trd_cdr2_aa
 
   GammaChainComposite:
+    abstract: true
     is_a: ChainComposite
     slots:
+      - trg_akc_id
       - trg_sequence
+      - trg_sequence_aa
+      - trg_v_call
+      - trg_v_gene
+      - trg_v_subgroup
+      - trg_j_call
+      - trg_j_gene
+      - trg_j_subgroup
+      - trg_c_call
       - trg_junction_aa
-
-  # everything together
-  # ReceptorComposite:
-  #   is_a: AKObject
-  #   mixins:
-  #     - AlphaBetaTCR
-  #     - GammaDeltaTCR
-  #     - BCellReceptor
-  #   slots:
-  #     - species
-  #     - tcr_complex
-  #     - antibody_complex
-  #     - antigen
-  #     - epitope
-  #     - mhc
+      - trg_cdr1_aa
+      - trg_cdr2_aa
 
   AlphaBetaTCRComplexComposite:
     is_a: AKObject
@@ -73,20 +108,54 @@ classes:
   HeavyChainComposite:
     is_a: ChainComposite
     slots:
+      - igh_akc_id
       - igh_sequence
+      - igh_sequence_aa
+      - igh_v_call
+      - igh_v_gene
+      - igh_v_subgroup
+      - igh_d_call
+      - igh_j_call
+      - igh_j_gene
+      - igh_j_subgroup
+      - igh_c_call
       - igh_junction_aa
+      - igh_cdr1_aa
+      - igh_cdr2_aa
 
   KappaChainComposite:
     is_a: ChainComposite
     slots:
+      - igk_akc_id
       - igk_sequence
+      - igk_sequence_aa
+      - igk_v_call
+      - igk_v_gene
+      - igk_v_subgroup
+      - igk_j_call
+      - igk_j_gene
+      - igk_j_subgroup
+      - igk_c_call
       - igk_junction_aa
+      - igk_cdr1_aa
+      - igk_cdr2_aa
 
   LambdaChainComposite:
     is_a: ChainComposite
     slots:
+      - igl_akc_id
       - igl_sequence
+      - igl_sequence_aa
+      - igl_v_call
+      - igl_v_gene
+      - igl_v_subgroup
+      - igl_j_call
+      - igl_j_gene
+      - igl_j_subgroup
+      - igl_c_call
       - igl_junction_aa
+      - igl_cdr1_aa
+      - igl_cdr2_aa
 
   HeavyKappaBCRComplexComposite:
     is_a: AKObject
@@ -106,11 +175,8 @@ classes:
       - antigen
       - epitope
 
-# The V2 database has issues with efficiently querying just
-# paired chain data amongst the large single chain data.
-# Separating the receptor types might help to a certain degree
-# but we will also separate the paired chain so we can test
-# different optimization strategies.
+# We keep a copy of paired chain data for quick
+# query when only want this type of data
 
   PairedAlphaBetaTCRComplexComposite:
     is_a: AlphaBetaTCRComplexComposite
@@ -125,37 +191,198 @@ classes:
     is_a: HeavyLambdaBCRComplexComposite
 
 slots:
+  tra_akc_id:
+    range: CanonicalAlphaChain
   tra_sequence:
     is_a: sequence
+  tra_sequence_aa:
+    is_a: sequence_aa
+  tra_v_call:
+    is_a: v_call
+  tra_v_gene:
+    is_a: v_gene
+  tra_v_subgroup:
+    is_a: v_subgroup
+  tra_j_call:
+    is_a: j_call
+  tra_j_gene:
+    is_a: j_gene
+  tra_j_subgroup:
+    is_a: j_subgroup
+  tra_c_call:
+    is_a: c_call
   tra_junction_aa:
     is_a: junction_aa
+  tra_cdr1_aa:
+    is_a: cdr1_aa
+  tra_cdr2_aa:
+    is_a: cdr2_aa
 
+  trb_akc_id:
+    range: CanonicalBetaChain
   trb_sequence:
     is_a: sequence
+  trb_sequence_aa:
+    is_a: sequence_aa
+  trb_v_call:
+    is_a: v_call
+  trb_v_gene:
+    is_a: v_gene
+  trb_v_subgroup:
+    is_a: v_subgroup
+  trb_d_call:
+    is_a: d_call
+  trb_j_call:
+    is_a: j_call
+  trb_j_gene:
+    is_a: j_gene
+  trb_j_subgroup:
+    is_a: j_subgroup
+  trb_c_call:
+    is_a: c_call
   trb_junction_aa:
     is_a: junction_aa
+  trb_cdr1_aa:
+    is_a: cdr1_aa
+  trb_cdr2_aa:
+    is_a: cdr2_aa
 
+  trd_akc_id:
+    range: CanonicalDeltaChain
   trd_sequence:
     is_a: sequence
+  trd_sequence_aa:
+    is_a: sequence_aa
+  trd_v_call:
+    is_a: v_call
+  trd_v_gene:
+    is_a: v_gene
+  trd_v_subgroup:
+    is_a: v_subgroup
+  trd_d_call:
+    is_a: d_call
+  trd_j_call:
+    is_a: j_call
+  trd_j_gene:
+    is_a: j_gene
+  trd_j_subgroup:
+    is_a: j_subgroup
+  trd_c_call:
+    is_a: c_call
   trd_junction_aa:
     is_a: junction_aa
+  trd_cdr1_aa:
+    is_a: cdr1_aa
+  trd_cdr2_aa:
+    is_a: cdr2_aa
 
+  trg_akc_id:
+    range: CanonicalGammaChain
   trg_sequence:
     is_a: sequence
+  trg_sequence_aa:
+    is_a: sequence_aa
+  trg_v_call:
+    is_a: v_call
+  trg_v_gene:
+    is_a: v_gene
+  trg_v_subgroup:
+    is_a: v_subgroup
+  trg_j_call:
+    is_a: j_call
+  trg_j_gene:
+    is_a: j_gene
+  trg_j_subgroup:
+    is_a: j_subgroup
+  trg_c_call:
+    is_a: c_call
   trg_junction_aa:
     is_a: junction_aa
+  trg_cdr1_aa:
+    is_a: cdr1_aa
+  trg_cdr2_aa:
+    is_a: cdr2_aa
 
+  igh_akc_id:
+    range: CanonicalHeavyChain
   igh_sequence:
     is_a: sequence
+  igh_sequence_aa:
+    is_a: sequence_aa
+  igh_v_call:
+    is_a: v_call
+  igh_v_gene:
+    is_a: v_gene
+  igh_v_subgroup:
+    is_a: v_subgroup
+  igh_d_call:
+    is_a: d_call
+  igh_j_call:
+    is_a: j_call
+  igh_j_gene:
+    is_a: j_gene
+  igh_j_subgroup:
+    is_a: j_subgroup
+  igh_c_call:
+    is_a: c_call
   igh_junction_aa:
     is_a: junction_aa
+  igh_cdr1_aa:
+    is_a: cdr1_aa
+  igh_cdr2_aa:
+    is_a: cdr2_aa
 
+  igk_akc_id:
+    range: CanonicalKappaChain
   igk_sequence:
     is_a: sequence
+  igk_sequence_aa:
+    is_a: sequence_aa
+  igk_v_call:
+    is_a: v_call
+  igk_v_gene:
+    is_a: v_gene
+  igk_v_subgroup:
+    is_a: v_subgroup
+  igk_j_call:
+    is_a: j_call
+  igk_j_gene:
+    is_a: j_gene
+  igk_j_subgroup:
+    is_a: j_subgroup
+  igk_c_call:
+    is_a: c_call
   igk_junction_aa:
     is_a: junction_aa
+  igk_cdr1_aa:
+    is_a: cdr1_aa
+  igk_cdr2_aa:
+    is_a: cdr2_aa
 
+  igl_akc_id:
+    range: CanonicalLambdaChain
   igl_sequence:
     is_a: sequence
+  igl_sequence_aa:
+    is_a: sequence_aa
+  igl_v_call:
+    is_a: v_call
+  igl_v_gene:
+    is_a: v_gene
+  igl_v_subgroup:
+    is_a: v_subgroup
+  igl_j_call:
+    is_a: j_call
+  igl_j_gene:
+    is_a: j_gene
+  igl_j_subgroup:
+    is_a: j_subgroup
+  igl_c_call:
+    is_a: c_call
   igl_junction_aa:
     is_a: junction_aa
+  igl_cdr1_aa:
+    is_a: cdr1_aa
+  igl_cdr2_aa:
+    is_a: cdr2_aa
+
