@@ -250,13 +250,73 @@
     click SpeciesOntology href "../SpeciesOntology"
 
 
+      PairedAlphaBetaTCRComplexComposite : tra_akc_id
+
+
+
+
+    PairedAlphaBetaTCRComplexComposite --&gt; "0..1" CanonicalAlphaChain : tra_akc_id
+    click CanonicalAlphaChain href "../CanonicalAlphaChain"
+
+
+      PairedAlphaBetaTCRComplexComposite : tra_c_call
+
+      PairedAlphaBetaTCRComplexComposite : tra_cdr1_aa
+
+      PairedAlphaBetaTCRComplexComposite : tra_cdr2_aa
+
+      PairedAlphaBetaTCRComplexComposite : tra_j_call
+
+      PairedAlphaBetaTCRComplexComposite : tra_j_gene
+
+      PairedAlphaBetaTCRComplexComposite : tra_j_subgroup
+
       PairedAlphaBetaTCRComplexComposite : tra_junction_aa
 
       PairedAlphaBetaTCRComplexComposite : tra_sequence
 
+      PairedAlphaBetaTCRComplexComposite : tra_sequence_aa
+
+      PairedAlphaBetaTCRComplexComposite : tra_v_call
+
+      PairedAlphaBetaTCRComplexComposite : tra_v_gene
+
+      PairedAlphaBetaTCRComplexComposite : tra_v_subgroup
+
+      PairedAlphaBetaTCRComplexComposite : trb_akc_id
+
+
+
+
+    PairedAlphaBetaTCRComplexComposite --&gt; "0..1" CanonicalBetaChain : trb_akc_id
+    click CanonicalBetaChain href "../CanonicalBetaChain"
+
+
+      PairedAlphaBetaTCRComplexComposite : trb_c_call
+
+      PairedAlphaBetaTCRComplexComposite : trb_cdr1_aa
+
+      PairedAlphaBetaTCRComplexComposite : trb_cdr2_aa
+
+      PairedAlphaBetaTCRComplexComposite : trb_d_call
+
+      PairedAlphaBetaTCRComplexComposite : trb_j_call
+
+      PairedAlphaBetaTCRComplexComposite : trb_j_gene
+
+      PairedAlphaBetaTCRComplexComposite : trb_j_subgroup
+
       PairedAlphaBetaTCRComplexComposite : trb_junction_aa
 
       PairedAlphaBetaTCRComplexComposite : trb_sequence
+
+      PairedAlphaBetaTCRComplexComposite : trb_sequence_aa
+
+      PairedAlphaBetaTCRComplexComposite : trb_v_call
+
+      PairedAlphaBetaTCRComplexComposite : trb_v_gene
+
+      PairedAlphaBetaTCRComplexComposite : trb_v_subgroup
 
 
 </div>
@@ -300,7 +360,61 @@
 <td><a href="../AlphaBetaTCRComplexComposite/">AlphaBetaTCRComplexComposite</a></td>
 </tr>
 <tr>
+<td><a href="../tra_akc_id/">tra_akc_id</a></td>
+<td>0..1 <br/> <a href="../CanonicalAlphaChain/">CanonicalAlphaChain</a></td>
+<td></td>
+<td><a href="../AlphaChainComposite/">AlphaChainComposite</a></td>
+</tr>
+<tr>
 <td><a href="../tra_sequence/">tra_sequence</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../AlphaChainComposite/">AlphaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../tra_sequence_aa/">tra_sequence_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../AlphaChainComposite/">AlphaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../tra_v_call/">tra_v_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../AlphaChainComposite/">AlphaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../tra_v_gene/">tra_v_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../AlphaChainComposite/">AlphaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../tra_v_subgroup/">tra_v_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../AlphaChainComposite/">AlphaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../tra_j_call/">tra_j_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../AlphaChainComposite/">AlphaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../tra_j_gene/">tra_j_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../AlphaChainComposite/">AlphaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../tra_j_subgroup/">tra_j_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../AlphaChainComposite/">AlphaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../tra_c_call/">tra_c_call</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td><a href="../AlphaChainComposite/">AlphaChainComposite</a></td>
@@ -312,13 +426,97 @@
 <td><a href="../AlphaChainComposite/">AlphaChainComposite</a></td>
 </tr>
 <tr>
+<td><a href="../tra_cdr1_aa/">tra_cdr1_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../AlphaChainComposite/">AlphaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../tra_cdr2_aa/">tra_cdr2_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../AlphaChainComposite/">AlphaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trb_akc_id/">trb_akc_id</a></td>
+<td>0..1 <br/> <a href="../CanonicalBetaChain/">CanonicalBetaChain</a></td>
+<td></td>
+<td><a href="../BetaChainComposite/">BetaChainComposite</a></td>
+</tr>
+<tr>
 <td><a href="../trb_sequence/">trb_sequence</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td><a href="../BetaChainComposite/">BetaChainComposite</a></td>
 </tr>
 <tr>
+<td><a href="../trb_sequence_aa/">trb_sequence_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../BetaChainComposite/">BetaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trb_v_call/">trb_v_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../BetaChainComposite/">BetaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trb_v_gene/">trb_v_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../BetaChainComposite/">BetaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trb_v_subgroup/">trb_v_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../BetaChainComposite/">BetaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trb_d_call/">trb_d_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../BetaChainComposite/">BetaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trb_j_call/">trb_j_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../BetaChainComposite/">BetaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trb_j_gene/">trb_j_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../BetaChainComposite/">BetaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trb_j_subgroup/">trb_j_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../BetaChainComposite/">BetaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trb_c_call/">trb_c_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../BetaChainComposite/">BetaChainComposite</a></td>
+</tr>
+<tr>
 <td><a href="../trb_junction_aa/">trb_junction_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../BetaChainComposite/">BetaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trb_cdr1_aa/">trb_cdr1_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../BetaChainComposite/">BetaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trb_cdr2_aa/">trb_cdr2_aa</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td><a href="../BetaChainComposite/">BetaChainComposite</a></td>
@@ -449,12 +647,101 @@ attributes:
     - GammaDeltaTCRComplexComposite
     - QueryTCR
     range: MajorHistocompatibilityComplex
+  tra_akc_id:
+    name: tra_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    alias: tra_akc_id
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - AlphaChainComposite
+    range: CanonicalAlphaChain
   tra_sequence:
     name: tra_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
     rank: 1000
     is_a: sequence
     alias: tra_sequence
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_sequence_aa:
+    name: tra_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: sequence_aa
+    alias: tra_sequence_aa
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_v_call:
+    name: tra_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_call
+    alias: tra_v_call
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_v_gene:
+    name: tra_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_gene
+    alias: tra_v_gene
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_v_subgroup:
+    name: tra_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_subgroup
+    alias: tra_v_subgroup
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_j_call:
+    name: tra_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_call
+    alias: tra_j_call
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_j_gene:
+    name: tra_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_gene
+    alias: tra_j_gene
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_j_subgroup:
+    name: tra_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_subgroup
+    alias: tra_j_subgroup
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_c_call:
+    name: tra_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: c_call
+    alias: tra_c_call
     owner: PairedAlphaBetaTCRComplexComposite
     domain_of:
     - AlphaChainComposite
@@ -469,6 +756,35 @@ attributes:
     domain_of:
     - AlphaChainComposite
     range: string
+  tra_cdr1_aa:
+    name: tra_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr1_aa
+    alias: tra_cdr1_aa
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_cdr2_aa:
+    name: tra_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr2_aa
+    alias: tra_cdr2_aa
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  trb_akc_id:
+    name: trb_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    alias: trb_akc_id
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - BetaChainComposite
+    range: CanonicalBetaChain
   trb_sequence:
     name: trb_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
@@ -479,12 +795,122 @@ attributes:
     domain_of:
     - BetaChainComposite
     range: string
+  trb_sequence_aa:
+    name: trb_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: sequence_aa
+    alias: trb_sequence_aa
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - BetaChainComposite
+    range: string
+  trb_v_call:
+    name: trb_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_call
+    alias: trb_v_call
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - BetaChainComposite
+    range: string
+  trb_v_gene:
+    name: trb_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_gene
+    alias: trb_v_gene
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - BetaChainComposite
+    range: string
+  trb_v_subgroup:
+    name: trb_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_subgroup
+    alias: trb_v_subgroup
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - BetaChainComposite
+    range: string
+  trb_d_call:
+    name: trb_d_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: d_call
+    alias: trb_d_call
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - BetaChainComposite
+    range: string
+  trb_j_call:
+    name: trb_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_call
+    alias: trb_j_call
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - BetaChainComposite
+    range: string
+  trb_j_gene:
+    name: trb_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_gene
+    alias: trb_j_gene
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - BetaChainComposite
+    range: string
+  trb_j_subgroup:
+    name: trb_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_subgroup
+    alias: trb_j_subgroup
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - BetaChainComposite
+    range: string
+  trb_c_call:
+    name: trb_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: c_call
+    alias: trb_c_call
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - BetaChainComposite
+    range: string
   trb_junction_aa:
     name: trb_junction_aa
     from_schema: https://github.com/airr-knowledge/ak-schema
     rank: 1000
     is_a: junction_aa
     alias: trb_junction_aa
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - BetaChainComposite
+    range: string
+  trb_cdr1_aa:
+    name: trb_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr1_aa
+    alias: trb_cdr1_aa
+    owner: PairedAlphaBetaTCRComplexComposite
+    domain_of:
+    - BetaChainComposite
+    range: string
+  trb_cdr2_aa:
+    name: trb_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr2_aa
+    alias: trb_cdr2_aa
     owner: PairedAlphaBetaTCRComplexComposite
     domain_of:
     - BetaChainComposite

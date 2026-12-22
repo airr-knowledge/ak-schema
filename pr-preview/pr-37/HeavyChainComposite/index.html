@@ -216,9 +216,40 @@
 
       HeavyChainComposite : akc_id
 
+      HeavyChainComposite : igh_akc_id
+
+
+
+
+    HeavyChainComposite --&gt; "0..1" CanonicalHeavyChain : igh_akc_id
+    click CanonicalHeavyChain href "../CanonicalHeavyChain"
+
+
+      HeavyChainComposite : igh_c_call
+
+      HeavyChainComposite : igh_cdr1_aa
+
+      HeavyChainComposite : igh_cdr2_aa
+
+      HeavyChainComposite : igh_d_call
+
+      HeavyChainComposite : igh_j_call
+
+      HeavyChainComposite : igh_j_gene
+
+      HeavyChainComposite : igh_j_subgroup
+
       HeavyChainComposite : igh_junction_aa
 
       HeavyChainComposite : igh_sequence
+
+      HeavyChainComposite : igh_sequence_aa
+
+      HeavyChainComposite : igh_v_call
+
+      HeavyChainComposite : igh_v_gene
+
+      HeavyChainComposite : igh_v_subgroup
 
       HeavyChainComposite : species
 
@@ -253,13 +284,85 @@
 </thead>
 <tbody>
 <tr>
+<td><a href="../igh_akc_id/">igh_akc_id</a></td>
+<td>0..1 <br/> <a href="../CanonicalHeavyChain/">CanonicalHeavyChain</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
 <td><a href="../igh_sequence/">igh_sequence</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td>direct</td>
 </tr>
 <tr>
+<td><a href="../igh_sequence_aa/">igh_sequence_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../igh_v_call/">igh_v_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../igh_v_gene/">igh_v_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../igh_v_subgroup/">igh_v_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../igh_d_call/">igh_d_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../igh_j_call/">igh_j_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../igh_j_gene/">igh_j_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../igh_j_subgroup/">igh_j_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../igh_c_call/">igh_c_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
 <td><a href="../igh_junction_aa/">igh_junction_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../igh_cdr1_aa/">igh_cdr1_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../igh_cdr2_aa/">igh_cdr2_aa</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td>direct</td>
@@ -310,8 +413,20 @@
 from_schema: https://github.com/airr-knowledge/ak-schema
 is_a: ChainComposite
 slots:
+- igh_akc_id
 - igh_sequence
+- igh_sequence_aa
+- igh_v_call
+- igh_v_gene
+- igh_v_subgroup
+- igh_d_call
+- igh_j_call
+- igh_j_gene
+- igh_j_subgroup
+- igh_c_call
 - igh_junction_aa
+- igh_cdr1_aa
+- igh_cdr2_aa
 
 </code></pre>
 </details>
@@ -321,6 +436,15 @@ slots:
 from_schema: https://github.com/airr-knowledge/ak-schema
 is_a: ChainComposite
 attributes:
+  igh_akc_id:
+    name: igh_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    alias: igh_akc_id
+    owner: HeavyChainComposite
+    domain_of:
+    - HeavyChainComposite
+    range: CanonicalHeavyChain
   igh_sequence:
     name: igh_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
@@ -331,12 +455,122 @@ attributes:
     domain_of:
     - HeavyChainComposite
     range: string
+  igh_sequence_aa:
+    name: igh_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: sequence_aa
+    alias: igh_sequence_aa
+    owner: HeavyChainComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_v_call:
+    name: igh_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_call
+    alias: igh_v_call
+    owner: HeavyChainComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_v_gene:
+    name: igh_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_gene
+    alias: igh_v_gene
+    owner: HeavyChainComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_v_subgroup:
+    name: igh_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_subgroup
+    alias: igh_v_subgroup
+    owner: HeavyChainComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_d_call:
+    name: igh_d_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: d_call
+    alias: igh_d_call
+    owner: HeavyChainComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_j_call:
+    name: igh_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_call
+    alias: igh_j_call
+    owner: HeavyChainComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_j_gene:
+    name: igh_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_gene
+    alias: igh_j_gene
+    owner: HeavyChainComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_j_subgroup:
+    name: igh_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_subgroup
+    alias: igh_j_subgroup
+    owner: HeavyChainComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_c_call:
+    name: igh_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: c_call
+    alias: igh_c_call
+    owner: HeavyChainComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
   igh_junction_aa:
     name: igh_junction_aa
     from_schema: https://github.com/airr-knowledge/ak-schema
     rank: 1000
     is_a: junction_aa
     alias: igh_junction_aa
+    owner: HeavyChainComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_cdr1_aa:
+    name: igh_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr1_aa
+    alias: igh_cdr1_aa
+    owner: HeavyChainComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_cdr2_aa:
+    name: igh_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr2_aa
+    alias: igh_cdr2_aa
     owner: HeavyChainComposite
     domain_of:
     - HeavyChainComposite

@@ -250,13 +250,73 @@
     click SpeciesOntology href "../SpeciesOntology"
 
 
+      PairedGammaDeltaTCRComplexComposite : trd_akc_id
+
+
+
+
+    PairedGammaDeltaTCRComplexComposite --&gt; "0..1" CanonicalDeltaChain : trd_akc_id
+    click CanonicalDeltaChain href "../CanonicalDeltaChain"
+
+
+      PairedGammaDeltaTCRComplexComposite : trd_c_call
+
+      PairedGammaDeltaTCRComplexComposite : trd_cdr1_aa
+
+      PairedGammaDeltaTCRComplexComposite : trd_cdr2_aa
+
+      PairedGammaDeltaTCRComplexComposite : trd_d_call
+
+      PairedGammaDeltaTCRComplexComposite : trd_j_call
+
+      PairedGammaDeltaTCRComplexComposite : trd_j_gene
+
+      PairedGammaDeltaTCRComplexComposite : trd_j_subgroup
+
       PairedGammaDeltaTCRComplexComposite : trd_junction_aa
 
       PairedGammaDeltaTCRComplexComposite : trd_sequence
 
+      PairedGammaDeltaTCRComplexComposite : trd_sequence_aa
+
+      PairedGammaDeltaTCRComplexComposite : trd_v_call
+
+      PairedGammaDeltaTCRComplexComposite : trd_v_gene
+
+      PairedGammaDeltaTCRComplexComposite : trd_v_subgroup
+
+      PairedGammaDeltaTCRComplexComposite : trg_akc_id
+
+
+
+
+    PairedGammaDeltaTCRComplexComposite --&gt; "0..1" CanonicalGammaChain : trg_akc_id
+    click CanonicalGammaChain href "../CanonicalGammaChain"
+
+
+      PairedGammaDeltaTCRComplexComposite : trg_c_call
+
+      PairedGammaDeltaTCRComplexComposite : trg_cdr1_aa
+
+      PairedGammaDeltaTCRComplexComposite : trg_cdr2_aa
+
+      PairedGammaDeltaTCRComplexComposite : trg_j_call
+
+      PairedGammaDeltaTCRComplexComposite : trg_j_gene
+
+      PairedGammaDeltaTCRComplexComposite : trg_j_subgroup
+
       PairedGammaDeltaTCRComplexComposite : trg_junction_aa
 
       PairedGammaDeltaTCRComplexComposite : trg_sequence
+
+      PairedGammaDeltaTCRComplexComposite : trg_sequence_aa
+
+      PairedGammaDeltaTCRComplexComposite : trg_v_call
+
+      PairedGammaDeltaTCRComplexComposite : trg_v_gene
+
+      PairedGammaDeltaTCRComplexComposite : trg_v_subgroup
 
 
 </div>
@@ -300,7 +360,61 @@
 <td><a href="../GammaDeltaTCRComplexComposite/">GammaDeltaTCRComplexComposite</a></td>
 </tr>
 <tr>
+<td><a href="../trg_akc_id/">trg_akc_id</a></td>
+<td>0..1 <br/> <a href="../CanonicalGammaChain/">CanonicalGammaChain</a></td>
+<td></td>
+<td><a href="../GammaChainComposite/">GammaChainComposite</a></td>
+</tr>
+<tr>
 <td><a href="../trg_sequence/">trg_sequence</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../GammaChainComposite/">GammaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trg_sequence_aa/">trg_sequence_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../GammaChainComposite/">GammaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trg_v_call/">trg_v_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../GammaChainComposite/">GammaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trg_v_gene/">trg_v_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../GammaChainComposite/">GammaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trg_v_subgroup/">trg_v_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../GammaChainComposite/">GammaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trg_j_call/">trg_j_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../GammaChainComposite/">GammaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trg_j_gene/">trg_j_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../GammaChainComposite/">GammaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trg_j_subgroup/">trg_j_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../GammaChainComposite/">GammaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trg_c_call/">trg_c_call</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td><a href="../GammaChainComposite/">GammaChainComposite</a></td>
@@ -312,13 +426,97 @@
 <td><a href="../GammaChainComposite/">GammaChainComposite</a></td>
 </tr>
 <tr>
+<td><a href="../trg_cdr1_aa/">trg_cdr1_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../GammaChainComposite/">GammaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trg_cdr2_aa/">trg_cdr2_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../GammaChainComposite/">GammaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trd_akc_id/">trd_akc_id</a></td>
+<td>0..1 <br/> <a href="../CanonicalDeltaChain/">CanonicalDeltaChain</a></td>
+<td></td>
+<td><a href="../DeltaChainComposite/">DeltaChainComposite</a></td>
+</tr>
+<tr>
 <td><a href="../trd_sequence/">trd_sequence</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td><a href="../DeltaChainComposite/">DeltaChainComposite</a></td>
 </tr>
 <tr>
+<td><a href="../trd_sequence_aa/">trd_sequence_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../DeltaChainComposite/">DeltaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trd_v_call/">trd_v_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../DeltaChainComposite/">DeltaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trd_v_gene/">trd_v_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../DeltaChainComposite/">DeltaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trd_v_subgroup/">trd_v_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../DeltaChainComposite/">DeltaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trd_d_call/">trd_d_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../DeltaChainComposite/">DeltaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trd_j_call/">trd_j_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../DeltaChainComposite/">DeltaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trd_j_gene/">trd_j_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../DeltaChainComposite/">DeltaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trd_j_subgroup/">trd_j_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../DeltaChainComposite/">DeltaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trd_c_call/">trd_c_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../DeltaChainComposite/">DeltaChainComposite</a></td>
+</tr>
+<tr>
 <td><a href="../trd_junction_aa/">trd_junction_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../DeltaChainComposite/">DeltaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trd_cdr1_aa/">trd_cdr1_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../DeltaChainComposite/">DeltaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../trd_cdr2_aa/">trd_cdr2_aa</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td><a href="../DeltaChainComposite/">DeltaChainComposite</a></td>
@@ -449,12 +647,101 @@ attributes:
     - GammaDeltaTCRComplexComposite
     - QueryTCR
     range: MajorHistocompatibilityComplex
+  trg_akc_id:
+    name: trg_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    alias: trg_akc_id
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - GammaChainComposite
+    range: CanonicalGammaChain
   trg_sequence:
     name: trg_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
     rank: 1000
     is_a: sequence
     alias: trg_sequence
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_sequence_aa:
+    name: trg_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: sequence_aa
+    alias: trg_sequence_aa
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_v_call:
+    name: trg_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_call
+    alias: trg_v_call
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_v_gene:
+    name: trg_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_gene
+    alias: trg_v_gene
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_v_subgroup:
+    name: trg_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_subgroup
+    alias: trg_v_subgroup
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_j_call:
+    name: trg_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_call
+    alias: trg_j_call
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_j_gene:
+    name: trg_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_gene
+    alias: trg_j_gene
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_j_subgroup:
+    name: trg_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_subgroup
+    alias: trg_j_subgroup
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_c_call:
+    name: trg_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: c_call
+    alias: trg_c_call
     owner: PairedGammaDeltaTCRComplexComposite
     domain_of:
     - GammaChainComposite
@@ -469,6 +756,35 @@ attributes:
     domain_of:
     - GammaChainComposite
     range: string
+  trg_cdr1_aa:
+    name: trg_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr1_aa
+    alias: trg_cdr1_aa
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_cdr2_aa:
+    name: trg_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr2_aa
+    alias: trg_cdr2_aa
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trd_akc_id:
+    name: trd_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    alias: trd_akc_id
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - DeltaChainComposite
+    range: CanonicalDeltaChain
   trd_sequence:
     name: trd_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
@@ -479,12 +795,122 @@ attributes:
     domain_of:
     - DeltaChainComposite
     range: string
+  trd_sequence_aa:
+    name: trd_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: sequence_aa
+    alias: trd_sequence_aa
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - DeltaChainComposite
+    range: string
+  trd_v_call:
+    name: trd_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_call
+    alias: trd_v_call
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - DeltaChainComposite
+    range: string
+  trd_v_gene:
+    name: trd_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_gene
+    alias: trd_v_gene
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - DeltaChainComposite
+    range: string
+  trd_v_subgroup:
+    name: trd_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_subgroup
+    alias: trd_v_subgroup
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - DeltaChainComposite
+    range: string
+  trd_d_call:
+    name: trd_d_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: d_call
+    alias: trd_d_call
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - DeltaChainComposite
+    range: string
+  trd_j_call:
+    name: trd_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_call
+    alias: trd_j_call
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - DeltaChainComposite
+    range: string
+  trd_j_gene:
+    name: trd_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_gene
+    alias: trd_j_gene
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - DeltaChainComposite
+    range: string
+  trd_j_subgroup:
+    name: trd_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_subgroup
+    alias: trd_j_subgroup
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - DeltaChainComposite
+    range: string
+  trd_c_call:
+    name: trd_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: c_call
+    alias: trd_c_call
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - DeltaChainComposite
+    range: string
   trd_junction_aa:
     name: trd_junction_aa
     from_schema: https://github.com/airr-knowledge/ak-schema
     rank: 1000
     is_a: junction_aa
     alias: trd_junction_aa
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - DeltaChainComposite
+    range: string
+  trd_cdr1_aa:
+    name: trd_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr1_aa
+    alias: trd_cdr1_aa
+    owner: PairedGammaDeltaTCRComplexComposite
+    domain_of:
+    - DeltaChainComposite
+    range: string
+  trd_cdr2_aa:
+    name: trd_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr2_aa
+    alias: trd_cdr2_aa
     owner: PairedGammaDeltaTCRComplexComposite
     domain_of:
     - DeltaChainComposite

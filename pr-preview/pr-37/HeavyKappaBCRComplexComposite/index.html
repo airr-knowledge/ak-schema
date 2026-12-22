@@ -241,13 +241,73 @@
     click Epitope href "../Epitope"
 
 
+      HeavyKappaBCRComplexComposite : igh_akc_id
+
+
+
+
+    HeavyKappaBCRComplexComposite --&gt; "0..1" CanonicalHeavyChain : igh_akc_id
+    click CanonicalHeavyChain href "../CanonicalHeavyChain"
+
+
+      HeavyKappaBCRComplexComposite : igh_c_call
+
+      HeavyKappaBCRComplexComposite : igh_cdr1_aa
+
+      HeavyKappaBCRComplexComposite : igh_cdr2_aa
+
+      HeavyKappaBCRComplexComposite : igh_d_call
+
+      HeavyKappaBCRComplexComposite : igh_j_call
+
+      HeavyKappaBCRComplexComposite : igh_j_gene
+
+      HeavyKappaBCRComplexComposite : igh_j_subgroup
+
       HeavyKappaBCRComplexComposite : igh_junction_aa
 
       HeavyKappaBCRComplexComposite : igh_sequence
 
+      HeavyKappaBCRComplexComposite : igh_sequence_aa
+
+      HeavyKappaBCRComplexComposite : igh_v_call
+
+      HeavyKappaBCRComplexComposite : igh_v_gene
+
+      HeavyKappaBCRComplexComposite : igh_v_subgroup
+
+      HeavyKappaBCRComplexComposite : igk_akc_id
+
+
+
+
+    HeavyKappaBCRComplexComposite --&gt; "0..1" CanonicalKappaChain : igk_akc_id
+    click CanonicalKappaChain href "../CanonicalKappaChain"
+
+
+      HeavyKappaBCRComplexComposite : igk_c_call
+
+      HeavyKappaBCRComplexComposite : igk_cdr1_aa
+
+      HeavyKappaBCRComplexComposite : igk_cdr2_aa
+
+      HeavyKappaBCRComplexComposite : igk_j_call
+
+      HeavyKappaBCRComplexComposite : igk_j_gene
+
+      HeavyKappaBCRComplexComposite : igk_j_subgroup
+
       HeavyKappaBCRComplexComposite : igk_junction_aa
 
       HeavyKappaBCRComplexComposite : igk_sequence
+
+      HeavyKappaBCRComplexComposite : igk_sequence_aa
+
+      HeavyKappaBCRComplexComposite : igk_v_call
+
+      HeavyKappaBCRComplexComposite : igk_v_gene
+
+      HeavyKappaBCRComplexComposite : igk_v_subgroup
 
       HeavyKappaBCRComplexComposite : species
 
@@ -294,7 +354,67 @@
 <td>direct</td>
 </tr>
 <tr>
+<td><a href="../igh_akc_id/">igh_akc_id</a></td>
+<td>0..1 <br/> <a href="../CanonicalHeavyChain/">CanonicalHeavyChain</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
 <td><a href="../igh_sequence/">igh_sequence</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_sequence_aa/">igh_sequence_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_v_call/">igh_v_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_v_gene/">igh_v_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_v_subgroup/">igh_v_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_d_call/">igh_d_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_j_call/">igh_j_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_j_gene/">igh_j_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_j_subgroup/">igh_j_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_c_call/">igh_c_call</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
@@ -306,13 +426,91 @@
 <td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
 </tr>
 <tr>
+<td><a href="../igh_cdr1_aa/">igh_cdr1_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_cdr2_aa/">igh_cdr2_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igk_akc_id/">igk_akc_id</a></td>
+<td>0..1 <br/> <a href="../CanonicalKappaChain/">CanonicalKappaChain</a></td>
+<td></td>
+<td><a href="../KappaChainComposite/">KappaChainComposite</a></td>
+</tr>
+<tr>
 <td><a href="../igk_sequence/">igk_sequence</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td><a href="../KappaChainComposite/">KappaChainComposite</a></td>
 </tr>
 <tr>
+<td><a href="../igk_sequence_aa/">igk_sequence_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../KappaChainComposite/">KappaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igk_v_call/">igk_v_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../KappaChainComposite/">KappaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igk_v_gene/">igk_v_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../KappaChainComposite/">KappaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igk_v_subgroup/">igk_v_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../KappaChainComposite/">KappaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igk_j_call/">igk_j_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../KappaChainComposite/">KappaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igk_j_gene/">igk_j_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../KappaChainComposite/">KappaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igk_j_subgroup/">igk_j_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../KappaChainComposite/">KappaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igk_c_call/">igk_c_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../KappaChainComposite/">KappaChainComposite</a></td>
+</tr>
+<tr>
 <td><a href="../igk_junction_aa/">igk_junction_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../KappaChainComposite/">KappaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igk_cdr1_aa/">igk_cdr1_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../KappaChainComposite/">KappaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igk_cdr2_aa/">igk_cdr2_aa</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td><a href="../KappaChainComposite/">KappaChainComposite</a></td>
@@ -438,12 +636,111 @@ attributes:
     - HeavyLambdaBCRComplexComposite
     - QueryTCR
     range: Epitope
+  igh_akc_id:
+    name: igh_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    alias: igh_akc_id
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: CanonicalHeavyChain
   igh_sequence:
     name: igh_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
     rank: 1000
     is_a: sequence
     alias: igh_sequence
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_sequence_aa:
+    name: igh_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: sequence_aa
+    alias: igh_sequence_aa
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_v_call:
+    name: igh_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_call
+    alias: igh_v_call
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_v_gene:
+    name: igh_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_gene
+    alias: igh_v_gene
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_v_subgroup:
+    name: igh_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_subgroup
+    alias: igh_v_subgroup
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_d_call:
+    name: igh_d_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: d_call
+    alias: igh_d_call
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_j_call:
+    name: igh_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_call
+    alias: igh_j_call
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_j_gene:
+    name: igh_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_gene
+    alias: igh_j_gene
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_j_subgroup:
+    name: igh_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_subgroup
+    alias: igh_j_subgroup
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_c_call:
+    name: igh_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: c_call
+    alias: igh_c_call
     owner: HeavyKappaBCRComplexComposite
     domain_of:
     - HeavyChainComposite
@@ -458,6 +755,35 @@ attributes:
     domain_of:
     - HeavyChainComposite
     range: string
+  igh_cdr1_aa:
+    name: igh_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr1_aa
+    alias: igh_cdr1_aa
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_cdr2_aa:
+    name: igh_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr2_aa
+    alias: igh_cdr2_aa
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igk_akc_id:
+    name: igk_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    alias: igk_akc_id
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - KappaChainComposite
+    range: CanonicalKappaChain
   igk_sequence:
     name: igk_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
@@ -468,12 +794,112 @@ attributes:
     domain_of:
     - KappaChainComposite
     range: string
+  igk_sequence_aa:
+    name: igk_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: sequence_aa
+    alias: igk_sequence_aa
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - KappaChainComposite
+    range: string
+  igk_v_call:
+    name: igk_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_call
+    alias: igk_v_call
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - KappaChainComposite
+    range: string
+  igk_v_gene:
+    name: igk_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_gene
+    alias: igk_v_gene
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - KappaChainComposite
+    range: string
+  igk_v_subgroup:
+    name: igk_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_subgroup
+    alias: igk_v_subgroup
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - KappaChainComposite
+    range: string
+  igk_j_call:
+    name: igk_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_call
+    alias: igk_j_call
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - KappaChainComposite
+    range: string
+  igk_j_gene:
+    name: igk_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_gene
+    alias: igk_j_gene
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - KappaChainComposite
+    range: string
+  igk_j_subgroup:
+    name: igk_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_subgroup
+    alias: igk_j_subgroup
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - KappaChainComposite
+    range: string
+  igk_c_call:
+    name: igk_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: c_call
+    alias: igk_c_call
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - KappaChainComposite
+    range: string
   igk_junction_aa:
     name: igk_junction_aa
     from_schema: https://github.com/airr-knowledge/ak-schema
     rank: 1000
     is_a: junction_aa
     alias: igk_junction_aa
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - KappaChainComposite
+    range: string
+  igk_cdr1_aa:
+    name: igk_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr1_aa
+    alias: igk_cdr1_aa
+    owner: HeavyKappaBCRComplexComposite
+    domain_of:
+    - KappaChainComposite
+    range: string
+  igk_cdr2_aa:
+    name: igk_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr2_aa
+    alias: igk_cdr2_aa
     owner: HeavyKappaBCRComplexComposite
     domain_of:
     - KappaChainComposite

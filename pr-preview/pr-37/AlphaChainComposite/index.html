@@ -200,6 +200,9 @@
 <svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25Z"></path></svg>
 </a>
 <h1 id="class-alphachaincomposite">Class: AlphaChainComposite</h1>
+<ul>
+<li><strong>NOTE</strong>: this is an abstract class and should not be instantiated directly</li>
+</ul>
 <p>URI: <a href="https://github.com/airr-knowledge/ak-schema/AlphaChainComposite">ak_schema:AlphaChainComposite</a></p>
 <div class="mermaid"> classDiagram
     class AlphaChainComposite
@@ -223,9 +226,38 @@
     click SpeciesOntology href "../SpeciesOntology"
 
 
+      AlphaChainComposite : tra_akc_id
+
+
+
+
+    AlphaChainComposite --&gt; "0..1" CanonicalAlphaChain : tra_akc_id
+    click CanonicalAlphaChain href "../CanonicalAlphaChain"
+
+
+      AlphaChainComposite : tra_c_call
+
+      AlphaChainComposite : tra_cdr1_aa
+
+      AlphaChainComposite : tra_cdr2_aa
+
+      AlphaChainComposite : tra_j_call
+
+      AlphaChainComposite : tra_j_gene
+
+      AlphaChainComposite : tra_j_subgroup
+
       AlphaChainComposite : tra_junction_aa
 
       AlphaChainComposite : tra_sequence
+
+      AlphaChainComposite : tra_sequence_aa
+
+      AlphaChainComposite : tra_v_call
+
+      AlphaChainComposite : tra_v_gene
+
+      AlphaChainComposite : tra_v_subgroup
 
 
 </div>
@@ -251,13 +283,79 @@
 </thead>
 <tbody>
 <tr>
+<td><a href="../tra_akc_id/">tra_akc_id</a></td>
+<td>0..1 <br/> <a href="../CanonicalAlphaChain/">CanonicalAlphaChain</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
 <td><a href="../tra_sequence/">tra_sequence</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td>direct</td>
 </tr>
 <tr>
+<td><a href="../tra_sequence_aa/">tra_sequence_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../tra_v_call/">tra_v_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../tra_v_gene/">tra_v_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../tra_v_subgroup/">tra_v_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../tra_j_call/">tra_j_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../tra_j_gene/">tra_j_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../tra_j_subgroup/">tra_j_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../tra_c_call/">tra_c_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
 <td><a href="../tra_junction_aa/">tra_junction_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../tra_cdr1_aa/">tra_cdr1_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../tra_cdr2_aa/">tra_cdr2_aa</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td>direct</td>
@@ -307,9 +405,21 @@
 <pre><code class="language-yaml">name: AlphaChainComposite
 from_schema: https://github.com/airr-knowledge/ak-schema
 is_a: ChainComposite
+abstract: true
 slots:
+- tra_akc_id
 - tra_sequence
+- tra_sequence_aa
+- tra_v_call
+- tra_v_gene
+- tra_v_subgroup
+- tra_j_call
+- tra_j_gene
+- tra_j_subgroup
+- tra_c_call
 - tra_junction_aa
+- tra_cdr1_aa
+- tra_cdr2_aa
 
 </code></pre>
 </details>
@@ -318,7 +428,17 @@ slots:
 <pre><code class="language-yaml">name: AlphaChainComposite
 from_schema: https://github.com/airr-knowledge/ak-schema
 is_a: ChainComposite
+abstract: true
 attributes:
+  tra_akc_id:
+    name: tra_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    alias: tra_akc_id
+    owner: AlphaChainComposite
+    domain_of:
+    - AlphaChainComposite
+    range: CanonicalAlphaChain
   tra_sequence:
     name: tra_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
@@ -329,12 +449,112 @@ attributes:
     domain_of:
     - AlphaChainComposite
     range: string
+  tra_sequence_aa:
+    name: tra_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: sequence_aa
+    alias: tra_sequence_aa
+    owner: AlphaChainComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_v_call:
+    name: tra_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_call
+    alias: tra_v_call
+    owner: AlphaChainComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_v_gene:
+    name: tra_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_gene
+    alias: tra_v_gene
+    owner: AlphaChainComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_v_subgroup:
+    name: tra_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_subgroup
+    alias: tra_v_subgroup
+    owner: AlphaChainComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_j_call:
+    name: tra_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_call
+    alias: tra_j_call
+    owner: AlphaChainComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_j_gene:
+    name: tra_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_gene
+    alias: tra_j_gene
+    owner: AlphaChainComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_j_subgroup:
+    name: tra_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_subgroup
+    alias: tra_j_subgroup
+    owner: AlphaChainComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_c_call:
+    name: tra_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: c_call
+    alias: tra_c_call
+    owner: AlphaChainComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
   tra_junction_aa:
     name: tra_junction_aa
     from_schema: https://github.com/airr-knowledge/ak-schema
     rank: 1000
     is_a: junction_aa
     alias: tra_junction_aa
+    owner: AlphaChainComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_cdr1_aa:
+    name: tra_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr1_aa
+    alias: tra_cdr1_aa
+    owner: AlphaChainComposite
+    domain_of:
+    - AlphaChainComposite
+    range: string
+  tra_cdr2_aa:
+    name: tra_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr2_aa
+    alias: tra_cdr2_aa
     owner: AlphaChainComposite
     domain_of:
     - AlphaChainComposite

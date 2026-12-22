@@ -200,6 +200,9 @@
 <svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25Z"></path></svg>
 </a>
 <h1 id="class-gammachaincomposite">Class: GammaChainComposite</h1>
+<ul>
+<li><strong>NOTE</strong>: this is an abstract class and should not be instantiated directly</li>
+</ul>
 <p>URI: <a href="https://github.com/airr-knowledge/ak-schema/GammaChainComposite">ak_schema:GammaChainComposite</a></p>
 <div class="mermaid"> classDiagram
     class GammaChainComposite
@@ -223,9 +226,38 @@
     click SpeciesOntology href "../SpeciesOntology"
 
 
+      GammaChainComposite : trg_akc_id
+
+
+
+
+    GammaChainComposite --&gt; "0..1" CanonicalGammaChain : trg_akc_id
+    click CanonicalGammaChain href "../CanonicalGammaChain"
+
+
+      GammaChainComposite : trg_c_call
+
+      GammaChainComposite : trg_cdr1_aa
+
+      GammaChainComposite : trg_cdr2_aa
+
+      GammaChainComposite : trg_j_call
+
+      GammaChainComposite : trg_j_gene
+
+      GammaChainComposite : trg_j_subgroup
+
       GammaChainComposite : trg_junction_aa
 
       GammaChainComposite : trg_sequence
+
+      GammaChainComposite : trg_sequence_aa
+
+      GammaChainComposite : trg_v_call
+
+      GammaChainComposite : trg_v_gene
+
+      GammaChainComposite : trg_v_subgroup
 
 
 </div>
@@ -251,13 +283,79 @@
 </thead>
 <tbody>
 <tr>
+<td><a href="../trg_akc_id/">trg_akc_id</a></td>
+<td>0..1 <br/> <a href="../CanonicalGammaChain/">CanonicalGammaChain</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
 <td><a href="../trg_sequence/">trg_sequence</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td>direct</td>
 </tr>
 <tr>
+<td><a href="../trg_sequence_aa/">trg_sequence_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../trg_v_call/">trg_v_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../trg_v_gene/">trg_v_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../trg_v_subgroup/">trg_v_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../trg_j_call/">trg_j_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../trg_j_gene/">trg_j_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../trg_j_subgroup/">trg_j_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../trg_c_call/">trg_c_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
 <td><a href="../trg_junction_aa/">trg_junction_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../trg_cdr1_aa/">trg_cdr1_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../trg_cdr2_aa/">trg_cdr2_aa</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td>direct</td>
@@ -307,9 +405,21 @@
 <pre><code class="language-yaml">name: GammaChainComposite
 from_schema: https://github.com/airr-knowledge/ak-schema
 is_a: ChainComposite
+abstract: true
 slots:
+- trg_akc_id
 - trg_sequence
+- trg_sequence_aa
+- trg_v_call
+- trg_v_gene
+- trg_v_subgroup
+- trg_j_call
+- trg_j_gene
+- trg_j_subgroup
+- trg_c_call
 - trg_junction_aa
+- trg_cdr1_aa
+- trg_cdr2_aa
 
 </code></pre>
 </details>
@@ -318,7 +428,17 @@ slots:
 <pre><code class="language-yaml">name: GammaChainComposite
 from_schema: https://github.com/airr-knowledge/ak-schema
 is_a: ChainComposite
+abstract: true
 attributes:
+  trg_akc_id:
+    name: trg_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    alias: trg_akc_id
+    owner: GammaChainComposite
+    domain_of:
+    - GammaChainComposite
+    range: CanonicalGammaChain
   trg_sequence:
     name: trg_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
@@ -329,12 +449,112 @@ attributes:
     domain_of:
     - GammaChainComposite
     range: string
+  trg_sequence_aa:
+    name: trg_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: sequence_aa
+    alias: trg_sequence_aa
+    owner: GammaChainComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_v_call:
+    name: trg_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_call
+    alias: trg_v_call
+    owner: GammaChainComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_v_gene:
+    name: trg_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_gene
+    alias: trg_v_gene
+    owner: GammaChainComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_v_subgroup:
+    name: trg_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_subgroup
+    alias: trg_v_subgroup
+    owner: GammaChainComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_j_call:
+    name: trg_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_call
+    alias: trg_j_call
+    owner: GammaChainComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_j_gene:
+    name: trg_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_gene
+    alias: trg_j_gene
+    owner: GammaChainComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_j_subgroup:
+    name: trg_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_subgroup
+    alias: trg_j_subgroup
+    owner: GammaChainComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_c_call:
+    name: trg_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: c_call
+    alias: trg_c_call
+    owner: GammaChainComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
   trg_junction_aa:
     name: trg_junction_aa
     from_schema: https://github.com/airr-knowledge/ak-schema
     rank: 1000
     is_a: junction_aa
     alias: trg_junction_aa
+    owner: GammaChainComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_cdr1_aa:
+    name: trg_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr1_aa
+    alias: trg_cdr1_aa
+    owner: GammaChainComposite
+    domain_of:
+    - GammaChainComposite
+    range: string
+  trg_cdr2_aa:
+    name: trg_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr2_aa
+    alias: trg_cdr2_aa
     owner: GammaChainComposite
     domain_of:
     - GammaChainComposite

@@ -232,13 +232,73 @@
     click Epitope href "../Epitope"
 
 
+      PairedHeavyLambdaBCRComplexComposite : igh_akc_id
+
+
+
+
+    PairedHeavyLambdaBCRComplexComposite --&gt; "0..1" CanonicalHeavyChain : igh_akc_id
+    click CanonicalHeavyChain href "../CanonicalHeavyChain"
+
+
+      PairedHeavyLambdaBCRComplexComposite : igh_c_call
+
+      PairedHeavyLambdaBCRComplexComposite : igh_cdr1_aa
+
+      PairedHeavyLambdaBCRComplexComposite : igh_cdr2_aa
+
+      PairedHeavyLambdaBCRComplexComposite : igh_d_call
+
+      PairedHeavyLambdaBCRComplexComposite : igh_j_call
+
+      PairedHeavyLambdaBCRComplexComposite : igh_j_gene
+
+      PairedHeavyLambdaBCRComplexComposite : igh_j_subgroup
+
       PairedHeavyLambdaBCRComplexComposite : igh_junction_aa
 
       PairedHeavyLambdaBCRComplexComposite : igh_sequence
 
+      PairedHeavyLambdaBCRComplexComposite : igh_sequence_aa
+
+      PairedHeavyLambdaBCRComplexComposite : igh_v_call
+
+      PairedHeavyLambdaBCRComplexComposite : igh_v_gene
+
+      PairedHeavyLambdaBCRComplexComposite : igh_v_subgroup
+
+      PairedHeavyLambdaBCRComplexComposite : igl_akc_id
+
+
+
+
+    PairedHeavyLambdaBCRComplexComposite --&gt; "0..1" CanonicalLambdaChain : igl_akc_id
+    click CanonicalLambdaChain href "../CanonicalLambdaChain"
+
+
+      PairedHeavyLambdaBCRComplexComposite : igl_c_call
+
+      PairedHeavyLambdaBCRComplexComposite : igl_cdr1_aa
+
+      PairedHeavyLambdaBCRComplexComposite : igl_cdr2_aa
+
+      PairedHeavyLambdaBCRComplexComposite : igl_j_call
+
+      PairedHeavyLambdaBCRComplexComposite : igl_j_gene
+
+      PairedHeavyLambdaBCRComplexComposite : igl_j_subgroup
+
       PairedHeavyLambdaBCRComplexComposite : igl_junction_aa
 
       PairedHeavyLambdaBCRComplexComposite : igl_sequence
+
+      PairedHeavyLambdaBCRComplexComposite : igl_sequence_aa
+
+      PairedHeavyLambdaBCRComplexComposite : igl_v_call
+
+      PairedHeavyLambdaBCRComplexComposite : igl_v_gene
+
+      PairedHeavyLambdaBCRComplexComposite : igl_v_subgroup
 
       PairedHeavyLambdaBCRComplexComposite : species
 
@@ -285,7 +345,67 @@
 <td><a href="../HeavyLambdaBCRComplexComposite/">HeavyLambdaBCRComplexComposite</a></td>
 </tr>
 <tr>
+<td><a href="../igh_akc_id/">igh_akc_id</a></td>
+<td>0..1 <br/> <a href="../CanonicalHeavyChain/">CanonicalHeavyChain</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
 <td><a href="../igh_sequence/">igh_sequence</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_sequence_aa/">igh_sequence_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_v_call/">igh_v_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_v_gene/">igh_v_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_v_subgroup/">igh_v_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_d_call/">igh_d_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_j_call/">igh_j_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_j_gene/">igh_j_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_j_subgroup/">igh_j_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_c_call/">igh_c_call</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
@@ -297,13 +417,91 @@
 <td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
 </tr>
 <tr>
+<td><a href="../igh_cdr1_aa/">igh_cdr1_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igh_cdr2_aa/">igh_cdr2_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../HeavyChainComposite/">HeavyChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igl_akc_id/">igl_akc_id</a></td>
+<td>0..1 <br/> <a href="../CanonicalLambdaChain/">CanonicalLambdaChain</a></td>
+<td></td>
+<td><a href="../LambdaChainComposite/">LambdaChainComposite</a></td>
+</tr>
+<tr>
 <td><a href="../igl_sequence/">igl_sequence</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td><a href="../LambdaChainComposite/">LambdaChainComposite</a></td>
 </tr>
 <tr>
+<td><a href="../igl_sequence_aa/">igl_sequence_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../LambdaChainComposite/">LambdaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igl_v_call/">igl_v_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../LambdaChainComposite/">LambdaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igl_v_gene/">igl_v_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../LambdaChainComposite/">LambdaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igl_v_subgroup/">igl_v_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../LambdaChainComposite/">LambdaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igl_j_call/">igl_j_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../LambdaChainComposite/">LambdaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igl_j_gene/">igl_j_gene</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../LambdaChainComposite/">LambdaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igl_j_subgroup/">igl_j_subgroup</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../LambdaChainComposite/">LambdaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igl_c_call/">igl_c_call</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../LambdaChainComposite/">LambdaChainComposite</a></td>
+</tr>
+<tr>
 <td><a href="../igl_junction_aa/">igl_junction_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../LambdaChainComposite/">LambdaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igl_cdr1_aa/">igl_cdr1_aa</a></td>
+<td>0..1 <br/> <a href="../String/">String</a></td>
+<td></td>
+<td><a href="../LambdaChainComposite/">LambdaChainComposite</a></td>
+</tr>
+<tr>
+<td><a href="../igl_cdr2_aa/">igl_cdr2_aa</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td></td>
 <td><a href="../LambdaChainComposite/">LambdaChainComposite</a></td>
@@ -420,12 +618,111 @@ attributes:
     - HeavyLambdaBCRComplexComposite
     - QueryTCR
     range: Epitope
+  igh_akc_id:
+    name: igh_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    alias: igh_akc_id
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: CanonicalHeavyChain
   igh_sequence:
     name: igh_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
     rank: 1000
     is_a: sequence
     alias: igh_sequence
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_sequence_aa:
+    name: igh_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: sequence_aa
+    alias: igh_sequence_aa
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_v_call:
+    name: igh_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_call
+    alias: igh_v_call
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_v_gene:
+    name: igh_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_gene
+    alias: igh_v_gene
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_v_subgroup:
+    name: igh_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_subgroup
+    alias: igh_v_subgroup
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_d_call:
+    name: igh_d_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: d_call
+    alias: igh_d_call
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_j_call:
+    name: igh_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_call
+    alias: igh_j_call
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_j_gene:
+    name: igh_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_gene
+    alias: igh_j_gene
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_j_subgroup:
+    name: igh_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_subgroup
+    alias: igh_j_subgroup
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_c_call:
+    name: igh_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: c_call
+    alias: igh_c_call
     owner: PairedHeavyLambdaBCRComplexComposite
     domain_of:
     - HeavyChainComposite
@@ -440,6 +737,35 @@ attributes:
     domain_of:
     - HeavyChainComposite
     range: string
+  igh_cdr1_aa:
+    name: igh_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr1_aa
+    alias: igh_cdr1_aa
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igh_cdr2_aa:
+    name: igh_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr2_aa
+    alias: igh_cdr2_aa
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - HeavyChainComposite
+    range: string
+  igl_akc_id:
+    name: igl_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    alias: igl_akc_id
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - LambdaChainComposite
+    range: CanonicalLambdaChain
   igl_sequence:
     name: igl_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
@@ -450,12 +776,112 @@ attributes:
     domain_of:
     - LambdaChainComposite
     range: string
+  igl_sequence_aa:
+    name: igl_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: sequence_aa
+    alias: igl_sequence_aa
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - LambdaChainComposite
+    range: string
+  igl_v_call:
+    name: igl_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_call
+    alias: igl_v_call
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - LambdaChainComposite
+    range: string
+  igl_v_gene:
+    name: igl_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_gene
+    alias: igl_v_gene
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - LambdaChainComposite
+    range: string
+  igl_v_subgroup:
+    name: igl_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: v_subgroup
+    alias: igl_v_subgroup
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - LambdaChainComposite
+    range: string
+  igl_j_call:
+    name: igl_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_call
+    alias: igl_j_call
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - LambdaChainComposite
+    range: string
+  igl_j_gene:
+    name: igl_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_gene
+    alias: igl_j_gene
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - LambdaChainComposite
+    range: string
+  igl_j_subgroup:
+    name: igl_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: j_subgroup
+    alias: igl_j_subgroup
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - LambdaChainComposite
+    range: string
+  igl_c_call:
+    name: igl_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: c_call
+    alias: igl_c_call
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - LambdaChainComposite
+    range: string
   igl_junction_aa:
     name: igl_junction_aa
     from_schema: https://github.com/airr-knowledge/ak-schema
     rank: 1000
     is_a: junction_aa
     alias: igl_junction_aa
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - LambdaChainComposite
+    range: string
+  igl_cdr1_aa:
+    name: igl_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr1_aa
+    alias: igl_cdr1_aa
+    owner: PairedHeavyLambdaBCRComplexComposite
+    domain_of:
+    - LambdaChainComposite
+    range: string
+  igl_cdr2_aa:
+    name: igl_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    rank: 1000
+    is_a: cdr2_aa
+    alias: igl_cdr2_aa
     owner: PairedHeavyLambdaBCRComplexComposite
     domain_of:
     - LambdaChainComposite
