@@ -1245,6 +1245,25 @@
       ]
     },
     {
+      "name": "ReceptorKeyEnum",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/ReceptorKeyEnum",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "permissible_values": [
+        {
+          "text": "alpha-beta"
+        },
+        {
+          "text": "gamma-delta"
+        },
+        {
+          "text": "heavy-kappa"
+        },
+        {
+          "text": "heavy-lambda"
+        }
+      ]
+    },
+    {
       "name": "TimePointUnitOntology",
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/TimePointUnitOntology",
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
@@ -2963,7 +2982,6 @@
       "range": "InputOutputDataMap",
       "multivalued": true,
       "inlined": true,
-      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -3642,11 +3660,127 @@
       "@type": "SlotDefinition"
     },
     {
+      "name": "tra_akc_id",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/tra_akc_id",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/tra_akc_id",
+      "owner": "AlphaChainComposite",
+      "domain_of": [
+        "AlphaChainComposite"
+      ],
+      "range": "CanonicalAlphaChain",
+      "@type": "SlotDefinition"
+    },
+    {
       "name": "tra_sequence",
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/tra_sequence",
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
       "is_a": "sequence",
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/tra_sequence",
+      "owner": "AlphaChainComposite",
+      "domain_of": [
+        "AlphaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "tra_sequence_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/tra_sequence_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "sequence_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/tra_sequence_aa",
+      "owner": "AlphaChainComposite",
+      "domain_of": [
+        "AlphaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "tra_v_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/tra_v_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/tra_v_call",
+      "owner": "AlphaChainComposite",
+      "domain_of": [
+        "AlphaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "tra_v_gene",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/tra_v_gene",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_gene",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/tra_v_gene",
+      "owner": "AlphaChainComposite",
+      "domain_of": [
+        "AlphaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "tra_v_subgroup",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/tra_v_subgroup",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_subgroup",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/tra_v_subgroup",
+      "owner": "AlphaChainComposite",
+      "domain_of": [
+        "AlphaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "tra_j_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/tra_j_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/tra_j_call",
+      "owner": "AlphaChainComposite",
+      "domain_of": [
+        "AlphaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "tra_j_gene",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/tra_j_gene",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_gene",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/tra_j_gene",
+      "owner": "AlphaChainComposite",
+      "domain_of": [
+        "AlphaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "tra_j_subgroup",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/tra_j_subgroup",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_subgroup",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/tra_j_subgroup",
+      "owner": "AlphaChainComposite",
+      "domain_of": [
+        "AlphaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "tra_c_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/tra_c_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "c_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/tra_c_call",
       "owner": "AlphaChainComposite",
       "domain_of": [
         "AlphaChainComposite"
@@ -3668,11 +3802,166 @@
       "@type": "SlotDefinition"
     },
     {
+      "name": "tra_cdr1_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/tra_cdr1_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "cdr1_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/tra_cdr1_aa",
+      "owner": "AlphaChainComposite",
+      "domain_of": [
+        "AlphaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "tra_cdr2_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/tra_cdr2_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "cdr2_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/tra_cdr2_aa",
+      "owner": "AlphaChainComposite",
+      "domain_of": [
+        "AlphaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trb_akc_id",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trb_akc_id",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trb_akc_id",
+      "owner": "BetaChainComposite",
+      "domain_of": [
+        "BetaChainComposite"
+      ],
+      "range": "CanonicalBetaChain",
+      "@type": "SlotDefinition"
+    },
+    {
       "name": "trb_sequence",
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/trb_sequence",
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
       "is_a": "sequence",
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/trb_sequence",
+      "owner": "BetaChainComposite",
+      "domain_of": [
+        "BetaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trb_sequence_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trb_sequence_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "sequence_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trb_sequence_aa",
+      "owner": "BetaChainComposite",
+      "domain_of": [
+        "BetaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trb_v_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trb_v_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trb_v_call",
+      "owner": "BetaChainComposite",
+      "domain_of": [
+        "BetaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trb_v_gene",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trb_v_gene",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_gene",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trb_v_gene",
+      "owner": "BetaChainComposite",
+      "domain_of": [
+        "BetaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trb_v_subgroup",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trb_v_subgroup",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_subgroup",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trb_v_subgroup",
+      "owner": "BetaChainComposite",
+      "domain_of": [
+        "BetaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trb_d_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trb_d_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "d_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trb_d_call",
+      "owner": "BetaChainComposite",
+      "domain_of": [
+        "BetaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trb_j_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trb_j_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trb_j_call",
+      "owner": "BetaChainComposite",
+      "domain_of": [
+        "BetaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trb_j_gene",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trb_j_gene",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_gene",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trb_j_gene",
+      "owner": "BetaChainComposite",
+      "domain_of": [
+        "BetaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trb_j_subgroup",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trb_j_subgroup",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_subgroup",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trb_j_subgroup",
+      "owner": "BetaChainComposite",
+      "domain_of": [
+        "BetaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trb_c_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trb_c_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "c_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trb_c_call",
       "owner": "BetaChainComposite",
       "domain_of": [
         "BetaChainComposite"
@@ -3694,11 +3983,166 @@
       "@type": "SlotDefinition"
     },
     {
+      "name": "trb_cdr1_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trb_cdr1_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "cdr1_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trb_cdr1_aa",
+      "owner": "BetaChainComposite",
+      "domain_of": [
+        "BetaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trb_cdr2_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trb_cdr2_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "cdr2_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trb_cdr2_aa",
+      "owner": "BetaChainComposite",
+      "domain_of": [
+        "BetaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trd_akc_id",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trd_akc_id",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trd_akc_id",
+      "owner": "DeltaChainComposite",
+      "domain_of": [
+        "DeltaChainComposite"
+      ],
+      "range": "CanonicalDeltaChain",
+      "@type": "SlotDefinition"
+    },
+    {
       "name": "trd_sequence",
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/trd_sequence",
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
       "is_a": "sequence",
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/trd_sequence",
+      "owner": "DeltaChainComposite",
+      "domain_of": [
+        "DeltaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trd_sequence_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trd_sequence_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "sequence_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trd_sequence_aa",
+      "owner": "DeltaChainComposite",
+      "domain_of": [
+        "DeltaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trd_v_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trd_v_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trd_v_call",
+      "owner": "DeltaChainComposite",
+      "domain_of": [
+        "DeltaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trd_v_gene",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trd_v_gene",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_gene",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trd_v_gene",
+      "owner": "DeltaChainComposite",
+      "domain_of": [
+        "DeltaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trd_v_subgroup",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trd_v_subgroup",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_subgroup",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trd_v_subgroup",
+      "owner": "DeltaChainComposite",
+      "domain_of": [
+        "DeltaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trd_d_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trd_d_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "d_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trd_d_call",
+      "owner": "DeltaChainComposite",
+      "domain_of": [
+        "DeltaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trd_j_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trd_j_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trd_j_call",
+      "owner": "DeltaChainComposite",
+      "domain_of": [
+        "DeltaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trd_j_gene",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trd_j_gene",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_gene",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trd_j_gene",
+      "owner": "DeltaChainComposite",
+      "domain_of": [
+        "DeltaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trd_j_subgroup",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trd_j_subgroup",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_subgroup",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trd_j_subgroup",
+      "owner": "DeltaChainComposite",
+      "domain_of": [
+        "DeltaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trd_c_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trd_c_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "c_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trd_c_call",
       "owner": "DeltaChainComposite",
       "domain_of": [
         "DeltaChainComposite"
@@ -3720,11 +4164,153 @@
       "@type": "SlotDefinition"
     },
     {
+      "name": "trd_cdr1_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trd_cdr1_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "cdr1_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trd_cdr1_aa",
+      "owner": "DeltaChainComposite",
+      "domain_of": [
+        "DeltaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trd_cdr2_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trd_cdr2_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "cdr2_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trd_cdr2_aa",
+      "owner": "DeltaChainComposite",
+      "domain_of": [
+        "DeltaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trg_akc_id",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trg_akc_id",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trg_akc_id",
+      "owner": "GammaChainComposite",
+      "domain_of": [
+        "GammaChainComposite"
+      ],
+      "range": "CanonicalGammaChain",
+      "@type": "SlotDefinition"
+    },
+    {
       "name": "trg_sequence",
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/trg_sequence",
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
       "is_a": "sequence",
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/trg_sequence",
+      "owner": "GammaChainComposite",
+      "domain_of": [
+        "GammaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trg_sequence_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trg_sequence_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "sequence_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trg_sequence_aa",
+      "owner": "GammaChainComposite",
+      "domain_of": [
+        "GammaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trg_v_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trg_v_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trg_v_call",
+      "owner": "GammaChainComposite",
+      "domain_of": [
+        "GammaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trg_v_gene",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trg_v_gene",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_gene",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trg_v_gene",
+      "owner": "GammaChainComposite",
+      "domain_of": [
+        "GammaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trg_v_subgroup",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trg_v_subgroup",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_subgroup",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trg_v_subgroup",
+      "owner": "GammaChainComposite",
+      "domain_of": [
+        "GammaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trg_j_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trg_j_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trg_j_call",
+      "owner": "GammaChainComposite",
+      "domain_of": [
+        "GammaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trg_j_gene",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trg_j_gene",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_gene",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trg_j_gene",
+      "owner": "GammaChainComposite",
+      "domain_of": [
+        "GammaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trg_j_subgroup",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trg_j_subgroup",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_subgroup",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trg_j_subgroup",
+      "owner": "GammaChainComposite",
+      "domain_of": [
+        "GammaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trg_c_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trg_c_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "c_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trg_c_call",
       "owner": "GammaChainComposite",
       "domain_of": [
         "GammaChainComposite"
@@ -3746,11 +4332,166 @@
       "@type": "SlotDefinition"
     },
     {
+      "name": "trg_cdr1_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trg_cdr1_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "cdr1_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trg_cdr1_aa",
+      "owner": "GammaChainComposite",
+      "domain_of": [
+        "GammaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "trg_cdr2_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/trg_cdr2_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "cdr2_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/trg_cdr2_aa",
+      "owner": "GammaChainComposite",
+      "domain_of": [
+        "GammaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igh_akc_id",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igh_akc_id",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igh_akc_id",
+      "owner": "HeavyChainComposite",
+      "domain_of": [
+        "HeavyChainComposite"
+      ],
+      "range": "CanonicalHeavyChain",
+      "@type": "SlotDefinition"
+    },
+    {
       "name": "igh_sequence",
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/igh_sequence",
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
       "is_a": "sequence",
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/igh_sequence",
+      "owner": "HeavyChainComposite",
+      "domain_of": [
+        "HeavyChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igh_sequence_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igh_sequence_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "sequence_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igh_sequence_aa",
+      "owner": "HeavyChainComposite",
+      "domain_of": [
+        "HeavyChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igh_v_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igh_v_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igh_v_call",
+      "owner": "HeavyChainComposite",
+      "domain_of": [
+        "HeavyChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igh_v_gene",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igh_v_gene",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_gene",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igh_v_gene",
+      "owner": "HeavyChainComposite",
+      "domain_of": [
+        "HeavyChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igh_v_subgroup",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igh_v_subgroup",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_subgroup",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igh_v_subgroup",
+      "owner": "HeavyChainComposite",
+      "domain_of": [
+        "HeavyChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igh_d_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igh_d_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "d_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igh_d_call",
+      "owner": "HeavyChainComposite",
+      "domain_of": [
+        "HeavyChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igh_j_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igh_j_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igh_j_call",
+      "owner": "HeavyChainComposite",
+      "domain_of": [
+        "HeavyChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igh_j_gene",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igh_j_gene",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_gene",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igh_j_gene",
+      "owner": "HeavyChainComposite",
+      "domain_of": [
+        "HeavyChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igh_j_subgroup",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igh_j_subgroup",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_subgroup",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igh_j_subgroup",
+      "owner": "HeavyChainComposite",
+      "domain_of": [
+        "HeavyChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igh_c_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igh_c_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "c_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igh_c_call",
       "owner": "HeavyChainComposite",
       "domain_of": [
         "HeavyChainComposite"
@@ -3772,11 +4513,153 @@
       "@type": "SlotDefinition"
     },
     {
+      "name": "igh_cdr1_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igh_cdr1_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "cdr1_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igh_cdr1_aa",
+      "owner": "HeavyChainComposite",
+      "domain_of": [
+        "HeavyChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igh_cdr2_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igh_cdr2_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "cdr2_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igh_cdr2_aa",
+      "owner": "HeavyChainComposite",
+      "domain_of": [
+        "HeavyChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igk_akc_id",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igk_akc_id",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igk_akc_id",
+      "owner": "KappaChainComposite",
+      "domain_of": [
+        "KappaChainComposite"
+      ],
+      "range": "CanonicalKappaChain",
+      "@type": "SlotDefinition"
+    },
+    {
       "name": "igk_sequence",
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/igk_sequence",
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
       "is_a": "sequence",
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/igk_sequence",
+      "owner": "KappaChainComposite",
+      "domain_of": [
+        "KappaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igk_sequence_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igk_sequence_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "sequence_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igk_sequence_aa",
+      "owner": "KappaChainComposite",
+      "domain_of": [
+        "KappaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igk_v_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igk_v_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igk_v_call",
+      "owner": "KappaChainComposite",
+      "domain_of": [
+        "KappaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igk_v_gene",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igk_v_gene",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_gene",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igk_v_gene",
+      "owner": "KappaChainComposite",
+      "domain_of": [
+        "KappaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igk_v_subgroup",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igk_v_subgroup",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_subgroup",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igk_v_subgroup",
+      "owner": "KappaChainComposite",
+      "domain_of": [
+        "KappaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igk_j_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igk_j_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igk_j_call",
+      "owner": "KappaChainComposite",
+      "domain_of": [
+        "KappaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igk_j_gene",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igk_j_gene",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_gene",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igk_j_gene",
+      "owner": "KappaChainComposite",
+      "domain_of": [
+        "KappaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igk_j_subgroup",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igk_j_subgroup",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_subgroup",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igk_j_subgroup",
+      "owner": "KappaChainComposite",
+      "domain_of": [
+        "KappaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igk_c_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igk_c_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "c_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igk_c_call",
       "owner": "KappaChainComposite",
       "domain_of": [
         "KappaChainComposite"
@@ -3798,6 +4681,44 @@
       "@type": "SlotDefinition"
     },
     {
+      "name": "igk_cdr1_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igk_cdr1_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "cdr1_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igk_cdr1_aa",
+      "owner": "KappaChainComposite",
+      "domain_of": [
+        "KappaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igk_cdr2_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igk_cdr2_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "cdr2_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igk_cdr2_aa",
+      "owner": "KappaChainComposite",
+      "domain_of": [
+        "KappaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igl_akc_id",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igl_akc_id",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igl_akc_id",
+      "owner": "LambdaChainComposite",
+      "domain_of": [
+        "LambdaChainComposite"
+      ],
+      "range": "CanonicalLambdaChain",
+      "@type": "SlotDefinition"
+    },
+    {
       "name": "igl_sequence",
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/igl_sequence",
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
@@ -3811,11 +4732,141 @@
       "@type": "SlotDefinition"
     },
     {
+      "name": "igl_sequence_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igl_sequence_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "sequence_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igl_sequence_aa",
+      "owner": "LambdaChainComposite",
+      "domain_of": [
+        "LambdaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igl_v_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igl_v_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igl_v_call",
+      "owner": "LambdaChainComposite",
+      "domain_of": [
+        "LambdaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igl_v_gene",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igl_v_gene",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_gene",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igl_v_gene",
+      "owner": "LambdaChainComposite",
+      "domain_of": [
+        "LambdaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igl_v_subgroup",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igl_v_subgroup",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "v_subgroup",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igl_v_subgroup",
+      "owner": "LambdaChainComposite",
+      "domain_of": [
+        "LambdaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igl_j_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igl_j_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igl_j_call",
+      "owner": "LambdaChainComposite",
+      "domain_of": [
+        "LambdaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igl_j_gene",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igl_j_gene",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_gene",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igl_j_gene",
+      "owner": "LambdaChainComposite",
+      "domain_of": [
+        "LambdaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igl_j_subgroup",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igl_j_subgroup",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "j_subgroup",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igl_j_subgroup",
+      "owner": "LambdaChainComposite",
+      "domain_of": [
+        "LambdaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igl_c_call",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igl_c_call",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "c_call",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igl_c_call",
+      "owner": "LambdaChainComposite",
+      "domain_of": [
+        "LambdaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
       "name": "igl_junction_aa",
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/igl_junction_aa",
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
       "is_a": "junction_aa",
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/igl_junction_aa",
+      "owner": "LambdaChainComposite",
+      "domain_of": [
+        "LambdaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igl_cdr1_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igl_cdr1_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "cdr1_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igl_cdr1_aa",
+      "owner": "LambdaChainComposite",
+      "domain_of": [
+        "LambdaChainComposite"
+      ],
+      "range": "string",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "igl_cdr2_aa",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/igl_cdr2_aa",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "cdr2_aa",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/igl_cdr2_aa",
       "owner": "LambdaChainComposite",
       "domain_of": [
         "LambdaChainComposite"
@@ -3863,6 +4914,251 @@
         "ChainSimilarity"
       ],
       "range": "ChainSimilarityTypeEnum",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "host_species",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/host_species",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/host_species",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "TaxonomicSpecies",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "receptor_key",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/receptor_key",
+      "description": "Receptor type",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/receptor_key",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "ReceptorKeyEnum",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_complexes",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_complexes",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_complexes",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_receptors",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_receptors",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_receptors",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_paired_chains",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_paired_chains",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_paired_chains",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_alpha_chains",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_alpha_chains",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_alpha_chains",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_beta_chains",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_beta_chains",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_beta_chains",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_gamma_chains",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_gamma_chains",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_gamma_chains",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_delta_chains",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_delta_chains",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_delta_chains",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_heavy_chains",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_heavy_chains",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_heavy_chains",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_kappa_chains",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_kappa_chains",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_kappa_chains",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_lambda_chains",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_lambda_chains",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_lambda_chains",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_antigens",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_antigens",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_antigens",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_epitopes",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_epitopes",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_epitopes",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_epitope_antigens",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_epitope_antigens",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_epitope_antigens",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_assays",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_assays",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_assays",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_investigations",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_investigations",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_investigations",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_participants",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_participants",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_participants",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_humans",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_humans",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_humans",
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_mice",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_mice",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_mice",
+      "range": "integer",
+      "@type": "SlotDefinition"
+    },
+    {
+      "name": "num_of_specimens",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/num_of_specimens",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/num_of_specimens",
+      "owner": "SummaryStatistics",
+      "domain_of": [
+        "SummaryStatistics"
+      ],
+      "range": "integer",
       "@type": "SlotDefinition"
     },
     {
@@ -6690,7 +7986,6 @@
       ],
       "range": "SubjectGenotype",
       "inlined": true,
-      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -8227,7 +9522,6 @@
       ],
       "range": "Subject",
       "inlined": true,
-      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -8293,7 +9587,6 @@
       ],
       "range": "TimePoint",
       "inlined": true,
-      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -11429,7 +12722,6 @@
       "range": "Node",
       "multivalued": true,
       "inlined": true,
-      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -12297,7 +13589,6 @@
       "range": "InputOutputDataMap",
       "multivalued": true,
       "inlined": true,
-      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -12787,7 +14078,6 @@
       ],
       "range": "QueryTCR",
       "inlined": true,
-      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -12801,7 +14091,6 @@
       ],
       "range": "QueryIG",
       "inlined": true,
-      "inlined_as_list": true,
       "@type": "SlotDefinition"
     },
     {
@@ -16479,11 +17768,23 @@
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/AlphaChainComposite",
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
       "is_a": "ChainComposite",
+      "abstract": true,
       "slots": [
         "akc_id",
         "species",
+        "tra_akc_id",
         "tra_sequence",
-        "tra_junction_aa"
+        "tra_sequence_aa",
+        "tra_v_call",
+        "tra_v_gene",
+        "tra_v_subgroup",
+        "tra_j_call",
+        "tra_j_gene",
+        "tra_j_subgroup",
+        "tra_c_call",
+        "tra_junction_aa",
+        "tra_cdr1_aa",
+        "tra_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/AlphaChainComposite",
@@ -16494,11 +17795,24 @@
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/BetaChainComposite",
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
       "is_a": "ChainComposite",
+      "abstract": true,
       "slots": [
         "akc_id",
         "species",
+        "trb_akc_id",
         "trb_sequence",
-        "trb_junction_aa"
+        "trb_sequence_aa",
+        "trb_v_call",
+        "trb_v_gene",
+        "trb_v_subgroup",
+        "trb_d_call",
+        "trb_j_call",
+        "trb_j_gene",
+        "trb_j_subgroup",
+        "trb_c_call",
+        "trb_junction_aa",
+        "trb_cdr1_aa",
+        "trb_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/BetaChainComposite",
@@ -16509,11 +17823,24 @@
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/DeltaChainComposite",
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
       "is_a": "ChainComposite",
+      "abstract": true,
       "slots": [
         "akc_id",
         "species",
+        "trd_akc_id",
         "trd_sequence",
-        "trd_junction_aa"
+        "trd_sequence_aa",
+        "trd_v_call",
+        "trd_v_gene",
+        "trd_v_subgroup",
+        "trd_d_call",
+        "trd_j_call",
+        "trd_j_gene",
+        "trd_j_subgroup",
+        "trd_c_call",
+        "trd_junction_aa",
+        "trd_cdr1_aa",
+        "trd_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/DeltaChainComposite",
@@ -16524,11 +17851,23 @@
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/GammaChainComposite",
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
       "is_a": "ChainComposite",
+      "abstract": true,
       "slots": [
         "akc_id",
         "species",
+        "trg_akc_id",
         "trg_sequence",
-        "trg_junction_aa"
+        "trg_sequence_aa",
+        "trg_v_call",
+        "trg_v_gene",
+        "trg_v_subgroup",
+        "trg_j_call",
+        "trg_j_gene",
+        "trg_j_subgroup",
+        "trg_c_call",
+        "trg_junction_aa",
+        "trg_cdr1_aa",
+        "trg_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/GammaChainComposite",
@@ -16549,10 +17888,33 @@
         "epitope",
         "mhc",
         "species",
+        "tra_akc_id",
         "tra_sequence",
+        "tra_sequence_aa",
+        "tra_v_call",
+        "tra_v_gene",
+        "tra_v_subgroup",
+        "tra_j_call",
+        "tra_j_gene",
+        "tra_j_subgroup",
+        "tra_c_call",
         "tra_junction_aa",
+        "tra_cdr1_aa",
+        "tra_cdr2_aa",
+        "trb_akc_id",
         "trb_sequence",
-        "trb_junction_aa"
+        "trb_sequence_aa",
+        "trb_v_call",
+        "trb_v_gene",
+        "trb_v_subgroup",
+        "trb_d_call",
+        "trb_j_call",
+        "trb_j_gene",
+        "trb_j_subgroup",
+        "trb_c_call",
+        "trb_junction_aa",
+        "trb_cdr1_aa",
+        "trb_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/AlphaBetaTCRComplexComposite",
@@ -16573,10 +17935,33 @@
         "epitope",
         "mhc",
         "species",
+        "trg_akc_id",
         "trg_sequence",
+        "trg_sequence_aa",
+        "trg_v_call",
+        "trg_v_gene",
+        "trg_v_subgroup",
+        "trg_j_call",
+        "trg_j_gene",
+        "trg_j_subgroup",
+        "trg_c_call",
         "trg_junction_aa",
+        "trg_cdr1_aa",
+        "trg_cdr2_aa",
+        "trd_akc_id",
         "trd_sequence",
-        "trd_junction_aa"
+        "trd_sequence_aa",
+        "trd_v_call",
+        "trd_v_gene",
+        "trd_v_subgroup",
+        "trd_d_call",
+        "trd_j_call",
+        "trd_j_gene",
+        "trd_j_subgroup",
+        "trd_c_call",
+        "trd_junction_aa",
+        "trd_cdr1_aa",
+        "trd_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/GammaDeltaTCRComplexComposite",
@@ -16590,8 +17975,20 @@
       "slots": [
         "akc_id",
         "species",
+        "igh_akc_id",
         "igh_sequence",
-        "igh_junction_aa"
+        "igh_sequence_aa",
+        "igh_v_call",
+        "igh_v_gene",
+        "igh_v_subgroup",
+        "igh_d_call",
+        "igh_j_call",
+        "igh_j_gene",
+        "igh_j_subgroup",
+        "igh_c_call",
+        "igh_junction_aa",
+        "igh_cdr1_aa",
+        "igh_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/HeavyChainComposite",
@@ -16605,8 +18002,19 @@
       "slots": [
         "akc_id",
         "species",
+        "igk_akc_id",
         "igk_sequence",
-        "igk_junction_aa"
+        "igk_sequence_aa",
+        "igk_v_call",
+        "igk_v_gene",
+        "igk_v_subgroup",
+        "igk_j_call",
+        "igk_j_gene",
+        "igk_j_subgroup",
+        "igk_c_call",
+        "igk_junction_aa",
+        "igk_cdr1_aa",
+        "igk_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/KappaChainComposite",
@@ -16620,8 +18028,19 @@
       "slots": [
         "akc_id",
         "species",
+        "igl_akc_id",
         "igl_sequence",
-        "igl_junction_aa"
+        "igl_sequence_aa",
+        "igl_v_call",
+        "igl_v_gene",
+        "igl_v_subgroup",
+        "igl_j_call",
+        "igl_j_gene",
+        "igl_j_subgroup",
+        "igl_c_call",
+        "igl_junction_aa",
+        "igl_cdr1_aa",
+        "igl_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/LambdaChainComposite",
@@ -16641,10 +18060,33 @@
         "antigen",
         "epitope",
         "species",
+        "igh_akc_id",
         "igh_sequence",
+        "igh_sequence_aa",
+        "igh_v_call",
+        "igh_v_gene",
+        "igh_v_subgroup",
+        "igh_d_call",
+        "igh_j_call",
+        "igh_j_gene",
+        "igh_j_subgroup",
+        "igh_c_call",
         "igh_junction_aa",
+        "igh_cdr1_aa",
+        "igh_cdr2_aa",
+        "igk_akc_id",
         "igk_sequence",
-        "igk_junction_aa"
+        "igk_sequence_aa",
+        "igk_v_call",
+        "igk_v_gene",
+        "igk_v_subgroup",
+        "igk_j_call",
+        "igk_j_gene",
+        "igk_j_subgroup",
+        "igk_c_call",
+        "igk_junction_aa",
+        "igk_cdr1_aa",
+        "igk_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/HeavyKappaBCRComplexComposite",
@@ -16664,10 +18106,33 @@
         "antigen",
         "epitope",
         "species",
+        "igh_akc_id",
         "igh_sequence",
+        "igh_sequence_aa",
+        "igh_v_call",
+        "igh_v_gene",
+        "igh_v_subgroup",
+        "igh_d_call",
+        "igh_j_call",
+        "igh_j_gene",
+        "igh_j_subgroup",
+        "igh_c_call",
         "igh_junction_aa",
+        "igh_cdr1_aa",
+        "igh_cdr2_aa",
+        "igl_akc_id",
         "igl_sequence",
-        "igl_junction_aa"
+        "igl_sequence_aa",
+        "igl_v_call",
+        "igl_v_gene",
+        "igl_v_subgroup",
+        "igl_j_call",
+        "igl_j_gene",
+        "igl_j_subgroup",
+        "igl_c_call",
+        "igl_junction_aa",
+        "igl_cdr1_aa",
+        "igl_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/HeavyLambdaBCRComplexComposite",
@@ -16684,10 +18149,33 @@
         "epitope",
         "mhc",
         "species",
+        "tra_akc_id",
         "tra_sequence",
+        "tra_sequence_aa",
+        "tra_v_call",
+        "tra_v_gene",
+        "tra_v_subgroup",
+        "tra_j_call",
+        "tra_j_gene",
+        "tra_j_subgroup",
+        "tra_c_call",
         "tra_junction_aa",
+        "tra_cdr1_aa",
+        "tra_cdr2_aa",
+        "trb_akc_id",
         "trb_sequence",
-        "trb_junction_aa"
+        "trb_sequence_aa",
+        "trb_v_call",
+        "trb_v_gene",
+        "trb_v_subgroup",
+        "trb_d_call",
+        "trb_j_call",
+        "trb_j_gene",
+        "trb_j_subgroup",
+        "trb_c_call",
+        "trb_junction_aa",
+        "trb_cdr1_aa",
+        "trb_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/PairedAlphaBetaTCRComplexComposite",
@@ -16704,10 +18192,33 @@
         "epitope",
         "mhc",
         "species",
+        "trg_akc_id",
         "trg_sequence",
+        "trg_sequence_aa",
+        "trg_v_call",
+        "trg_v_gene",
+        "trg_v_subgroup",
+        "trg_j_call",
+        "trg_j_gene",
+        "trg_j_subgroup",
+        "trg_c_call",
         "trg_junction_aa",
+        "trg_cdr1_aa",
+        "trg_cdr2_aa",
+        "trd_akc_id",
         "trd_sequence",
-        "trd_junction_aa"
+        "trd_sequence_aa",
+        "trd_v_call",
+        "trd_v_gene",
+        "trd_v_subgroup",
+        "trd_d_call",
+        "trd_j_call",
+        "trd_j_gene",
+        "trd_j_subgroup",
+        "trd_c_call",
+        "trd_junction_aa",
+        "trd_cdr1_aa",
+        "trd_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/PairedGammaDeltaTCRComplexComposite",
@@ -16723,10 +18234,33 @@
         "antigen",
         "epitope",
         "species",
+        "igh_akc_id",
         "igh_sequence",
+        "igh_sequence_aa",
+        "igh_v_call",
+        "igh_v_gene",
+        "igh_v_subgroup",
+        "igh_d_call",
+        "igh_j_call",
+        "igh_j_gene",
+        "igh_j_subgroup",
+        "igh_c_call",
         "igh_junction_aa",
+        "igh_cdr1_aa",
+        "igh_cdr2_aa",
+        "igk_akc_id",
         "igk_sequence",
-        "igk_junction_aa"
+        "igk_sequence_aa",
+        "igk_v_call",
+        "igk_v_gene",
+        "igk_v_subgroup",
+        "igk_j_call",
+        "igk_j_gene",
+        "igk_j_subgroup",
+        "igk_c_call",
+        "igk_junction_aa",
+        "igk_cdr1_aa",
+        "igk_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/PairedHeavyKappaBCRComplexComposite",
@@ -16742,10 +18276,33 @@
         "antigen",
         "epitope",
         "species",
+        "igh_akc_id",
         "igh_sequence",
+        "igh_sequence_aa",
+        "igh_v_call",
+        "igh_v_gene",
+        "igh_v_subgroup",
+        "igh_d_call",
+        "igh_j_call",
+        "igh_j_gene",
+        "igh_j_subgroup",
+        "igh_c_call",
         "igh_junction_aa",
+        "igh_cdr1_aa",
+        "igh_cdr2_aa",
+        "igl_akc_id",
         "igl_sequence",
-        "igl_junction_aa"
+        "igl_sequence_aa",
+        "igl_v_call",
+        "igl_v_gene",
+        "igl_v_subgroup",
+        "igl_j_call",
+        "igl_j_gene",
+        "igl_j_subgroup",
+        "igl_c_call",
+        "igl_junction_aa",
+        "igl_cdr1_aa",
+        "igl_cdr2_aa"
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/PairedHeavyLambdaBCRComplexComposite",
@@ -16880,6 +18437,35 @@
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/ChainSimilarity",
+      "@type": "ClassDefinition"
+    },
+    {
+      "name": "SummaryStatistics",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/SummaryStatistics",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slots": [
+        "host_species",
+        "receptor_key",
+        "num_of_complexes",
+        "num_of_receptors",
+        "num_of_paired_chains",
+        "num_of_alpha_chains",
+        "num_of_beta_chains",
+        "num_of_gamma_chains",
+        "num_of_delta_chains",
+        "num_of_heavy_chains",
+        "num_of_kappa_chains",
+        "num_of_lambda_chains",
+        "num_of_antigens",
+        "num_of_epitopes",
+        "num_of_epitope_antigens",
+        "num_of_assays",
+        "num_of_investigations",
+        "num_of_participants",
+        "num_of_specimens"
+      ],
+      "slot_usage": {},
+      "class_uri": "https://github.com/airr-knowledge/ak-schema/SummaryStatistics",
       "@type": "ClassDefinition"
     },
     {
@@ -18050,9 +19636,9 @@
   ],
   "metamodel_version": "1.7.0",
   "source_file": "ak_schema.yaml",
-  "source_file_date": "2026-12-17T15:24:31",
-  "source_file_size": 239516,
-  "generation_date": "2026-12-17T15:24:32",
+  "source_file_date": "2026-12-19T01:25:44",
+  "source_file_size": 253867,
+  "generation_date": "2026-12-19T01:25:46",
   "@type": "SchemaDefinition",
   "@context": [
     "project/jsonld/ak_schema.context.jsonld",

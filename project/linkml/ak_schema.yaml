@@ -136,7 +136,7 @@ types:
     - In RDF serializations, a slot with range of string is treated as a literal or
       type xsd:string.   If you are authoring schemas in LinkML YAML, the type is
       referenced with the lower case "string".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     exact_mappings:
     - schema:Text
     base: str
@@ -147,7 +147,7 @@ types:
     notes:
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "integer".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     exact_mappings:
     - schema:Integer
     base: int
@@ -158,7 +158,7 @@ types:
     notes:
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "boolean".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     exact_mappings:
     - schema:Boolean
     base: Bool
@@ -170,7 +170,7 @@ types:
     notes:
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "float".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     exact_mappings:
     - schema:Float
     base: float
@@ -181,7 +181,7 @@ types:
     notes:
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "double".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     close_mappings:
     - schema:Float
     base: float
@@ -193,7 +193,7 @@ types:
     notes:
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "decimal".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     broad_mappings:
     - schema:Number
     base: Decimal
@@ -206,7 +206,7 @@ types:
     - URI is dateTime because OWL reasoners do not work with straight date or time
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "time".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     exact_mappings:
     - schema:Time
     base: XSDTime
@@ -219,7 +219,7 @@ types:
     - URI is dateTime because OWL reasoners don't work with straight date or time
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "date".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     exact_mappings:
     - schema:Date
     base: XSDDate
@@ -231,7 +231,7 @@ types:
     notes:
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "datetime".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     exact_mappings:
     - schema:DateTime
     base: XSDDateTime
@@ -243,7 +243,7 @@ types:
     notes:
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "date_or_datetime".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     base: str
     uri: linkml:DateOrDatetime
     repr: str
@@ -253,7 +253,7 @@ types:
     notes:
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "uriorcurie".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     base: URIorCURIE
     uri: xsd:anyURI
     repr: str
@@ -267,7 +267,7 @@ types:
     comments:
     - in RDF serializations this MUST be expanded to a URI
     - in non-RDF serializations MAY be serialized as the compact representation
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     base: Curie
     uri: xsd:string
     repr: str
@@ -282,7 +282,7 @@ types:
     - in RDF serializations a slot with range of uri is treated as a literal or type
       xsd:anyURI unless it is an identifier or a reference to an identifier, in which
       case it is translated directly to a node
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     close_mappings:
     - schema:URL
     base: URI
@@ -294,7 +294,7 @@ types:
     notes:
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "ncname".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     base: NCName
     uri: xsd:string
     repr: str
@@ -306,7 +306,7 @@ types:
       lower case "objectidentifier".
     comments:
     - Used for inheritance and type checking
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     base: ElementIdentifier
     uri: shex:iri
     repr: str
@@ -316,7 +316,7 @@ types:
     notes:
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "nodeidentifier".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     base: NodeIdentifier
     uri: shex:nonLiteral
     repr: str
@@ -329,7 +329,7 @@ types:
     notes:
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "jsonpointer".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     base: str
     uri: xsd:string
     repr: str
@@ -342,7 +342,7 @@ types:
     notes:
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "jsonpath".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     base: str
     uri: xsd:string
     repr: str
@@ -355,7 +355,7 @@ types:
     notes:
     - If you are authoring schemas in LinkML YAML, the type is referenced with the
       lower case "sparqlpath".
-    from_schema: https://github.com/airr-knowledge/ak-schema
+    from_schema: https://w3id.org/linkml/types
     base: str
     uri: xsd:string
     repr: str
@@ -895,6 +895,18 @@ enums:
         text: cdr3_exact_aa_match
       cdr3_exact_aa_and_vj_match:
         text: cdr3_exact_aa_and_vj_match
+  ReceptorKeyEnum:
+    name: ReceptorKeyEnum
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    permissible_values:
+      alpha-beta:
+        text: alpha-beta
+      gamma-delta:
+        text: gamma-delta
+      heavy-kappa:
+        text: heavy-kappa
+      heavy-lambda:
+        text: heavy-lambda
   TimePointUnitOntology:
     name: TimePointUnitOntology
     from_schema: https://github.com/airr-knowledge/ak-schema
@@ -2004,62 +2016,382 @@ slots:
     description: Class of the major histocompatibility complex
     from_schema: https://github.com/airr-knowledge/ak-schema
     range: MhcClassEnum
+  tra_akc_id:
+    name: tra_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: CanonicalAlphaChain
   tra_sequence:
     name: tra_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: sequence
+  tra_sequence_aa:
+    name: tra_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: sequence_aa
+  tra_v_call:
+    name: tra_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_call
+  tra_v_gene:
+    name: tra_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_gene
+  tra_v_subgroup:
+    name: tra_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_subgroup
+  tra_j_call:
+    name: tra_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_call
+  tra_j_gene:
+    name: tra_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_gene
+  tra_j_subgroup:
+    name: tra_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_subgroup
+  tra_c_call:
+    name: tra_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: c_call
   tra_junction_aa:
     name: tra_junction_aa
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: junction_aa
+  tra_cdr1_aa:
+    name: tra_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: cdr1_aa
+  tra_cdr2_aa:
+    name: tra_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: cdr2_aa
+  trb_akc_id:
+    name: trb_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: CanonicalBetaChain
   trb_sequence:
     name: trb_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: sequence
+  trb_sequence_aa:
+    name: trb_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: sequence_aa
+  trb_v_call:
+    name: trb_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_call
+  trb_v_gene:
+    name: trb_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_gene
+  trb_v_subgroup:
+    name: trb_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_subgroup
+  trb_d_call:
+    name: trb_d_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: d_call
+  trb_j_call:
+    name: trb_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_call
+  trb_j_gene:
+    name: trb_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_gene
+  trb_j_subgroup:
+    name: trb_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_subgroup
+  trb_c_call:
+    name: trb_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: c_call
   trb_junction_aa:
     name: trb_junction_aa
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: junction_aa
+  trb_cdr1_aa:
+    name: trb_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: cdr1_aa
+  trb_cdr2_aa:
+    name: trb_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: cdr2_aa
+  trd_akc_id:
+    name: trd_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: CanonicalDeltaChain
   trd_sequence:
     name: trd_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: sequence
+  trd_sequence_aa:
+    name: trd_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: sequence_aa
+  trd_v_call:
+    name: trd_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_call
+  trd_v_gene:
+    name: trd_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_gene
+  trd_v_subgroup:
+    name: trd_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_subgroup
+  trd_d_call:
+    name: trd_d_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: d_call
+  trd_j_call:
+    name: trd_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_call
+  trd_j_gene:
+    name: trd_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_gene
+  trd_j_subgroup:
+    name: trd_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_subgroup
+  trd_c_call:
+    name: trd_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: c_call
   trd_junction_aa:
     name: trd_junction_aa
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: junction_aa
+  trd_cdr1_aa:
+    name: trd_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: cdr1_aa
+  trd_cdr2_aa:
+    name: trd_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: cdr2_aa
+  trg_akc_id:
+    name: trg_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: CanonicalGammaChain
   trg_sequence:
     name: trg_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: sequence
+  trg_sequence_aa:
+    name: trg_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: sequence_aa
+  trg_v_call:
+    name: trg_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_call
+  trg_v_gene:
+    name: trg_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_gene
+  trg_v_subgroup:
+    name: trg_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_subgroup
+  trg_j_call:
+    name: trg_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_call
+  trg_j_gene:
+    name: trg_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_gene
+  trg_j_subgroup:
+    name: trg_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_subgroup
+  trg_c_call:
+    name: trg_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: c_call
   trg_junction_aa:
     name: trg_junction_aa
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: junction_aa
+  trg_cdr1_aa:
+    name: trg_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: cdr1_aa
+  trg_cdr2_aa:
+    name: trg_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: cdr2_aa
+  igh_akc_id:
+    name: igh_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: CanonicalHeavyChain
   igh_sequence:
     name: igh_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: sequence
+  igh_sequence_aa:
+    name: igh_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: sequence_aa
+  igh_v_call:
+    name: igh_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_call
+  igh_v_gene:
+    name: igh_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_gene
+  igh_v_subgroup:
+    name: igh_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_subgroup
+  igh_d_call:
+    name: igh_d_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: d_call
+  igh_j_call:
+    name: igh_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_call
+  igh_j_gene:
+    name: igh_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_gene
+  igh_j_subgroup:
+    name: igh_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_subgroup
+  igh_c_call:
+    name: igh_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: c_call
   igh_junction_aa:
     name: igh_junction_aa
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: junction_aa
+  igh_cdr1_aa:
+    name: igh_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: cdr1_aa
+  igh_cdr2_aa:
+    name: igh_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: cdr2_aa
+  igk_akc_id:
+    name: igk_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: CanonicalKappaChain
   igk_sequence:
     name: igk_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: sequence
+  igk_sequence_aa:
+    name: igk_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: sequence_aa
+  igk_v_call:
+    name: igk_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_call
+  igk_v_gene:
+    name: igk_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_gene
+  igk_v_subgroup:
+    name: igk_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_subgroup
+  igk_j_call:
+    name: igk_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_call
+  igk_j_gene:
+    name: igk_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_gene
+  igk_j_subgroup:
+    name: igk_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_subgroup
+  igk_c_call:
+    name: igk_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: c_call
   igk_junction_aa:
     name: igk_junction_aa
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: junction_aa
+  igk_cdr1_aa:
+    name: igk_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: cdr1_aa
+  igk_cdr2_aa:
+    name: igk_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: cdr2_aa
+  igl_akc_id:
+    name: igl_akc_id
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: CanonicalLambdaChain
   igl_sequence:
     name: igl_sequence
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: sequence
+  igl_sequence_aa:
+    name: igl_sequence_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: sequence_aa
+  igl_v_call:
+    name: igl_v_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_call
+  igl_v_gene:
+    name: igl_v_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_gene
+  igl_v_subgroup:
+    name: igl_v_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: v_subgroup
+  igl_j_call:
+    name: igl_j_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_call
+  igl_j_gene:
+    name: igl_j_gene
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_gene
+  igl_j_subgroup:
+    name: igl_j_subgroup
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: j_subgroup
+  igl_c_call:
+    name: igl_c_call
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: c_call
   igl_junction_aa:
     name: igl_junction_aa
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: junction_aa
+  igl_cdr1_aa:
+    name: igl_cdr1_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: cdr1_aa
+  igl_cdr2_aa:
+    name: igl_cdr2_aa
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    is_a: cdr2_aa
   chain_domain:
     name: chain_domain
     description: Immune receptor chain element in binary relation domain
@@ -2076,6 +2408,91 @@ slots:
     from_schema: https://github.com/airr-knowledge/ak-schema
     slot_uri: rdf:type
     range: ChainSimilarityTypeEnum
+  host_species:
+    name: host_species
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: TaxonomicSpecies
+  receptor_key:
+    name: receptor_key
+    description: Receptor type
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: ReceptorKeyEnum
+  num_of_complexes:
+    name: num_of_complexes
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_receptors:
+    name: num_of_receptors
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_paired_chains:
+    name: num_of_paired_chains
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_alpha_chains:
+    name: num_of_alpha_chains
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_beta_chains:
+    name: num_of_beta_chains
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_gamma_chains:
+    name: num_of_gamma_chains
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_delta_chains:
+    name: num_of_delta_chains
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_heavy_chains:
+    name: num_of_heavy_chains
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_kappa_chains:
+    name: num_of_kappa_chains
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_lambda_chains:
+    name: num_of_lambda_chains
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_antigens:
+    name: num_of_antigens
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_epitopes:
+    name: num_of_epitopes
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_epitope_antigens:
+    name: num_of_epitope_antigens
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_assays:
+    name: num_of_assays
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_investigations:
+    name: num_of_investigations
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_participants:
+    name: num_of_participants
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_humans:
+    name: num_of_humans
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_mice:
+    name: num_of_mice
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
+  num_of_specimens:
+    name: num_of_specimens
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    range: integer
   time_point_label:
     name: time_point_label
     annotations:
@@ -7001,30 +7418,80 @@ classes:
     name: AlphaChainComposite
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: ChainComposite
+    abstract: true
     slots:
+    - tra_akc_id
     - tra_sequence
+    - tra_sequence_aa
+    - tra_v_call
+    - tra_v_gene
+    - tra_v_subgroup
+    - tra_j_call
+    - tra_j_gene
+    - tra_j_subgroup
+    - tra_c_call
     - tra_junction_aa
+    - tra_cdr1_aa
+    - tra_cdr2_aa
   BetaChainComposite:
     name: BetaChainComposite
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: ChainComposite
+    abstract: true
     slots:
+    - trb_akc_id
     - trb_sequence
+    - trb_sequence_aa
+    - trb_v_call
+    - trb_v_gene
+    - trb_v_subgroup
+    - trb_d_call
+    - trb_j_call
+    - trb_j_gene
+    - trb_j_subgroup
+    - trb_c_call
     - trb_junction_aa
+    - trb_cdr1_aa
+    - trb_cdr2_aa
   DeltaChainComposite:
     name: DeltaChainComposite
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: ChainComposite
+    abstract: true
     slots:
+    - trd_akc_id
     - trd_sequence
+    - trd_sequence_aa
+    - trd_v_call
+    - trd_v_gene
+    - trd_v_subgroup
+    - trd_d_call
+    - trd_j_call
+    - trd_j_gene
+    - trd_j_subgroup
+    - trd_c_call
     - trd_junction_aa
+    - trd_cdr1_aa
+    - trd_cdr2_aa
   GammaChainComposite:
     name: GammaChainComposite
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: ChainComposite
+    abstract: true
     slots:
+    - trg_akc_id
     - trg_sequence
+    - trg_sequence_aa
+    - trg_v_call
+    - trg_v_gene
+    - trg_v_subgroup
+    - trg_j_call
+    - trg_j_gene
+    - trg_j_subgroup
+    - trg_c_call
     - trg_junction_aa
+    - trg_cdr1_aa
+    - trg_cdr2_aa
   AlphaBetaTCRComplexComposite:
     name: AlphaBetaTCRComplexComposite
     from_schema: https://github.com/airr-knowledge/ak-schema
@@ -7052,22 +7519,56 @@ classes:
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: ChainComposite
     slots:
+    - igh_akc_id
     - igh_sequence
+    - igh_sequence_aa
+    - igh_v_call
+    - igh_v_gene
+    - igh_v_subgroup
+    - igh_d_call
+    - igh_j_call
+    - igh_j_gene
+    - igh_j_subgroup
+    - igh_c_call
     - igh_junction_aa
+    - igh_cdr1_aa
+    - igh_cdr2_aa
   KappaChainComposite:
     name: KappaChainComposite
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: ChainComposite
     slots:
+    - igk_akc_id
     - igk_sequence
+    - igk_sequence_aa
+    - igk_v_call
+    - igk_v_gene
+    - igk_v_subgroup
+    - igk_j_call
+    - igk_j_gene
+    - igk_j_subgroup
+    - igk_c_call
     - igk_junction_aa
+    - igk_cdr1_aa
+    - igk_cdr2_aa
   LambdaChainComposite:
     name: LambdaChainComposite
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: ChainComposite
     slots:
+    - igl_akc_id
     - igl_sequence
+    - igl_sequence_aa
+    - igl_v_call
+    - igl_v_gene
+    - igl_v_subgroup
+    - igl_j_call
+    - igl_j_gene
+    - igl_j_subgroup
+    - igl_c_call
     - igl_junction_aa
+    - igl_cdr1_aa
+    - igl_cdr2_aa
   HeavyKappaBCRComplexComposite:
     name: HeavyKappaBCRComplexComposite
     from_schema: https://github.com/airr-knowledge/ak-schema
@@ -7149,6 +7650,29 @@ classes:
     is_a: SimilarityCalculation
     slots:
     - chain_similarity_type
+  SummaryStatistics:
+    name: SummaryStatistics
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    slots:
+    - host_species
+    - receptor_key
+    - num_of_complexes
+    - num_of_receptors
+    - num_of_paired_chains
+    - num_of_alpha_chains
+    - num_of_beta_chains
+    - num_of_gamma_chains
+    - num_of_delta_chains
+    - num_of_heavy_chains
+    - num_of_kappa_chains
+    - num_of_lambda_chains
+    - num_of_antigens
+    - num_of_epitopes
+    - num_of_epitope_antigens
+    - num_of_assays
+    - num_of_investigations
+    - num_of_participants
+    - num_of_specimens
   TimePoint:
     name: TimePoint
     from_schema: https://github.com/airr-knowledge/ak-schema
@@ -8106,5 +8630,4 @@ classes:
         range: LifeEvent
         multivalued: true
         inlined: true
-metamodel_version: 1.7.0
 source_file: src/ak_schema/schema/ak_top.yaml

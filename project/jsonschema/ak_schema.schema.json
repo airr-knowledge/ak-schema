@@ -2236,6 +2236,48 @@
                     "$ref": "#/$defs/SpeciesOntology",
                     "description": "Binomial designation of subject's species"
                 },
+                "tra_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "tra_junction_aa": {
                     "type": [
                         "string",
@@ -2248,6 +2290,78 @@
                         "null"
                     ]
                 },
+                "tra_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "trb_junction_aa": {
                     "type": [
                         "string",
@@ -2255,6 +2369,30 @@
                     ]
                 },
                 "trb_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -2300,6 +2438,48 @@
                     "$ref": "#/$defs/SpeciesOntology",
                     "description": "Binomial designation of subject's species"
                 },
+                "tra_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "tra_junction_aa": {
                     "type": [
                         "string",
@@ -2312,6 +2492,78 @@
                         "null"
                     ]
                 },
+                "tra_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "trb_junction_aa": {
                     "type": [
                         "string",
@@ -2319,6 +2571,30 @@
                     ]
                 },
                 "trb_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -2512,37 +2788,6 @@
                 "akc_id"
             ],
             "title": "AlphaChain",
-            "type": "object"
-        },
-        "AlphaChainComposite": {
-            "additionalProperties": false,
-            "description": "",
-            "properties": {
-                "akc_id": {
-                    "description": "A unique identifier for a thing in the AKC.",
-                    "type": "string"
-                },
-                "species": {
-                    "$ref": "#/$defs/SpeciesOntology",
-                    "description": "Binomial designation of subject's species"
-                },
-                "tra_junction_aa": {
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                },
-                "tra_sequence": {
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                }
-            },
-            "required": [
-                "akc_id"
-            ],
-            "title": "AlphaChainComposite",
             "type": "object"
         },
         "AlphaChain__identifier_optional": {
@@ -3539,37 +3784,6 @@
                 "akc_id"
             ],
             "title": "BetaChain",
-            "type": "object"
-        },
-        "BetaChainComposite": {
-            "additionalProperties": false,
-            "description": "",
-            "properties": {
-                "akc_id": {
-                    "description": "A unique identifier for a thing in the AKC.",
-                    "type": "string"
-                },
-                "species": {
-                    "$ref": "#/$defs/SpeciesOntology",
-                    "description": "Binomial designation of subject's species"
-                },
-                "trb_junction_aa": {
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                },
-                "trb_sequence": {
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                }
-            },
-            "required": [
-                "akc_id"
-            ],
-            "title": "BetaChainComposite",
             "type": "object"
         },
         "BetaChain__identifier_optional": {
@@ -6721,37 +6935,6 @@
             "title": "DeltaChain",
             "type": "object"
         },
-        "DeltaChainComposite": {
-            "additionalProperties": false,
-            "description": "",
-            "properties": {
-                "akc_id": {
-                    "description": "A unique identifier for a thing in the AKC.",
-                    "type": "string"
-                },
-                "species": {
-                    "$ref": "#/$defs/SpeciesOntology",
-                    "description": "Binomial designation of subject's species"
-                },
-                "trd_junction_aa": {
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                },
-                "trd_sequence": {
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                }
-            },
-            "required": [
-                "akc_id"
-            ],
-            "title": "DeltaChainComposite",
-            "type": "object"
-        },
         "DeltaChain__identifier_optional": {
             "additionalProperties": false,
             "description": "",
@@ -7317,37 +7500,6 @@
             "title": "GammaChain",
             "type": "object"
         },
-        "GammaChainComposite": {
-            "additionalProperties": false,
-            "description": "",
-            "properties": {
-                "akc_id": {
-                    "description": "A unique identifier for a thing in the AKC.",
-                    "type": "string"
-                },
-                "species": {
-                    "$ref": "#/$defs/SpeciesOntology",
-                    "description": "Binomial designation of subject's species"
-                },
-                "trg_junction_aa": {
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                },
-                "trg_sequence": {
-                    "type": [
-                        "string",
-                        "null"
-                    ]
-                }
-            },
-            "required": [
-                "akc_id"
-            ],
-            "title": "GammaChainComposite",
-            "type": "object"
-        },
         "GammaChain__identifier_optional": {
             "additionalProperties": false,
             "description": "",
@@ -7566,6 +7718,54 @@
                     "$ref": "#/$defs/SpeciesOntology",
                     "description": "Binomial designation of subject's species"
                 },
+                "trd_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "trd_junction_aa": {
                     "type": [
                         "string",
@@ -7578,6 +7778,72 @@
                         "null"
                     ]
                 },
+                "trd_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "trg_junction_aa": {
                     "type": [
                         "string",
@@ -7585,6 +7851,30 @@
                     ]
                 },
                 "trg_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -7630,6 +7920,54 @@
                     "$ref": "#/$defs/SpeciesOntology",
                     "description": "Binomial designation of subject's species"
                 },
+                "trd_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "trd_junction_aa": {
                     "type": [
                         "string",
@@ -7642,6 +7980,72 @@
                         "null"
                     ]
                 },
+                "trd_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "trg_junction_aa": {
                     "type": [
                         "string",
@@ -7649,6 +8053,30 @@
                     ]
                 },
                 "trg_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -8108,6 +8536,54 @@
                     "description": "A unique identifier for a thing in the AKC.",
                     "type": "string"
                 },
+                "igh_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igh_junction_aa": {
                     "type": [
                         "string",
@@ -8115,6 +8591,30 @@
                     ]
                 },
                 "igh_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -8338,6 +8838,54 @@
                         "null"
                     ]
                 },
+                "igh_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igh_junction_aa": {
                     "type": [
                         "string",
@@ -8350,6 +8898,72 @@
                         "null"
                     ]
                 },
+                "igh_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igk_junction_aa": {
                     "type": [
                         "string",
@@ -8357,6 +8971,30 @@
                     ]
                 },
                 "igk_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -8395,6 +9033,54 @@
                         "null"
                     ]
                 },
+                "igh_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igh_junction_aa": {
                     "type": [
                         "string",
@@ -8407,6 +9093,72 @@
                         "null"
                     ]
                 },
+                "igh_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igk_junction_aa": {
                     "type": [
                         "string",
@@ -8414,6 +9166,30 @@
                     ]
                 },
                 "igk_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -8528,6 +9304,54 @@
                         "null"
                     ]
                 },
+                "igh_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igh_junction_aa": {
                     "type": [
                         "string",
@@ -8540,6 +9364,72 @@
                         "null"
                     ]
                 },
+                "igh_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igl_junction_aa": {
                     "type": [
                         "string",
@@ -8547,6 +9437,30 @@
                     ]
                 },
                 "igl_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -8585,6 +9499,54 @@
                         "null"
                     ]
                 },
+                "igh_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igh_junction_aa": {
                     "type": [
                         "string",
@@ -8597,6 +9559,72 @@
                         "null"
                     ]
                 },
+                "igh_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igl_junction_aa": {
                     "type": [
                         "string",
@@ -8604,6 +9632,30 @@
                     ]
                 },
                 "igl_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -9323,6 +10375,48 @@
                     "description": "A unique identifier for a thing in the AKC.",
                     "type": "string"
                 },
+                "igk_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igk_junction_aa": {
                     "type": [
                         "string",
@@ -9330,6 +10424,30 @@
                     ]
                 },
                 "igk_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -9660,6 +10778,48 @@
                     "description": "A unique identifier for a thing in the AKC.",
                     "type": "string"
                 },
+                "igl_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igl_junction_aa": {
                     "type": [
                         "string",
@@ -9667,6 +10827,30 @@
                     ]
                 },
                 "igl_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -10723,6 +11907,48 @@
                     "$ref": "#/$defs/SpeciesOntology",
                     "description": "Binomial designation of subject's species"
                 },
+                "tra_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "tra_junction_aa": {
                     "type": [
                         "string",
@@ -10735,6 +11961,78 @@
                         "null"
                     ]
                 },
+                "tra_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "trb_junction_aa": {
                     "type": [
                         "string",
@@ -10742,6 +12040,30 @@
                     ]
                 },
                 "trb_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -10787,6 +12109,48 @@
                     "$ref": "#/$defs/SpeciesOntology",
                     "description": "Binomial designation of subject's species"
                 },
+                "tra_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "tra_junction_aa": {
                     "type": [
                         "string",
@@ -10799,6 +12163,78 @@
                         "null"
                     ]
                 },
+                "tra_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "tra_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "trb_junction_aa": {
                     "type": [
                         "string",
@@ -10806,6 +12242,30 @@
                     ]
                 },
                 "trb_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trb_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -10849,6 +12309,54 @@
                     "$ref": "#/$defs/SpeciesOntology",
                     "description": "Binomial designation of subject's species"
                 },
+                "trd_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "trd_junction_aa": {
                     "type": [
                         "string",
@@ -10861,6 +12369,72 @@
                         "null"
                     ]
                 },
+                "trd_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "trg_junction_aa": {
                     "type": [
                         "string",
@@ -10868,6 +12442,30 @@
                     ]
                 },
                 "trg_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -10913,6 +12511,54 @@
                     "$ref": "#/$defs/SpeciesOntology",
                     "description": "Binomial designation of subject's species"
                 },
+                "trd_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "trd_junction_aa": {
                     "type": [
                         "string",
@@ -10925,6 +12571,72 @@
                         "null"
                     ]
                 },
+                "trd_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trd_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "trg_junction_aa": {
                     "type": [
                         "string",
@@ -10932,6 +12644,30 @@
                     ]
                 },
                 "trg_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "trg_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -10964,6 +12700,54 @@
                         "null"
                     ]
                 },
+                "igh_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igh_junction_aa": {
                     "type": [
                         "string",
@@ -10976,6 +12760,72 @@
                         "null"
                     ]
                 },
+                "igh_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igk_junction_aa": {
                     "type": [
                         "string",
@@ -10983,6 +12833,30 @@
                     ]
                 },
                 "igk_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -11021,6 +12895,54 @@
                         "null"
                     ]
                 },
+                "igh_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igh_junction_aa": {
                     "type": [
                         "string",
@@ -11033,6 +12955,72 @@
                         "null"
                     ]
                 },
+                "igh_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igk_junction_aa": {
                     "type": [
                         "string",
@@ -11040,6 +13028,30 @@
                     ]
                 },
                 "igk_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igk_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -11076,6 +13088,54 @@
                         "null"
                     ]
                 },
+                "igh_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igh_junction_aa": {
                     "type": [
                         "string",
@@ -11088,6 +13148,72 @@
                         "null"
                     ]
                 },
+                "igh_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igl_junction_aa": {
                     "type": [
                         "string",
@@ -11095,6 +13221,30 @@
                     ]
                 },
                 "igl_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -11133,6 +13283,54 @@
                         "null"
                     ]
                 },
+                "igh_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_d_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igh_junction_aa": {
                     "type": [
                         "string",
@@ -11145,6 +13343,72 @@
                         "null"
                     ]
                 },
+                "igh_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igh_v_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_akc_id": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_c_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_cdr1_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_cdr2_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_j_subgroup": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "igl_junction_aa": {
                     "type": [
                         "string",
@@ -11152,6 +13416,30 @@
                     ]
                 },
                 "igl_sequence": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_sequence_aa": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_call": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_gene": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "igl_v_subgroup": {
                     "type": [
                         "string",
                         "null"
@@ -13262,6 +15550,17 @@
             "title": "Receptor",
             "type": "object"
         },
+        "ReceptorKeyEnum": {
+            "description": "",
+            "enum": [
+                "alpha-beta",
+                "gamma-delta",
+                "heavy-kappa",
+                "heavy-lambda"
+            ],
+            "title": "ReceptorKeyEnum",
+            "type": "string"
+        },
         "ReceptorReactivity": {
             "additionalProperties": false,
             "description": "",
@@ -15212,6 +17511,126 @@
                 }
             },
             "title": "SubjectGenotype",
+            "type": "object"
+        },
+        "SummaryStatistics": {
+            "additionalProperties": false,
+            "description": "",
+            "properties": {
+                "host_species": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
+                "num_of_alpha_chains": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_antigens": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_assays": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_beta_chains": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_complexes": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_delta_chains": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_epitope_antigens": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_epitopes": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_gamma_chains": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_heavy_chains": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_investigations": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_kappa_chains": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_lambda_chains": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_paired_chains": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_participants": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_receptors": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "num_of_specimens": {
+                    "type": [
+                        "integer",
+                        "null"
+                    ]
+                },
+                "receptor_key": {
+                    "$ref": "#/$defs/ReceptorKeyEnum",
+                    "description": "Receptor type"
+                }
+            },
+            "title": "SummaryStatistics",
             "type": "object"
         },
         "TCellReceptorEpitopeBindingAssay": {
