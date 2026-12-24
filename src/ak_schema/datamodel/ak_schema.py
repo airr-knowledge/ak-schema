@@ -1,5 +1,5 @@
 # Auto generated from ak_schema.yaml by pythongen.py version: 0.0.1
-# Generation date: 2026-10-15T19:36:58
+# Generation date: 2026-12-24T19:34:12
 # Schema: ak-schema
 #
 # id: https://github.com/airr-knowledge/ak-schema
@@ -34,14 +34,20 @@ dataclasses._init_fn = dataclasses_init_fn_with_kwargs
 AKC = CurieNamespace('AKC', 'https://airr-knowledge.org/airrkb/api/v1/id/')
 APOLLO_SV = CurieNamespace('APOLLO_SV', 'http://purl.obolibrary.org/obo/APOLLO_SV_')
 BFO = CurieNamespace('BFO', 'http://purl.obolibrary.org/obo/BFO_')
+CHEBI = CurieNamespace('CHEBI', 'http://purl.obolibrary.org/obo/CHEBI_')
 CL = CurieNamespace('CL', 'http://purl.obolibrary.org/obo/CL_')
 DOID = CurieNamespace('DOID', 'http://purl.obolibrary.org/obo/DOID_')
+ECO = CurieNamespace('ECO', 'http://purl.obolibrary.org/obo/ECO_')
 EXO = CurieNamespace('EXO', 'http://purl.obolibrary.org/obo/EXO_')
 GAZ = CurieNamespace('GAZ', 'http://purl.obolibrary.org/obo/GAZ_')
 GO = CurieNamespace('GO', 'http://purl.obolibrary.org/obo/GO_')
 IAO = CurieNamespace('IAO', 'http://purl.obolibrary.org/obo/IAO_')
+IEDB_ASSAY = CurieNamespace('IEDB_ASSAY', 'http://www.iedb.org/assay/')
 IEDB_EPITOPE = CurieNamespace('IEDB_EPITOPE', 'http://www.iedb.org/epitope/')
+IEDB_RECEPTOR = CurieNamespace('IEDB_RECEPTOR', 'http://www.iedb.org/receptor/')
+IEDB_REFERENCE = CurieNamespace('IEDB_REFERENCE', 'http://www.iedb.org/reference/')
 MRO = CurieNamespace('MRO', 'http://purl.obolibrary.org/obo/MRO_')
+NCBIPROTEIN = CurieNamespace('NCBIPROTEIN', 'http://www.ncbi.nlm.nih.gov/protein/')
 NCBITAXON = CurieNamespace('NCBITAXON', 'http://purl.obolibrary.org/obo/NCBITaxon_')
 NCIT = CurieNamespace('NCIT', 'http://purl.obolibrary.org/obo/NCIT_')
 OBI = CurieNamespace('OBI', 'http://purl.obolibrary.org/obo/OBI_')
@@ -390,6 +396,34 @@ class ChainAkcId(AKObjectAkcId):
     pass
 
 
+class CanonicalAlphaChainAkcId(ChainAkcId):
+    pass
+
+
+class CanonicalBetaChainAkcId(ChainAkcId):
+    pass
+
+
+class CanonicalDeltaChainAkcId(ChainAkcId):
+    pass
+
+
+class CanonicalGammaChainAkcId(ChainAkcId):
+    pass
+
+
+class CanonicalHeavyChainAkcId(ChainAkcId):
+    pass
+
+
+class CanonicalKappaChainAkcId(ChainAkcId):
+    pass
+
+
+class CanonicalLambdaChainAkcId(ChainAkcId):
+    pass
+
+
 class AlphaChainAkcId(ChainAkcId):
     pass
 
@@ -438,6 +472,14 @@ class BCellReceptorAkcId(ImmuneReceptorAkcId):
     pass
 
 
+class HeavyKappaBCRAkcId(BCellReceptorAkcId):
+    pass
+
+
+class HeavyLambdaBCRAkcId(BCellReceptorAkcId):
+    pass
+
+
 class EpitopeAkcId(AKObjectAkcId):
     pass
 
@@ -462,43 +504,83 @@ class MajorHistocompatibilityComplexAkcId(AKObjectAkcId):
     pass
 
 
-class AntibodyAntigenComplexAkcId(AKObjectAkcId):
+class HeavyKappaBCRAntigenComplexAkcId(AKObjectAkcId):
     pass
 
 
-class TCRpMHCComplexAkcId(AKObjectAkcId):
+class HeavyLambdaBCRAntigenComplexAkcId(AKObjectAkcId):
     pass
 
 
-class ReceptorCompositeAkcId(AKObjectAkcId):
+class AlphaBetaTCRpMHCComplexAkcId(AKObjectAkcId):
     pass
 
 
-class AlphaBetaReceptorCompositeAkcId(AKObjectAkcId):
+class GammaDeltaTCRpMHCComplexAkcId(AKObjectAkcId):
     pass
 
 
-class GammaDeltaReceptorCompositeAkcId(AKObjectAkcId):
+class ChainCompositeAkcId(AKObjectAkcId):
     pass
 
 
-class BCellReceptorCompositeAkcId(AKObjectAkcId):
+class AlphaChainCompositeAkcId(ChainCompositeAkcId):
     pass
 
 
-class PairedReceptorCompositeAkcId(ReceptorCompositeAkcId):
+class BetaChainCompositeAkcId(ChainCompositeAkcId):
     pass
 
 
-class PairedAlphaBetaReceptorCompositeAkcId(AlphaBetaReceptorCompositeAkcId):
+class DeltaChainCompositeAkcId(ChainCompositeAkcId):
     pass
 
 
-class PairedGammaDeltaReceptorCompositeAkcId(GammaDeltaReceptorCompositeAkcId):
+class GammaChainCompositeAkcId(ChainCompositeAkcId):
     pass
 
 
-class PairedBCellReceptorCompositeAkcId(BCellReceptorCompositeAkcId):
+class AlphaBetaTCRComplexCompositeAkcId(AKObjectAkcId):
+    pass
+
+
+class GammaDeltaTCRComplexCompositeAkcId(AKObjectAkcId):
+    pass
+
+
+class HeavyChainCompositeAkcId(ChainCompositeAkcId):
+    pass
+
+
+class KappaChainCompositeAkcId(ChainCompositeAkcId):
+    pass
+
+
+class LambdaChainCompositeAkcId(ChainCompositeAkcId):
+    pass
+
+
+class HeavyKappaBCRComplexCompositeAkcId(AKObjectAkcId):
+    pass
+
+
+class HeavyLambdaBCRComplexCompositeAkcId(AKObjectAkcId):
+    pass
+
+
+class PairedAlphaBetaTCRComplexCompositeAkcId(AlphaBetaTCRComplexCompositeAkcId):
+    pass
+
+
+class PairedGammaDeltaTCRComplexCompositeAkcId(GammaDeltaTCRComplexCompositeAkcId):
+    pass
+
+
+class PairedHeavyKappaBCRComplexCompositeAkcId(HeavyKappaBCRComplexCompositeAkcId):
+    pass
+
+
+class PairedHeavyLambdaBCRComplexCompositeAkcId(HeavyLambdaBCRComplexCompositeAkcId):
     pass
 
 
@@ -1036,28 +1118,38 @@ class AIRRKnowledgeCommons(YAMLRoot):
     input_output_map: Optional[Union[Union[dict, "InputOutputDataMap"], List[Union[dict, "InputOutputDataMap"]]]] = empty_list()
     conclusions: Optional[Union[Dict[Union[str, ConclusionAkcId], Union[dict, "Conclusion"]], List[Union[dict, "Conclusion"]]]] = empty_dict()
     alpha_chains: Optional[Union[Dict[Union[str, AlphaChainAkcId], Union[dict, "AlphaChain"]], List[Union[dict, "AlphaChain"]]]] = empty_dict()
+    canonical_alpha_chains: Optional[Union[Dict[Union[str, CanonicalAlphaChainAkcId], Union[dict, "CanonicalAlphaChain"]], List[Union[dict, "CanonicalAlphaChain"]]]] = empty_dict()
     beta_chains: Optional[Union[Dict[Union[str, BetaChainAkcId], Union[dict, "BetaChain"]], List[Union[dict, "BetaChain"]]]] = empty_dict()
+    canonical_beta_chains: Optional[Union[Dict[Union[str, CanonicalBetaChainAkcId], Union[dict, "CanonicalBetaChain"]], List[Union[dict, "CanonicalBetaChain"]]]] = empty_dict()
     ab_tcell_receptors: Optional[Union[Dict[Union[str, AlphaBetaTCRAkcId], Union[dict, "AlphaBetaTCR"]], List[Union[dict, "AlphaBetaTCR"]]]] = empty_dict()
     gamma_chains: Optional[Union[Dict[Union[str, GammaChainAkcId], Union[dict, "GammaChain"]], List[Union[dict, "GammaChain"]]]] = empty_dict()
+    canonical_gamma_chains: Optional[Union[Dict[Union[str, CanonicalGammaChainAkcId], Union[dict, "CanonicalGammaChain"]], List[Union[dict, "CanonicalGammaChain"]]]] = empty_dict()
     delta_chains: Optional[Union[Dict[Union[str, DeltaChainAkcId], Union[dict, "DeltaChain"]], List[Union[dict, "DeltaChain"]]]] = empty_dict()
+    canonical_delta_chains: Optional[Union[Dict[Union[str, CanonicalDeltaChainAkcId], Union[dict, "CanonicalDeltaChain"]], List[Union[dict, "CanonicalDeltaChain"]]]] = empty_dict()
     gd_tcell_receptors: Optional[Union[Dict[Union[str, GammaDeltaTCRAkcId], Union[dict, "GammaDeltaTCR"]], List[Union[dict, "GammaDeltaTCR"]]]] = empty_dict()
     heavy_chains: Optional[Union[Dict[Union[str, HeavyChainAkcId], Union[dict, "HeavyChain"]], List[Union[dict, "HeavyChain"]]]] = empty_dict()
+    canonical_heavy_chains: Optional[Union[Dict[Union[str, CanonicalHeavyChainAkcId], Union[dict, "CanonicalHeavyChain"]], List[Union[dict, "CanonicalHeavyChain"]]]] = empty_dict()
     kappa_chains: Optional[Union[Dict[Union[str, KappaChainAkcId], Union[dict, "KappaChain"]], List[Union[dict, "KappaChain"]]]] = empty_dict()
+    canonical_kappa_chains: Optional[Union[Dict[Union[str, CanonicalKappaChainAkcId], Union[dict, "CanonicalKappaChain"]], List[Union[dict, "CanonicalKappaChain"]]]] = empty_dict()
     lambda_chains: Optional[Union[Dict[Union[str, LambdaChainAkcId], Union[dict, "LambdaChain"]], List[Union[dict, "LambdaChain"]]]] = empty_dict()
-    bcell_receptors: Optional[Union[Dict[Union[str, BCellReceptorAkcId], Union[dict, "BCellReceptor"]], List[Union[dict, "BCellReceptor"]]]] = empty_dict()
+    canonical_lambda_chains: Optional[Union[Dict[Union[str, CanonicalLambdaChainAkcId], Union[dict, "CanonicalLambdaChain"]], List[Union[dict, "CanonicalLambdaChain"]]]] = empty_dict()
+    hk_bcell_receptors: Optional[Union[Dict[Union[str, HeavyKappaBCRAkcId], Union[dict, "HeavyKappaBCR"]], List[Union[dict, "HeavyKappaBCR"]]]] = empty_dict()
+    hl_bcell_receptors: Optional[Union[Dict[Union[str, HeavyLambdaBCRAkcId], Union[dict, "HeavyLambdaBCR"]], List[Union[dict, "HeavyLambdaBCR"]]]] = empty_dict()
     antigens: Optional[Union[Dict[Union[str, AntigenAkcId], Union[dict, "Antigen"]], List[Union[dict, "Antigen"]]]] = empty_dict()
     epitopes: Optional[Union[Dict[Union[str, EpitopeAkcId], Union[dict, "Epitope"]], List[Union[dict, "Epitope"]]]] = empty_dict()
     mhcs: Optional[Union[Dict[Union[str, MajorHistocompatibilityComplexAkcId], Union[dict, "MajorHistocompatibilityComplex"]], List[Union[dict, "MajorHistocompatibilityComplex"]]]] = empty_dict()
-    tcr_complexes: Optional[Union[Dict[Union[str, TCRpMHCComplexAkcId], Union[dict, "TCRpMHCComplex"]], List[Union[dict, "TCRpMHCComplex"]]]] = empty_dict()
-    antibody_complexes: Optional[Union[Dict[Union[str, AntibodyAntigenComplexAkcId], Union[dict, "AntibodyAntigenComplex"]], List[Union[dict, "AntibodyAntigenComplex"]]]] = empty_dict()
-    receptor_composites: Optional[Union[Dict[Union[str, ReceptorCompositeAkcId], Union[dict, "ReceptorComposite"]], List[Union[dict, "ReceptorComposite"]]]] = empty_dict()
-    ab_receptor_composites: Optional[Union[Dict[Union[str, AlphaBetaReceptorCompositeAkcId], Union[dict, "AlphaBetaReceptorComposite"]], List[Union[dict, "AlphaBetaReceptorComposite"]]]] = empty_dict()
-    gd_receptor_composites: Optional[Union[Dict[Union[str, GammaDeltaReceptorCompositeAkcId], Union[dict, "GammaDeltaReceptorComposite"]], List[Union[dict, "GammaDeltaReceptorComposite"]]]] = empty_dict()
-    bcell_receptor_composites: Optional[Union[Dict[Union[str, BCellReceptorCompositeAkcId], Union[dict, "BCellReceptorComposite"]], List[Union[dict, "BCellReceptorComposite"]]]] = empty_dict()
-    paired_receptor_composites: Optional[Union[Dict[Union[str, PairedReceptorCompositeAkcId], Union[dict, "PairedReceptorComposite"]], List[Union[dict, "PairedReceptorComposite"]]]] = empty_dict()
-    paired_ab_receptor_composites: Optional[Union[Dict[Union[str, PairedAlphaBetaReceptorCompositeAkcId], Union[dict, "PairedAlphaBetaReceptorComposite"]], List[Union[dict, "PairedAlphaBetaReceptorComposite"]]]] = empty_dict()
-    paired_gd_receptor_composites: Optional[Union[Dict[Union[str, PairedGammaDeltaReceptorCompositeAkcId], Union[dict, "PairedGammaDeltaReceptorComposite"]], List[Union[dict, "PairedGammaDeltaReceptorComposite"]]]] = empty_dict()
-    paired_bcell_receptor_composites: Optional[Union[Dict[Union[str, PairedBCellReceptorCompositeAkcId], Union[dict, "PairedBCellReceptorComposite"]], List[Union[dict, "PairedBCellReceptorComposite"]]]] = empty_dict()
+    ab_tcell_complexes: Optional[Union[Dict[Union[str, AlphaBetaTCRpMHCComplexAkcId], Union[dict, "AlphaBetaTCRpMHCComplex"]], List[Union[dict, "AlphaBetaTCRpMHCComplex"]]]] = empty_dict()
+    gd_tcell_complexes: Optional[Union[Dict[Union[str, GammaDeltaTCRpMHCComplexAkcId], Union[dict, "GammaDeltaTCRpMHCComplex"]], List[Union[dict, "GammaDeltaTCRpMHCComplex"]]]] = empty_dict()
+    hk_bcell_complexes: Optional[Union[Dict[Union[str, HeavyKappaBCRAntigenComplexAkcId], Union[dict, "HeavyKappaBCRAntigenComplex"]], List[Union[dict, "HeavyKappaBCRAntigenComplex"]]]] = empty_dict()
+    hl_bcell_complexes: Optional[Union[Dict[Union[str, HeavyLambdaBCRAntigenComplexAkcId], Union[dict, "HeavyLambdaBCRAntigenComplex"]], List[Union[dict, "HeavyLambdaBCRAntigenComplex"]]]] = empty_dict()
+    ab_complex_composites: Optional[Union[Dict[Union[str, AlphaBetaTCRComplexCompositeAkcId], Union[dict, "AlphaBetaTCRComplexComposite"]], List[Union[dict, "AlphaBetaTCRComplexComposite"]]]] = empty_dict()
+    gd_complex_composites: Optional[Union[Dict[Union[str, GammaDeltaTCRComplexCompositeAkcId], Union[dict, "GammaDeltaTCRComplexComposite"]], List[Union[dict, "GammaDeltaTCRComplexComposite"]]]] = empty_dict()
+    hk_complex_composites: Optional[Union[Dict[Union[str, HeavyKappaBCRComplexCompositeAkcId], Union[dict, "HeavyKappaBCRComplexComposite"]], List[Union[dict, "HeavyKappaBCRComplexComposite"]]]] = empty_dict()
+    hl_complex_composites: Optional[Union[Dict[Union[str, HeavyLambdaBCRComplexCompositeAkcId], Union[dict, "HeavyLambdaBCRComplexComposite"]], List[Union[dict, "HeavyLambdaBCRComplexComposite"]]]] = empty_dict()
+    paired_ab_complex_composites: Optional[Union[Dict[Union[str, PairedAlphaBetaTCRComplexCompositeAkcId], Union[dict, "PairedAlphaBetaTCRComplexComposite"]], List[Union[dict, "PairedAlphaBetaTCRComplexComposite"]]]] = empty_dict()
+    paired_gd_complex_composites: Optional[Union[Dict[Union[str, PairedGammaDeltaTCRComplexCompositeAkcId], Union[dict, "PairedGammaDeltaTCRComplexComposite"]], List[Union[dict, "PairedGammaDeltaTCRComplexComposite"]]]] = empty_dict()
+    paired_hk_complex_composites: Optional[Union[Dict[Union[str, PairedHeavyKappaBCRComplexCompositeAkcId], Union[dict, "PairedHeavyKappaBCRComplexComposite"]], List[Union[dict, "PairedHeavyKappaBCRComplexComposite"]]]] = empty_dict()
+    paired_hl_complex_composites: Optional[Union[Dict[Union[str, PairedHeavyLambdaBCRComplexCompositeAkcId], Union[dict, "PairedHeavyLambdaBCRComplexComposite"]], List[Union[dict, "PairedHeavyLambdaBCRComplexComposite"]]]] = empty_dict()
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         self._normalize_inlined_as_dict(slot_name="investigations", slot_type=Investigation, key_name="akc_id", keyed=True)
@@ -1098,23 +1190,39 @@ class AIRRKnowledgeCommons(YAMLRoot):
 
         self._normalize_inlined_as_dict(slot_name="alpha_chains", slot_type=AlphaChain, key_name="akc_id", keyed=True)
 
+        self._normalize_inlined_as_dict(slot_name="canonical_alpha_chains", slot_type=CanonicalAlphaChain, key_name="akc_id", keyed=True)
+
         self._normalize_inlined_as_dict(slot_name="beta_chains", slot_type=BetaChain, key_name="akc_id", keyed=True)
+
+        self._normalize_inlined_as_dict(slot_name="canonical_beta_chains", slot_type=CanonicalBetaChain, key_name="akc_id", keyed=True)
 
         self._normalize_inlined_as_dict(slot_name="ab_tcell_receptors", slot_type=AlphaBetaTCR, key_name="akc_id", keyed=True)
 
         self._normalize_inlined_as_dict(slot_name="gamma_chains", slot_type=GammaChain, key_name="akc_id", keyed=True)
 
+        self._normalize_inlined_as_dict(slot_name="canonical_gamma_chains", slot_type=CanonicalGammaChain, key_name="akc_id", keyed=True)
+
         self._normalize_inlined_as_dict(slot_name="delta_chains", slot_type=DeltaChain, key_name="akc_id", keyed=True)
+
+        self._normalize_inlined_as_dict(slot_name="canonical_delta_chains", slot_type=CanonicalDeltaChain, key_name="akc_id", keyed=True)
 
         self._normalize_inlined_as_dict(slot_name="gd_tcell_receptors", slot_type=GammaDeltaTCR, key_name="akc_id", keyed=True)
 
         self._normalize_inlined_as_dict(slot_name="heavy_chains", slot_type=HeavyChain, key_name="akc_id", keyed=True)
 
+        self._normalize_inlined_as_dict(slot_name="canonical_heavy_chains", slot_type=CanonicalHeavyChain, key_name="akc_id", keyed=True)
+
         self._normalize_inlined_as_dict(slot_name="kappa_chains", slot_type=KappaChain, key_name="akc_id", keyed=True)
+
+        self._normalize_inlined_as_dict(slot_name="canonical_kappa_chains", slot_type=CanonicalKappaChain, key_name="akc_id", keyed=True)
 
         self._normalize_inlined_as_dict(slot_name="lambda_chains", slot_type=LambdaChain, key_name="akc_id", keyed=True)
 
-        self._normalize_inlined_as_dict(slot_name="bcell_receptors", slot_type=BCellReceptor, key_name="akc_id", keyed=True)
+        self._normalize_inlined_as_dict(slot_name="canonical_lambda_chains", slot_type=CanonicalLambdaChain, key_name="akc_id", keyed=True)
+
+        self._normalize_inlined_as_dict(slot_name="hk_bcell_receptors", slot_type=HeavyKappaBCR, key_name="akc_id", keyed=True)
+
+        self._normalize_inlined_as_dict(slot_name="hl_bcell_receptors", slot_type=HeavyLambdaBCR, key_name="akc_id", keyed=True)
 
         self._normalize_inlined_as_dict(slot_name="antigens", slot_type=Antigen, key_name="akc_id", keyed=True)
 
@@ -1122,25 +1230,29 @@ class AIRRKnowledgeCommons(YAMLRoot):
 
         self._normalize_inlined_as_dict(slot_name="mhcs", slot_type=MajorHistocompatibilityComplex, key_name="akc_id", keyed=True)
 
-        self._normalize_inlined_as_dict(slot_name="tcr_complexes", slot_type=TCRpMHCComplex, key_name="akc_id", keyed=True)
+        self._normalize_inlined_as_dict(slot_name="ab_tcell_complexes", slot_type=AlphaBetaTCRpMHCComplex, key_name="akc_id", keyed=True)
 
-        self._normalize_inlined_as_dict(slot_name="antibody_complexes", slot_type=AntibodyAntigenComplex, key_name="akc_id", keyed=True)
+        self._normalize_inlined_as_dict(slot_name="gd_tcell_complexes", slot_type=GammaDeltaTCRpMHCComplex, key_name="akc_id", keyed=True)
 
-        self._normalize_inlined_as_dict(slot_name="receptor_composites", slot_type=ReceptorComposite, key_name="akc_id", keyed=True)
+        self._normalize_inlined_as_dict(slot_name="hk_bcell_complexes", slot_type=HeavyKappaBCRAntigenComplex, key_name="akc_id", keyed=True)
 
-        self._normalize_inlined_as_dict(slot_name="ab_receptor_composites", slot_type=AlphaBetaReceptorComposite, key_name="akc_id", keyed=True)
+        self._normalize_inlined_as_dict(slot_name="hl_bcell_complexes", slot_type=HeavyLambdaBCRAntigenComplex, key_name="akc_id", keyed=True)
 
-        self._normalize_inlined_as_dict(slot_name="gd_receptor_composites", slot_type=GammaDeltaReceptorComposite, key_name="akc_id", keyed=True)
+        self._normalize_inlined_as_dict(slot_name="ab_complex_composites", slot_type=AlphaBetaTCRComplexComposite, key_name="akc_id", keyed=True)
 
-        self._normalize_inlined_as_dict(slot_name="bcell_receptor_composites", slot_type=BCellReceptorComposite, key_name="akc_id", keyed=True)
+        self._normalize_inlined_as_dict(slot_name="gd_complex_composites", slot_type=GammaDeltaTCRComplexComposite, key_name="akc_id", keyed=True)
 
-        self._normalize_inlined_as_dict(slot_name="paired_receptor_composites", slot_type=PairedReceptorComposite, key_name="akc_id", keyed=True)
+        self._normalize_inlined_as_dict(slot_name="hk_complex_composites", slot_type=HeavyKappaBCRComplexComposite, key_name="akc_id", keyed=True)
 
-        self._normalize_inlined_as_dict(slot_name="paired_ab_receptor_composites", slot_type=PairedAlphaBetaReceptorComposite, key_name="akc_id", keyed=True)
+        self._normalize_inlined_as_dict(slot_name="hl_complex_composites", slot_type=HeavyLambdaBCRComplexComposite, key_name="akc_id", keyed=True)
 
-        self._normalize_inlined_as_dict(slot_name="paired_gd_receptor_composites", slot_type=PairedGammaDeltaReceptorComposite, key_name="akc_id", keyed=True)
+        self._normalize_inlined_as_dict(slot_name="paired_ab_complex_composites", slot_type=PairedAlphaBetaTCRComplexComposite, key_name="akc_id", keyed=True)
 
-        self._normalize_inlined_as_dict(slot_name="paired_bcell_receptor_composites", slot_type=PairedBCellReceptorComposite, key_name="akc_id", keyed=True)
+        self._normalize_inlined_as_dict(slot_name="paired_gd_complex_composites", slot_type=PairedGammaDeltaTCRComplexComposite, key_name="akc_id", keyed=True)
+
+        self._normalize_inlined_as_dict(slot_name="paired_hk_complex_composites", slot_type=PairedHeavyKappaBCRComplexComposite, key_name="akc_id", keyed=True)
+
+        self._normalize_inlined_as_dict(slot_name="paired_hl_complex_composites", slot_type=PairedHeavyLambdaBCRComplexComposite, key_name="akc_id", keyed=True)
 
         super().__post_init__(**kwargs)
 
@@ -1611,6 +1723,7 @@ class SpecimenProcessing(Process):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.SpecimenProcessing
 
     akc_id: Union[str, SpecimenProcessingAkcId] = None
+    type: Optional[str] = None
     specimen: Optional[Union[str, SpecimenAkcId]] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
@@ -1619,10 +1732,29 @@ class SpecimenProcessing(Process):
         if not isinstance(self.akc_id, SpecimenProcessingAkcId):
             self.akc_id = SpecimenProcessingAkcId(self.akc_id)
 
+        self.type = str(self.class_name)
+
         if self.specimen is not None and not isinstance(self.specimen, SpecimenAkcId):
             self.specimen = SpecimenAkcId(self.specimen)
 
         super().__post_init__(**kwargs)
+
+
+    def __new__(cls, *args, **kwargs):
+
+        type_designator = "type"
+        if not type_designator in kwargs:
+            return super().__new__(cls,*args,**kwargs)
+        else:
+            type_designator_value = kwargs[type_designator]
+            target_cls = cls._class_for("class_name", type_designator_value)
+
+
+            if target_cls is None:
+                raise ValueError(f"Wrong type designator value: class {cls.__name__} "
+                                 f"has no subclass with ['class_name']='{kwargs[type_designator]}'")
+            return super().__new__(target_cls,*args,**kwargs)
+
 
 
 @dataclass(repr=False)
@@ -1635,10 +1767,10 @@ class CellIsolationProcessing(SpecimenProcessing):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.CellIsolationProcessing
 
     akc_id: Union[str, CellIsolationProcessingAkcId] = None
-    tissue_processing: Optional[str] = None
     cell_subset: Optional[Union[str, CellsTermId]] = None
-    cell_phenotype: Optional[str] = None
     cell_species: Optional[Union[str, TaxonomicSpeciesTermId]] = None
+    tissue_processing: Optional[str] = None
+    cell_phenotype: Optional[str] = None
     single_cell: Optional[Union[bool, Bool]] = None
     cell_number: Optional[int] = None
     cells_per_reaction: Optional[int] = None
@@ -1653,17 +1785,17 @@ class CellIsolationProcessing(SpecimenProcessing):
         if not isinstance(self.akc_id, CellIsolationProcessingAkcId):
             self.akc_id = CellIsolationProcessingAkcId(self.akc_id)
 
-        if self.tissue_processing is not None and not isinstance(self.tissue_processing, str):
-            self.tissue_processing = str(self.tissue_processing)
-
         if self.cell_subset is not None and not isinstance(self.cell_subset, CellsTermId):
             self.cell_subset = CellsTermId(self.cell_subset)
 
-        if self.cell_phenotype is not None and not isinstance(self.cell_phenotype, str):
-            self.cell_phenotype = str(self.cell_phenotype)
-
         if self.cell_species is not None and not isinstance(self.cell_species, TaxonomicSpeciesTermId):
             self.cell_species = TaxonomicSpeciesTermId(self.cell_species)
+
+        if self.tissue_processing is not None and not isinstance(self.tissue_processing, str):
+            self.tissue_processing = str(self.tissue_processing)
+
+        if self.cell_phenotype is not None and not isinstance(self.cell_phenotype, str):
+            self.cell_phenotype = str(self.cell_phenotype)
 
         if self.single_cell is not None and not isinstance(self.single_cell, Bool):
             self.single_cell = Bool(self.single_cell)
@@ -1687,6 +1819,7 @@ class CellIsolationProcessing(SpecimenProcessing):
             self.cell_processing_protocol = str(self.cell_processing_protocol)
 
         super().__post_init__(**kwargs)
+        self.type = str(self.class_name)
 
 
 @dataclass(repr=False)
@@ -1745,6 +1878,7 @@ class LibraryPreparationProcessing(SpecimenProcessing):
             self.physical_linkage = PhysicalLinkageEnum(self.physical_linkage)
 
         super().__post_init__(**kwargs)
+        self.type = str(self.class_name)
 
 
 @dataclass(repr=False)
@@ -1762,6 +1896,10 @@ class Assay(Process):
     type: Optional[str] = None
     assay_type: Optional[Union[str, "AssayTypeOntology"]] = None
     has_specified_output: Optional[Union[str, AKDataItemAkcId]] = None
+    ab_tcell_complexes: Optional[Union[Union[str, AlphaBetaTCRpMHCComplexAkcId], List[Union[str, AlphaBetaTCRpMHCComplexAkcId]]]] = empty_list()
+    gd_tcell_complexes: Optional[Union[Union[str, GammaDeltaTCRpMHCComplexAkcId], List[Union[str, GammaDeltaTCRpMHCComplexAkcId]]]] = empty_list()
+    hk_bcell_complexes: Optional[Union[Union[str, HeavyKappaBCRAntigenComplexAkcId], List[Union[str, HeavyKappaBCRAntigenComplexAkcId]]]] = empty_list()
+    hl_bcell_complexes: Optional[Union[Union[str, HeavyLambdaBCRAntigenComplexAkcId], List[Union[str, HeavyLambdaBCRAntigenComplexAkcId]]]] = empty_list()
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
@@ -1780,6 +1918,22 @@ class Assay(Process):
 
         if self.has_specified_output is not None and not isinstance(self.has_specified_output, AKDataItemAkcId):
             self.has_specified_output = AKDataItemAkcId(self.has_specified_output)
+
+        if not isinstance(self.ab_tcell_complexes, list):
+            self.ab_tcell_complexes = [self.ab_tcell_complexes] if self.ab_tcell_complexes is not None else []
+        self.ab_tcell_complexes = [v if isinstance(v, AlphaBetaTCRpMHCComplexAkcId) else AlphaBetaTCRpMHCComplexAkcId(v) for v in self.ab_tcell_complexes]
+
+        if not isinstance(self.gd_tcell_complexes, list):
+            self.gd_tcell_complexes = [self.gd_tcell_complexes] if self.gd_tcell_complexes is not None else []
+        self.gd_tcell_complexes = [v if isinstance(v, GammaDeltaTCRpMHCComplexAkcId) else GammaDeltaTCRpMHCComplexAkcId(v) for v in self.gd_tcell_complexes]
+
+        if not isinstance(self.hk_bcell_complexes, list):
+            self.hk_bcell_complexes = [self.hk_bcell_complexes] if self.hk_bcell_complexes is not None else []
+        self.hk_bcell_complexes = [v if isinstance(v, HeavyKappaBCRAntigenComplexAkcId) else HeavyKappaBCRAntigenComplexAkcId(v) for v in self.hk_bcell_complexes]
+
+        if not isinstance(self.hl_bcell_complexes, list):
+            self.hl_bcell_complexes = [self.hl_bcell_complexes] if self.hl_bcell_complexes is not None else []
+        self.hl_bcell_complexes = [v if isinstance(v, HeavyLambdaBCRAntigenComplexAkcId) else HeavyLambdaBCRAntigenComplexAkcId(v) for v in self.hl_bcell_complexes]
 
         super().__post_init__(**kwargs)
 
@@ -1812,16 +1966,14 @@ class AIRRSequencingAssay(Assay):
 
     akc_id: Union[str, AIRRSequencingAssayAkcId] = None
     repertoire_id: Optional[str] = None
-    tcr_complexes: Optional[Union[Union[str, TCRpMHCComplexAkcId], List[Union[str, TCRpMHCComplexAkcId]]]] = empty_list()
-    antibody_complexes: Optional[Union[Union[str, AntibodyAntigenComplexAkcId], List[Union[str, AntibodyAntigenComplexAkcId]]]] = empty_list()
-    receptor_composites: Optional[Union[Union[str, ReceptorCompositeAkcId], List[Union[str, ReceptorCompositeAkcId]]]] = empty_list()
-    sequencing_files: Optional[Union[str, AIRRSequencingDataAkcId]] = None
+    sequence_files: Optional[Union[str, AIRRSequencingDataAkcId]] = None
     sequencing_run_id: Optional[str] = None
     total_reads_passing_qc_filter: Optional[int] = None
     sequencing_platform: Optional[str] = None
     sequencing_facility: Optional[str] = None
     sequencing_run_date: Optional[Union[str, XSDDateTime]] = None
     sequencing_kit: Optional[str] = None
+    sequencing_files: Optional[Union[dict, "SequencingData"]] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
@@ -1832,20 +1984,8 @@ class AIRRSequencingAssay(Assay):
         if self.repertoire_id is not None and not isinstance(self.repertoire_id, str):
             self.repertoire_id = str(self.repertoire_id)
 
-        if not isinstance(self.tcr_complexes, list):
-            self.tcr_complexes = [self.tcr_complexes] if self.tcr_complexes is not None else []
-        self.tcr_complexes = [v if isinstance(v, TCRpMHCComplexAkcId) else TCRpMHCComplexAkcId(v) for v in self.tcr_complexes]
-
-        if not isinstance(self.antibody_complexes, list):
-            self.antibody_complexes = [self.antibody_complexes] if self.antibody_complexes is not None else []
-        self.antibody_complexes = [v if isinstance(v, AntibodyAntigenComplexAkcId) else AntibodyAntigenComplexAkcId(v) for v in self.antibody_complexes]
-
-        if not isinstance(self.receptor_composites, list):
-            self.receptor_composites = [self.receptor_composites] if self.receptor_composites is not None else []
-        self.receptor_composites = [v if isinstance(v, ReceptorCompositeAkcId) else ReceptorCompositeAkcId(v) for v in self.receptor_composites]
-
-        if self.sequencing_files is not None and not isinstance(self.sequencing_files, AIRRSequencingDataAkcId):
-            self.sequencing_files = AIRRSequencingDataAkcId(self.sequencing_files)
+        if self.sequence_files is not None and not isinstance(self.sequence_files, AIRRSequencingDataAkcId):
+            self.sequence_files = AIRRSequencingDataAkcId(self.sequence_files)
 
         if self.sequencing_run_id is not None and not isinstance(self.sequencing_run_id, str):
             self.sequencing_run_id = str(self.sequencing_run_id)
@@ -1865,6 +2005,9 @@ class AIRRSequencingAssay(Assay):
         if self.sequencing_kit is not None and not isinstance(self.sequencing_kit, str):
             self.sequencing_kit = str(self.sequencing_kit)
 
+        if self.sequencing_files is not None and not isinstance(self.sequencing_files, SequencingData):
+            self.sequencing_files = SequencingData(**as_dict(self.sequencing_files))
+
         super().__post_init__(**kwargs)
         self.type = str(self.class_name)
 
@@ -1879,9 +2022,7 @@ class TCellReceptorEpitopeBindingAssay(Assay):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.TCellReceptorEpitopeBindingAssay
 
     akc_id: Union[str, TCellReceptorEpitopeBindingAssayAkcId] = None
-    tcr_complexes: Optional[Union[Union[str, TCRpMHCComplexAkcId], List[Union[str, TCRpMHCComplexAkcId]]]] = empty_list()
     mhc_evidence: Optional[Union[str, URIorCURIE]] = None
-    receptor_composites: Optional[Union[Union[str, ReceptorCompositeAkcId], List[Union[str, ReceptorCompositeAkcId]]]] = empty_list()
     measurement_category: Optional[Union[str, "CategoricalSpecificityEnum"]] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
@@ -1890,16 +2031,8 @@ class TCellReceptorEpitopeBindingAssay(Assay):
         if not isinstance(self.akc_id, TCellReceptorEpitopeBindingAssayAkcId):
             self.akc_id = TCellReceptorEpitopeBindingAssayAkcId(self.akc_id)
 
-        if not isinstance(self.tcr_complexes, list):
-            self.tcr_complexes = [self.tcr_complexes] if self.tcr_complexes is not None else []
-        self.tcr_complexes = [v if isinstance(v, TCRpMHCComplexAkcId) else TCRpMHCComplexAkcId(v) for v in self.tcr_complexes]
-
         if self.mhc_evidence is not None and not isinstance(self.mhc_evidence, URIorCURIE):
             self.mhc_evidence = URIorCURIE(self.mhc_evidence)
-
-        if not isinstance(self.receptor_composites, list):
-            self.receptor_composites = [self.receptor_composites] if self.receptor_composites is not None else []
-        self.receptor_composites = [v if isinstance(v, ReceptorCompositeAkcId) else ReceptorCompositeAkcId(v) for v in self.receptor_composites]
 
         if self.measurement_category is not None and not isinstance(self.measurement_category, CategoricalSpecificityEnum):
             self.measurement_category = CategoricalSpecificityEnum(self.measurement_category)
@@ -1918,22 +2051,12 @@ class AntibodyAntigenBindingAssay(Assay):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.AntibodyAntigenBindingAssay
 
     akc_id: Union[str, AntibodyAntigenBindingAssayAkcId] = None
-    antibody_complexes: Optional[Union[Union[str, AntibodyAntigenComplexAkcId], List[Union[str, AntibodyAntigenComplexAkcId]]]] = empty_list()
-    receptor_composites: Optional[Union[Union[str, ReceptorCompositeAkcId], List[Union[str, ReceptorCompositeAkcId]]]] = empty_list()
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
         if not isinstance(self.akc_id, AntibodyAntigenBindingAssayAkcId):
             self.akc_id = AntibodyAntigenBindingAssayAkcId(self.akc_id)
-
-        if not isinstance(self.antibody_complexes, list):
-            self.antibody_complexes = [self.antibody_complexes] if self.antibody_complexes is not None else []
-        self.antibody_complexes = [v if isinstance(v, AntibodyAntigenComplexAkcId) else AntibodyAntigenComplexAkcId(v) for v in self.antibody_complexes]
-
-        if not isinstance(self.receptor_composites, list):
-            self.receptor_composites = [self.receptor_composites] if self.receptor_composites is not None else []
-        self.receptor_composites = [v if isinstance(v, ReceptorCompositeAkcId) else ReceptorCompositeAkcId(v) for v in self.receptor_composites]
 
         super().__post_init__(**kwargs)
         self.type = str(self.class_name)
@@ -2381,11 +2504,7 @@ class Chain(AKObject):
     species: Optional[Union[str, "SpeciesOntology"]] = None
     complete_vdj: Optional[Union[bool, Bool]] = None
     sequence: Optional[str] = None
-    infer_vdj_sequence: Optional[str] = None
-    hash_infer_vdj_sequence: Optional[Union[str, URIorCURIE]] = None
     sequence_aa: Optional[str] = None
-    infer_vdj_sequence_aa: Optional[str] = None
-    hash_infer_vdj_sequence_aa: Optional[Union[str, URIorCURIE]] = None
     locus: Optional[Union[str, "LocusEnum"]] = None
     v_call: Optional[str] = None
     v_gene: Optional[str] = None
@@ -2398,7 +2517,6 @@ class Chain(AKObject):
     junction_aa: Optional[str] = None
     cdr1_aa: Optional[str] = None
     cdr2_aa: Optional[str] = None
-    cdr3_aa: Optional[str] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self.complete_vdj is not None and not isinstance(self.complete_vdj, Bool):
@@ -2407,20 +2525,8 @@ class Chain(AKObject):
         if self.sequence is not None and not isinstance(self.sequence, str):
             self.sequence = str(self.sequence)
 
-        if self.infer_vdj_sequence is not None and not isinstance(self.infer_vdj_sequence, str):
-            self.infer_vdj_sequence = str(self.infer_vdj_sequence)
-
-        if self.hash_infer_vdj_sequence is not None and not isinstance(self.hash_infer_vdj_sequence, URIorCURIE):
-            self.hash_infer_vdj_sequence = URIorCURIE(self.hash_infer_vdj_sequence)
-
         if self.sequence_aa is not None and not isinstance(self.sequence_aa, str):
             self.sequence_aa = str(self.sequence_aa)
-
-        if self.infer_vdj_sequence_aa is not None and not isinstance(self.infer_vdj_sequence_aa, str):
-            self.infer_vdj_sequence_aa = str(self.infer_vdj_sequence_aa)
-
-        if self.hash_infer_vdj_sequence_aa is not None and not isinstance(self.hash_infer_vdj_sequence_aa, URIorCURIE):
-            self.hash_infer_vdj_sequence_aa = URIorCURIE(self.hash_infer_vdj_sequence_aa)
 
         if self.locus is not None and not isinstance(self.locus, LocusEnum):
             self.locus = LocusEnum(self.locus)
@@ -2458,8 +2564,175 @@ class Chain(AKObject):
         if self.cdr2_aa is not None and not isinstance(self.cdr2_aa, str):
             self.cdr2_aa = str(self.cdr2_aa)
 
-        if self.cdr3_aa is not None and not isinstance(self.cdr3_aa, str):
-            self.cdr3_aa = str(self.cdr3_aa)
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class ChainInferences(YAMLRoot):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["ChainInferences"]
+    class_class_curie: ClassVar[str] = "ak_schema:ChainInferences"
+    class_name: ClassVar[str] = "ChainInferences"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.ChainInferences
+
+    infer_vdj_sequence: Optional[str] = None
+    hash_infer_vdj_sequence: Optional[Union[str, URIorCURIE]] = None
+    infer_vdj_sequence_aa: Optional[str] = None
+    hash_infer_vdj_sequence_aa: Optional[Union[str, URIorCURIE]] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self.infer_vdj_sequence is not None and not isinstance(self.infer_vdj_sequence, str):
+            self.infer_vdj_sequence = str(self.infer_vdj_sequence)
+
+        if self.hash_infer_vdj_sequence is not None and not isinstance(self.hash_infer_vdj_sequence, URIorCURIE):
+            self.hash_infer_vdj_sequence = URIorCURIE(self.hash_infer_vdj_sequence)
+
+        if self.infer_vdj_sequence_aa is not None and not isinstance(self.infer_vdj_sequence_aa, str):
+            self.infer_vdj_sequence_aa = str(self.infer_vdj_sequence_aa)
+
+        if self.hash_infer_vdj_sequence_aa is not None and not isinstance(self.hash_infer_vdj_sequence_aa, URIorCURIE):
+            self.hash_infer_vdj_sequence_aa = URIorCURIE(self.hash_infer_vdj_sequence_aa)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class CanonicalAlphaChain(Chain):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["CanonicalAlphaChain"]
+    class_class_curie: ClassVar[str] = "ak_schema:CanonicalAlphaChain"
+    class_name: ClassVar[str] = "CanonicalAlphaChain"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.CanonicalAlphaChain
+
+    akc_id: Union[str, CanonicalAlphaChainAkcId] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self._is_empty(self.akc_id):
+            self.MissingRequiredField("akc_id")
+        if not isinstance(self.akc_id, CanonicalAlphaChainAkcId):
+            self.akc_id = CanonicalAlphaChainAkcId(self.akc_id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class CanonicalBetaChain(Chain):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["CanonicalBetaChain"]
+    class_class_curie: ClassVar[str] = "ak_schema:CanonicalBetaChain"
+    class_name: ClassVar[str] = "CanonicalBetaChain"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.CanonicalBetaChain
+
+    akc_id: Union[str, CanonicalBetaChainAkcId] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self._is_empty(self.akc_id):
+            self.MissingRequiredField("akc_id")
+        if not isinstance(self.akc_id, CanonicalBetaChainAkcId):
+            self.akc_id = CanonicalBetaChainAkcId(self.akc_id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class CanonicalDeltaChain(Chain):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["CanonicalDeltaChain"]
+    class_class_curie: ClassVar[str] = "ak_schema:CanonicalDeltaChain"
+    class_name: ClassVar[str] = "CanonicalDeltaChain"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.CanonicalDeltaChain
+
+    akc_id: Union[str, CanonicalDeltaChainAkcId] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self._is_empty(self.akc_id):
+            self.MissingRequiredField("akc_id")
+        if not isinstance(self.akc_id, CanonicalDeltaChainAkcId):
+            self.akc_id = CanonicalDeltaChainAkcId(self.akc_id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class CanonicalGammaChain(Chain):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["CanonicalGammaChain"]
+    class_class_curie: ClassVar[str] = "ak_schema:CanonicalGammaChain"
+    class_name: ClassVar[str] = "CanonicalGammaChain"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.CanonicalGammaChain
+
+    akc_id: Union[str, CanonicalGammaChainAkcId] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self._is_empty(self.akc_id):
+            self.MissingRequiredField("akc_id")
+        if not isinstance(self.akc_id, CanonicalGammaChainAkcId):
+            self.akc_id = CanonicalGammaChainAkcId(self.akc_id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class CanonicalHeavyChain(Chain):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["CanonicalHeavyChain"]
+    class_class_curie: ClassVar[str] = "ak_schema:CanonicalHeavyChain"
+    class_name: ClassVar[str] = "CanonicalHeavyChain"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.CanonicalHeavyChain
+
+    akc_id: Union[str, CanonicalHeavyChainAkcId] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self._is_empty(self.akc_id):
+            self.MissingRequiredField("akc_id")
+        if not isinstance(self.akc_id, CanonicalHeavyChainAkcId):
+            self.akc_id = CanonicalHeavyChainAkcId(self.akc_id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class CanonicalKappaChain(Chain):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["CanonicalKappaChain"]
+    class_class_curie: ClassVar[str] = "ak_schema:CanonicalKappaChain"
+    class_name: ClassVar[str] = "CanonicalKappaChain"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.CanonicalKappaChain
+
+    akc_id: Union[str, CanonicalKappaChainAkcId] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self._is_empty(self.akc_id):
+            self.MissingRequiredField("akc_id")
+        if not isinstance(self.akc_id, CanonicalKappaChainAkcId):
+            self.akc_id = CanonicalKappaChainAkcId(self.akc_id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class CanonicalLambdaChain(Chain):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["CanonicalLambdaChain"]
+    class_class_curie: ClassVar[str] = "ak_schema:CanonicalLambdaChain"
+    class_name: ClassVar[str] = "CanonicalLambdaChain"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.CanonicalLambdaChain
+
+    akc_id: Union[str, CanonicalLambdaChainAkcId] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self._is_empty(self.akc_id):
+            self.MissingRequiredField("akc_id")
+        if not isinstance(self.akc_id, CanonicalLambdaChainAkcId):
+            self.akc_id = CanonicalLambdaChainAkcId(self.akc_id)
 
         super().__post_init__(**kwargs)
 
@@ -2474,12 +2747,28 @@ class AlphaChain(Chain):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.AlphaChain
 
     akc_id: Union[str, AlphaChainAkcId] = None
+    hash_infer_vdj_sequence_aa: Optional[Union[str, CanonicalAlphaChainAkcId]] = None
+    infer_vdj_sequence: Optional[str] = None
+    hash_infer_vdj_sequence: Optional[Union[str, URIorCURIE]] = None
+    infer_vdj_sequence_aa: Optional[str] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
         if not isinstance(self.akc_id, AlphaChainAkcId):
             self.akc_id = AlphaChainAkcId(self.akc_id)
+
+        if self.hash_infer_vdj_sequence_aa is not None and not isinstance(self.hash_infer_vdj_sequence_aa, CanonicalAlphaChainAkcId):
+            self.hash_infer_vdj_sequence_aa = CanonicalAlphaChainAkcId(self.hash_infer_vdj_sequence_aa)
+
+        if self.infer_vdj_sequence is not None and not isinstance(self.infer_vdj_sequence, str):
+            self.infer_vdj_sequence = str(self.infer_vdj_sequence)
+
+        if self.hash_infer_vdj_sequence is not None and not isinstance(self.hash_infer_vdj_sequence, URIorCURIE):
+            self.hash_infer_vdj_sequence = URIorCURIE(self.hash_infer_vdj_sequence)
+
+        if self.infer_vdj_sequence_aa is not None and not isinstance(self.infer_vdj_sequence_aa, str):
+            self.infer_vdj_sequence_aa = str(self.infer_vdj_sequence_aa)
 
         super().__post_init__(**kwargs)
 
@@ -2494,12 +2783,28 @@ class BetaChain(Chain):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.BetaChain
 
     akc_id: Union[str, BetaChainAkcId] = None
+    hash_infer_vdj_sequence_aa: Optional[Union[str, CanonicalBetaChainAkcId]] = None
+    infer_vdj_sequence: Optional[str] = None
+    hash_infer_vdj_sequence: Optional[Union[str, URIorCURIE]] = None
+    infer_vdj_sequence_aa: Optional[str] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
         if not isinstance(self.akc_id, BetaChainAkcId):
             self.akc_id = BetaChainAkcId(self.akc_id)
+
+        if self.hash_infer_vdj_sequence_aa is not None and not isinstance(self.hash_infer_vdj_sequence_aa, CanonicalBetaChainAkcId):
+            self.hash_infer_vdj_sequence_aa = CanonicalBetaChainAkcId(self.hash_infer_vdj_sequence_aa)
+
+        if self.infer_vdj_sequence is not None and not isinstance(self.infer_vdj_sequence, str):
+            self.infer_vdj_sequence = str(self.infer_vdj_sequence)
+
+        if self.hash_infer_vdj_sequence is not None and not isinstance(self.hash_infer_vdj_sequence, URIorCURIE):
+            self.hash_infer_vdj_sequence = URIorCURIE(self.hash_infer_vdj_sequence)
+
+        if self.infer_vdj_sequence_aa is not None and not isinstance(self.infer_vdj_sequence_aa, str):
+            self.infer_vdj_sequence_aa = str(self.infer_vdj_sequence_aa)
 
         super().__post_init__(**kwargs)
 
@@ -2514,12 +2819,28 @@ class DeltaChain(Chain):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.DeltaChain
 
     akc_id: Union[str, DeltaChainAkcId] = None
+    hash_infer_vdj_sequence_aa: Optional[Union[str, CanonicalDeltaChainAkcId]] = None
+    infer_vdj_sequence: Optional[str] = None
+    hash_infer_vdj_sequence: Optional[Union[str, URIorCURIE]] = None
+    infer_vdj_sequence_aa: Optional[str] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
         if not isinstance(self.akc_id, DeltaChainAkcId):
             self.akc_id = DeltaChainAkcId(self.akc_id)
+
+        if self.hash_infer_vdj_sequence_aa is not None and not isinstance(self.hash_infer_vdj_sequence_aa, CanonicalDeltaChainAkcId):
+            self.hash_infer_vdj_sequence_aa = CanonicalDeltaChainAkcId(self.hash_infer_vdj_sequence_aa)
+
+        if self.infer_vdj_sequence is not None and not isinstance(self.infer_vdj_sequence, str):
+            self.infer_vdj_sequence = str(self.infer_vdj_sequence)
+
+        if self.hash_infer_vdj_sequence is not None and not isinstance(self.hash_infer_vdj_sequence, URIorCURIE):
+            self.hash_infer_vdj_sequence = URIorCURIE(self.hash_infer_vdj_sequence)
+
+        if self.infer_vdj_sequence_aa is not None and not isinstance(self.infer_vdj_sequence_aa, str):
+            self.infer_vdj_sequence_aa = str(self.infer_vdj_sequence_aa)
 
         super().__post_init__(**kwargs)
 
@@ -2534,12 +2855,28 @@ class GammaChain(Chain):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.GammaChain
 
     akc_id: Union[str, GammaChainAkcId] = None
+    hash_infer_vdj_sequence_aa: Optional[Union[str, CanonicalGammaChainAkcId]] = None
+    infer_vdj_sequence: Optional[str] = None
+    hash_infer_vdj_sequence: Optional[Union[str, URIorCURIE]] = None
+    infer_vdj_sequence_aa: Optional[str] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
         if not isinstance(self.akc_id, GammaChainAkcId):
             self.akc_id = GammaChainAkcId(self.akc_id)
+
+        if self.hash_infer_vdj_sequence_aa is not None and not isinstance(self.hash_infer_vdj_sequence_aa, CanonicalGammaChainAkcId):
+            self.hash_infer_vdj_sequence_aa = CanonicalGammaChainAkcId(self.hash_infer_vdj_sequence_aa)
+
+        if self.infer_vdj_sequence is not None and not isinstance(self.infer_vdj_sequence, str):
+            self.infer_vdj_sequence = str(self.infer_vdj_sequence)
+
+        if self.hash_infer_vdj_sequence is not None and not isinstance(self.hash_infer_vdj_sequence, URIorCURIE):
+            self.hash_infer_vdj_sequence = URIorCURIE(self.hash_infer_vdj_sequence)
+
+        if self.infer_vdj_sequence_aa is not None and not isinstance(self.infer_vdj_sequence_aa, str):
+            self.infer_vdj_sequence_aa = str(self.infer_vdj_sequence_aa)
 
         super().__post_init__(**kwargs)
 
@@ -2554,12 +2891,28 @@ class HeavyChain(Chain):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.HeavyChain
 
     akc_id: Union[str, HeavyChainAkcId] = None
+    hash_infer_vdj_sequence_aa: Optional[Union[str, CanonicalHeavyChainAkcId]] = None
+    infer_vdj_sequence: Optional[str] = None
+    hash_infer_vdj_sequence: Optional[Union[str, URIorCURIE]] = None
+    infer_vdj_sequence_aa: Optional[str] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
         if not isinstance(self.akc_id, HeavyChainAkcId):
             self.akc_id = HeavyChainAkcId(self.akc_id)
+
+        if self.hash_infer_vdj_sequence_aa is not None and not isinstance(self.hash_infer_vdj_sequence_aa, CanonicalHeavyChainAkcId):
+            self.hash_infer_vdj_sequence_aa = CanonicalHeavyChainAkcId(self.hash_infer_vdj_sequence_aa)
+
+        if self.infer_vdj_sequence is not None and not isinstance(self.infer_vdj_sequence, str):
+            self.infer_vdj_sequence = str(self.infer_vdj_sequence)
+
+        if self.hash_infer_vdj_sequence is not None and not isinstance(self.hash_infer_vdj_sequence, URIorCURIE):
+            self.hash_infer_vdj_sequence = URIorCURIE(self.hash_infer_vdj_sequence)
+
+        if self.infer_vdj_sequence_aa is not None and not isinstance(self.infer_vdj_sequence_aa, str):
+            self.infer_vdj_sequence_aa = str(self.infer_vdj_sequence_aa)
 
         super().__post_init__(**kwargs)
 
@@ -2574,12 +2927,28 @@ class KappaChain(Chain):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.KappaChain
 
     akc_id: Union[str, KappaChainAkcId] = None
+    hash_infer_vdj_sequence_aa: Optional[Union[str, CanonicalKappaChainAkcId]] = None
+    infer_vdj_sequence: Optional[str] = None
+    hash_infer_vdj_sequence: Optional[Union[str, URIorCURIE]] = None
+    infer_vdj_sequence_aa: Optional[str] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
         if not isinstance(self.akc_id, KappaChainAkcId):
             self.akc_id = KappaChainAkcId(self.akc_id)
+
+        if self.hash_infer_vdj_sequence_aa is not None and not isinstance(self.hash_infer_vdj_sequence_aa, CanonicalKappaChainAkcId):
+            self.hash_infer_vdj_sequence_aa = CanonicalKappaChainAkcId(self.hash_infer_vdj_sequence_aa)
+
+        if self.infer_vdj_sequence is not None and not isinstance(self.infer_vdj_sequence, str):
+            self.infer_vdj_sequence = str(self.infer_vdj_sequence)
+
+        if self.hash_infer_vdj_sequence is not None and not isinstance(self.hash_infer_vdj_sequence, URIorCURIE):
+            self.hash_infer_vdj_sequence = URIorCURIE(self.hash_infer_vdj_sequence)
+
+        if self.infer_vdj_sequence_aa is not None and not isinstance(self.infer_vdj_sequence_aa, str):
+            self.infer_vdj_sequence_aa = str(self.infer_vdj_sequence_aa)
 
         super().__post_init__(**kwargs)
 
@@ -2594,12 +2963,28 @@ class LambdaChain(Chain):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.LambdaChain
 
     akc_id: Union[str, LambdaChainAkcId] = None
+    hash_infer_vdj_sequence_aa: Optional[Union[str, CanonicalLambdaChainAkcId]] = None
+    infer_vdj_sequence: Optional[str] = None
+    hash_infer_vdj_sequence: Optional[Union[str, URIorCURIE]] = None
+    infer_vdj_sequence_aa: Optional[str] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
         if not isinstance(self.akc_id, LambdaChainAkcId):
             self.akc_id = LambdaChainAkcId(self.akc_id)
+
+        if self.hash_infer_vdj_sequence_aa is not None and not isinstance(self.hash_infer_vdj_sequence_aa, CanonicalLambdaChainAkcId):
+            self.hash_infer_vdj_sequence_aa = CanonicalLambdaChainAkcId(self.hash_infer_vdj_sequence_aa)
+
+        if self.infer_vdj_sequence is not None and not isinstance(self.infer_vdj_sequence, str):
+            self.infer_vdj_sequence = str(self.infer_vdj_sequence)
+
+        if self.hash_infer_vdj_sequence is not None and not isinstance(self.hash_infer_vdj_sequence, URIorCURIE):
+            self.hash_infer_vdj_sequence = URIorCURIE(self.hash_infer_vdj_sequence)
+
+        if self.infer_vdj_sequence_aa is not None and not isinstance(self.infer_vdj_sequence_aa, str):
+            self.infer_vdj_sequence_aa = str(self.infer_vdj_sequence_aa)
 
         super().__post_init__(**kwargs)
 
@@ -2645,8 +3030,8 @@ class AlphaBetaTCR(TCellReceptor):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.AlphaBetaTCR
 
     akc_id: Union[str, AlphaBetaTCRAkcId] = None
-    tra_chain: Optional[Union[str, URIorCURIE]] = None
-    trb_chain: Optional[Union[str, URIorCURIE]] = None
+    tra_chain: Optional[Union[str, CanonicalAlphaChainAkcId]] = None
+    trb_chain: Optional[Union[str, CanonicalBetaChainAkcId]] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
@@ -2654,11 +3039,11 @@ class AlphaBetaTCR(TCellReceptor):
         if not isinstance(self.akc_id, AlphaBetaTCRAkcId):
             self.akc_id = AlphaBetaTCRAkcId(self.akc_id)
 
-        if self.tra_chain is not None and not isinstance(self.tra_chain, URIorCURIE):
-            self.tra_chain = URIorCURIE(self.tra_chain)
+        if self.tra_chain is not None and not isinstance(self.tra_chain, CanonicalAlphaChainAkcId):
+            self.tra_chain = CanonicalAlphaChainAkcId(self.tra_chain)
 
-        if self.trb_chain is not None and not isinstance(self.trb_chain, URIorCURIE):
-            self.trb_chain = URIorCURIE(self.trb_chain)
+        if self.trb_chain is not None and not isinstance(self.trb_chain, CanonicalBetaChainAkcId):
+            self.trb_chain = CanonicalBetaChainAkcId(self.trb_chain)
 
         super().__post_init__(**kwargs)
 
@@ -2673,8 +3058,8 @@ class GammaDeltaTCR(TCellReceptor):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.GammaDeltaTCR
 
     akc_id: Union[str, GammaDeltaTCRAkcId] = None
-    trg_chain: Optional[Union[str, URIorCURIE]] = None
-    trd_chain: Optional[Union[str, URIorCURIE]] = None
+    trg_chain: Optional[Union[str, CanonicalGammaChainAkcId]] = None
+    trd_chain: Optional[Union[str, CanonicalDeltaChainAkcId]] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
@@ -2682,11 +3067,11 @@ class GammaDeltaTCR(TCellReceptor):
         if not isinstance(self.akc_id, GammaDeltaTCRAkcId):
             self.akc_id = GammaDeltaTCRAkcId(self.akc_id)
 
-        if self.trg_chain is not None and not isinstance(self.trg_chain, URIorCURIE):
-            self.trg_chain = URIorCURIE(self.trg_chain)
+        if self.trg_chain is not None and not isinstance(self.trg_chain, CanonicalGammaChainAkcId):
+            self.trg_chain = CanonicalGammaChainAkcId(self.trg_chain)
 
-        if self.trd_chain is not None and not isinstance(self.trd_chain, URIorCURIE):
-            self.trd_chain = URIorCURIE(self.trd_chain)
+        if self.trd_chain is not None and not isinstance(self.trd_chain, CanonicalDeltaChainAkcId):
+            self.trd_chain = CanonicalDeltaChainAkcId(self.trd_chain)
 
         super().__post_init__(**kwargs)
 
@@ -2701,24 +3086,59 @@ class BCellReceptor(ImmuneReceptor):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.BCellReceptor
 
     akc_id: Union[str, BCellReceptorAkcId] = None
-    igh_chain: Optional[Union[str, URIorCURIE]] = None
-    igk_chain: Optional[Union[str, URIorCURIE]] = None
-    igl_chain: Optional[Union[str, URIorCURIE]] = None
+
+@dataclass(repr=False)
+class HeavyKappaBCR(BCellReceptor):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["HeavyKappaBCR"]
+    class_class_curie: ClassVar[str] = "ak_schema:HeavyKappaBCR"
+    class_name: ClassVar[str] = "HeavyKappaBCR"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.HeavyKappaBCR
+
+    akc_id: Union[str, HeavyKappaBCRAkcId] = None
+    igh_chain: Optional[Union[str, CanonicalHeavyChainAkcId]] = None
+    igk_chain: Optional[Union[str, CanonicalKappaChainAkcId]] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
-        if not isinstance(self.akc_id, BCellReceptorAkcId):
-            self.akc_id = BCellReceptorAkcId(self.akc_id)
+        if not isinstance(self.akc_id, HeavyKappaBCRAkcId):
+            self.akc_id = HeavyKappaBCRAkcId(self.akc_id)
 
-        if self.igh_chain is not None and not isinstance(self.igh_chain, URIorCURIE):
-            self.igh_chain = URIorCURIE(self.igh_chain)
+        if self.igh_chain is not None and not isinstance(self.igh_chain, CanonicalHeavyChainAkcId):
+            self.igh_chain = CanonicalHeavyChainAkcId(self.igh_chain)
 
-        if self.igk_chain is not None and not isinstance(self.igk_chain, URIorCURIE):
-            self.igk_chain = URIorCURIE(self.igk_chain)
+        if self.igk_chain is not None and not isinstance(self.igk_chain, CanonicalKappaChainAkcId):
+            self.igk_chain = CanonicalKappaChainAkcId(self.igk_chain)
 
-        if self.igl_chain is not None and not isinstance(self.igl_chain, URIorCURIE):
-            self.igl_chain = URIorCURIE(self.igl_chain)
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class HeavyLambdaBCR(BCellReceptor):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["HeavyLambdaBCR"]
+    class_class_curie: ClassVar[str] = "ak_schema:HeavyLambdaBCR"
+    class_name: ClassVar[str] = "HeavyLambdaBCR"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.HeavyLambdaBCR
+
+    akc_id: Union[str, HeavyLambdaBCRAkcId] = None
+    igh_chain: Optional[Union[str, CanonicalHeavyChainAkcId]] = None
+    igl_chain: Optional[Union[str, CanonicalLambdaChainAkcId]] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self._is_empty(self.akc_id):
+            self.MissingRequiredField("akc_id")
+        if not isinstance(self.akc_id, HeavyLambdaBCRAkcId):
+            self.akc_id = HeavyLambdaBCRAkcId(self.akc_id)
+
+        if self.igh_chain is not None and not isinstance(self.igh_chain, CanonicalHeavyChainAkcId):
+            self.igh_chain = CanonicalHeavyChainAkcId(self.igh_chain)
+
+        if self.igl_chain is not None and not isinstance(self.igl_chain, CanonicalLambdaChainAkcId):
+            self.igl_chain = CanonicalLambdaChainAkcId(self.igl_chain)
 
         super().__post_init__(**kwargs)
 
@@ -2834,7 +3254,13 @@ class Antigen(AKObject):
 
     akc_id: Union[str, AntigenAkcId] = None
     source_molecule: Optional[str] = None
-    source_species: Optional[Union[str, TaxonomicSpeciesTermId]] = None
+    source_molecule_iri: Optional[str] = None
+    parent_molecule: Optional[str] = None
+    parent_molecule_iri: Optional[str] = None
+    source_species: Optional[str] = None
+    source_species_iri: Optional[Union[str, TaxonomicSpeciesTermId]] = None
+    source_organism: Optional[str] = None
+    source_organism_iri: Optional[Union[str, TaxonomicSpeciesTermId]] = None
     epitopes: Optional[Union[Union[str, EpitopeAkcId], List[Union[str, EpitopeAkcId]]]] = empty_list()
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
@@ -2846,8 +3272,26 @@ class Antigen(AKObject):
         if self.source_molecule is not None and not isinstance(self.source_molecule, str):
             self.source_molecule = str(self.source_molecule)
 
-        if self.source_species is not None and not isinstance(self.source_species, TaxonomicSpeciesTermId):
-            self.source_species = TaxonomicSpeciesTermId(self.source_species)
+        if self.source_molecule_iri is not None and not isinstance(self.source_molecule_iri, str):
+            self.source_molecule_iri = str(self.source_molecule_iri)
+
+        if self.parent_molecule is not None and not isinstance(self.parent_molecule, str):
+            self.parent_molecule = str(self.parent_molecule)
+
+        if self.parent_molecule_iri is not None and not isinstance(self.parent_molecule_iri, str):
+            self.parent_molecule_iri = str(self.parent_molecule_iri)
+
+        if self.source_species is not None and not isinstance(self.source_species, str):
+            self.source_species = str(self.source_species)
+
+        if self.source_species_iri is not None and not isinstance(self.source_species_iri, TaxonomicSpeciesTermId):
+            self.source_species_iri = TaxonomicSpeciesTermId(self.source_species_iri)
+
+        if self.source_organism is not None and not isinstance(self.source_organism, str):
+            self.source_organism = str(self.source_organism)
+
+        if self.source_organism_iri is not None and not isinstance(self.source_organism_iri, TaxonomicSpeciesTermId):
+            self.source_organism_iri = TaxonomicSpeciesTermId(self.source_organism_iri)
 
         if not isinstance(self.epitopes, list):
             self.epitopes = [self.epitopes] if self.epitopes is not None else []
@@ -2889,23 +3333,23 @@ class MajorHistocompatibilityComplex(AKObject):
 
 
 @dataclass(repr=False)
-class AntibodyAntigenComplex(AKObject):
+class HeavyKappaBCRAntigenComplex(AKObject):
     _inherited_slots: ClassVar[List[str]] = []
 
     class_class_uri: ClassVar[URIRef] = OBI["0003119"]
     class_class_curie: ClassVar[str] = "OBI:0003119"
-    class_name: ClassVar[str] = "AntibodyAntigenComplex"
-    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.AntibodyAntigenComplex
+    class_name: ClassVar[str] = "HeavyKappaBCRAntigenComplex"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.HeavyKappaBCRAntigenComplex
 
-    akc_id: Union[str, AntibodyAntigenComplexAkcId] = None
+    akc_id: Union[str, HeavyKappaBCRAntigenComplexAkcId] = None
     species: Optional[Union[str, "SpeciesOntology"]] = None
-    antibody: Optional[Union[str, BCellReceptorAkcId]] = None
+    hk_bcr: Optional[Union[str, HeavyKappaBCRAkcId]] = None
     antigen: Optional[Union[str, AntigenAkcId]] = None
     epitope: Optional[Union[str, EpitopeAkcId]] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
-        if self.antibody is not None and not isinstance(self.antibody, BCellReceptorAkcId):
-            self.antibody = BCellReceptorAkcId(self.antibody)
+        if self.hk_bcr is not None and not isinstance(self.hk_bcr, HeavyKappaBCRAkcId):
+            self.hk_bcr = HeavyKappaBCRAkcId(self.hk_bcr)
 
         if self.antigen is not None and not isinstance(self.antigen, AntigenAkcId):
             self.antigen = AntigenAkcId(self.antigen)
@@ -2917,18 +3361,45 @@ class AntibodyAntigenComplex(AKObject):
 
 
 @dataclass(repr=False)
-class TCRpMHCComplex(AKObject):
+class HeavyLambdaBCRAntigenComplex(AKObject):
     _inherited_slots: ClassVar[List[str]] = []
 
     class_class_uri: ClassVar[URIRef] = OBI["0003119"]
     class_class_curie: ClassVar[str] = "OBI:0003119"
-    class_name: ClassVar[str] = "TCRpMHCComplex"
-    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.TCRpMHCComplex
+    class_name: ClassVar[str] = "HeavyLambdaBCRAntigenComplex"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.HeavyLambdaBCRAntigenComplex
 
-    akc_id: Union[str, TCRpMHCComplexAkcId] = None
+    akc_id: Union[str, HeavyLambdaBCRAntigenComplexAkcId] = None
+    species: Optional[Union[str, "SpeciesOntology"]] = None
+    hl_bcr: Optional[Union[str, HeavyLambdaBCRAkcId]] = None
+    antigen: Optional[Union[str, AntigenAkcId]] = None
+    epitope: Optional[Union[str, EpitopeAkcId]] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self.hl_bcr is not None and not isinstance(self.hl_bcr, HeavyLambdaBCRAkcId):
+            self.hl_bcr = HeavyLambdaBCRAkcId(self.hl_bcr)
+
+        if self.antigen is not None and not isinstance(self.antigen, AntigenAkcId):
+            self.antigen = AntigenAkcId(self.antigen)
+
+        if self.epitope is not None and not isinstance(self.epitope, EpitopeAkcId):
+            self.epitope = EpitopeAkcId(self.epitope)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class AlphaBetaTCRpMHCComplex(AKObject):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = OBI["0003119"]
+    class_class_curie: ClassVar[str] = "OBI:0003119"
+    class_name: ClassVar[str] = "AlphaBetaTCRpMHCComplex"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.AlphaBetaTCRpMHCComplex
+
+    akc_id: Union[str, AlphaBetaTCRpMHCComplexAkcId] = None
     species: Optional[Union[str, "SpeciesOntology"]] = None
     ab_tcr: Optional[Union[str, AlphaBetaTCRAkcId]] = None
-    gd_tcr: Optional[Union[str, GammaDeltaTCRAkcId]] = None
     antigen: Optional[Union[str, AntigenAkcId]] = None
     epitope: Optional[Union[str, EpitopeAkcId]] = None
     mhc: Optional[Union[str, MajorHistocompatibilityComplexAkcId]] = None
@@ -2937,6 +3408,35 @@ class TCRpMHCComplex(AKObject):
         if self.ab_tcr is not None and not isinstance(self.ab_tcr, AlphaBetaTCRAkcId):
             self.ab_tcr = AlphaBetaTCRAkcId(self.ab_tcr)
 
+        if self.antigen is not None and not isinstance(self.antigen, AntigenAkcId):
+            self.antigen = AntigenAkcId(self.antigen)
+
+        if self.epitope is not None and not isinstance(self.epitope, EpitopeAkcId):
+            self.epitope = EpitopeAkcId(self.epitope)
+
+        if self.mhc is not None and not isinstance(self.mhc, MajorHistocompatibilityComplexAkcId):
+            self.mhc = MajorHistocompatibilityComplexAkcId(self.mhc)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class GammaDeltaTCRpMHCComplex(AKObject):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = OBI["0003119"]
+    class_class_curie: ClassVar[str] = "OBI:0003119"
+    class_name: ClassVar[str] = "GammaDeltaTCRpMHCComplex"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.GammaDeltaTCRpMHCComplex
+
+    akc_id: Union[str, GammaDeltaTCRpMHCComplexAkcId] = None
+    species: Optional[Union[str, "SpeciesOntology"]] = None
+    gd_tcr: Optional[Union[str, GammaDeltaTCRAkcId]] = None
+    antigen: Optional[Union[str, AntigenAkcId]] = None
+    epitope: Optional[Union[str, EpitopeAkcId]] = None
+    mhc: Optional[Union[str, MajorHistocompatibilityComplexAkcId]] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self.gd_tcr is not None and not isinstance(self.gd_tcr, GammaDeltaTCRAkcId):
             self.gd_tcr = GammaDeltaTCRAkcId(self.gd_tcr)
 
@@ -2953,41 +3453,340 @@ class TCRpMHCComplex(AKObject):
 
 
 @dataclass(repr=False)
-class ReceptorComposite(AKObject):
+class ChainComposite(AKObject):
     _inherited_slots: ClassVar[List[str]] = []
 
-    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["ReceptorComposite"]
-    class_class_curie: ClassVar[str] = "ak_schema:ReceptorComposite"
-    class_name: ClassVar[str] = "ReceptorComposite"
-    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.ReceptorComposite
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["ChainComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:ChainComposite"
+    class_name: ClassVar[str] = "ChainComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.ChainComposite
 
-    akc_id: Union[str, ReceptorCompositeAkcId] = None
+    akc_id: Union[str, ChainCompositeAkcId] = None
     species: Optional[Union[str, "SpeciesOntology"]] = None
-    tcr_complex: Optional[Union[str, TCRpMHCComplexAkcId]] = None
-    antibody_complex: Optional[Union[str, AntibodyAntigenComplexAkcId]] = None
+
+@dataclass(repr=False)
+class AlphaChainComposite(ChainComposite):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["AlphaChainComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:AlphaChainComposite"
+    class_name: ClassVar[str] = "AlphaChainComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.AlphaChainComposite
+
+    akc_id: Union[str, AlphaChainCompositeAkcId] = None
+    tra_akc_id: Optional[Union[str, CanonicalAlphaChainAkcId]] = None
+    tra_sequence: Optional[str] = None
+    tra_sequence_aa: Optional[str] = None
+    tra_v_call: Optional[str] = None
+    tra_v_gene: Optional[str] = None
+    tra_v_subgroup: Optional[str] = None
+    tra_j_call: Optional[str] = None
+    tra_j_gene: Optional[str] = None
+    tra_j_subgroup: Optional[str] = None
+    tra_c_call: Optional[str] = None
+    tra_junction_aa: Optional[str] = None
+    tra_cdr1_aa: Optional[str] = None
+    tra_cdr2_aa: Optional[str] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self.tra_akc_id is not None and not isinstance(self.tra_akc_id, CanonicalAlphaChainAkcId):
+            self.tra_akc_id = CanonicalAlphaChainAkcId(self.tra_akc_id)
+
+        if self.tra_sequence is not None and not isinstance(self.tra_sequence, str):
+            self.tra_sequence = str(self.tra_sequence)
+
+        if self.tra_sequence_aa is not None and not isinstance(self.tra_sequence_aa, str):
+            self.tra_sequence_aa = str(self.tra_sequence_aa)
+
+        if self.tra_v_call is not None and not isinstance(self.tra_v_call, str):
+            self.tra_v_call = str(self.tra_v_call)
+
+        if self.tra_v_gene is not None and not isinstance(self.tra_v_gene, str):
+            self.tra_v_gene = str(self.tra_v_gene)
+
+        if self.tra_v_subgroup is not None and not isinstance(self.tra_v_subgroup, str):
+            self.tra_v_subgroup = str(self.tra_v_subgroup)
+
+        if self.tra_j_call is not None and not isinstance(self.tra_j_call, str):
+            self.tra_j_call = str(self.tra_j_call)
+
+        if self.tra_j_gene is not None and not isinstance(self.tra_j_gene, str):
+            self.tra_j_gene = str(self.tra_j_gene)
+
+        if self.tra_j_subgroup is not None and not isinstance(self.tra_j_subgroup, str):
+            self.tra_j_subgroup = str(self.tra_j_subgroup)
+
+        if self.tra_c_call is not None and not isinstance(self.tra_c_call, str):
+            self.tra_c_call = str(self.tra_c_call)
+
+        if self.tra_junction_aa is not None and not isinstance(self.tra_junction_aa, str):
+            self.tra_junction_aa = str(self.tra_junction_aa)
+
+        if self.tra_cdr1_aa is not None and not isinstance(self.tra_cdr1_aa, str):
+            self.tra_cdr1_aa = str(self.tra_cdr1_aa)
+
+        if self.tra_cdr2_aa is not None and not isinstance(self.tra_cdr2_aa, str):
+            self.tra_cdr2_aa = str(self.tra_cdr2_aa)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class BetaChainComposite(ChainComposite):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["BetaChainComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:BetaChainComposite"
+    class_name: ClassVar[str] = "BetaChainComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.BetaChainComposite
+
+    akc_id: Union[str, BetaChainCompositeAkcId] = None
+    trb_akc_id: Optional[Union[str, CanonicalBetaChainAkcId]] = None
+    trb_sequence: Optional[str] = None
+    trb_sequence_aa: Optional[str] = None
+    trb_v_call: Optional[str] = None
+    trb_v_gene: Optional[str] = None
+    trb_v_subgroup: Optional[str] = None
+    trb_d_call: Optional[str] = None
+    trb_j_call: Optional[str] = None
+    trb_j_gene: Optional[str] = None
+    trb_j_subgroup: Optional[str] = None
+    trb_c_call: Optional[str] = None
+    trb_junction_aa: Optional[str] = None
+    trb_cdr1_aa: Optional[str] = None
+    trb_cdr2_aa: Optional[str] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self.trb_akc_id is not None and not isinstance(self.trb_akc_id, CanonicalBetaChainAkcId):
+            self.trb_akc_id = CanonicalBetaChainAkcId(self.trb_akc_id)
+
+        if self.trb_sequence is not None and not isinstance(self.trb_sequence, str):
+            self.trb_sequence = str(self.trb_sequence)
+
+        if self.trb_sequence_aa is not None and not isinstance(self.trb_sequence_aa, str):
+            self.trb_sequence_aa = str(self.trb_sequence_aa)
+
+        if self.trb_v_call is not None and not isinstance(self.trb_v_call, str):
+            self.trb_v_call = str(self.trb_v_call)
+
+        if self.trb_v_gene is not None and not isinstance(self.trb_v_gene, str):
+            self.trb_v_gene = str(self.trb_v_gene)
+
+        if self.trb_v_subgroup is not None and not isinstance(self.trb_v_subgroup, str):
+            self.trb_v_subgroup = str(self.trb_v_subgroup)
+
+        if self.trb_d_call is not None and not isinstance(self.trb_d_call, str):
+            self.trb_d_call = str(self.trb_d_call)
+
+        if self.trb_j_call is not None and not isinstance(self.trb_j_call, str):
+            self.trb_j_call = str(self.trb_j_call)
+
+        if self.trb_j_gene is not None and not isinstance(self.trb_j_gene, str):
+            self.trb_j_gene = str(self.trb_j_gene)
+
+        if self.trb_j_subgroup is not None and not isinstance(self.trb_j_subgroup, str):
+            self.trb_j_subgroup = str(self.trb_j_subgroup)
+
+        if self.trb_c_call is not None and not isinstance(self.trb_c_call, str):
+            self.trb_c_call = str(self.trb_c_call)
+
+        if self.trb_junction_aa is not None and not isinstance(self.trb_junction_aa, str):
+            self.trb_junction_aa = str(self.trb_junction_aa)
+
+        if self.trb_cdr1_aa is not None and not isinstance(self.trb_cdr1_aa, str):
+            self.trb_cdr1_aa = str(self.trb_cdr1_aa)
+
+        if self.trb_cdr2_aa is not None and not isinstance(self.trb_cdr2_aa, str):
+            self.trb_cdr2_aa = str(self.trb_cdr2_aa)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class DeltaChainComposite(ChainComposite):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["DeltaChainComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:DeltaChainComposite"
+    class_name: ClassVar[str] = "DeltaChainComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.DeltaChainComposite
+
+    akc_id: Union[str, DeltaChainCompositeAkcId] = None
+    trd_akc_id: Optional[Union[str, CanonicalDeltaChainAkcId]] = None
+    trd_sequence: Optional[str] = None
+    trd_sequence_aa: Optional[str] = None
+    trd_v_call: Optional[str] = None
+    trd_v_gene: Optional[str] = None
+    trd_v_subgroup: Optional[str] = None
+    trd_d_call: Optional[str] = None
+    trd_j_call: Optional[str] = None
+    trd_j_gene: Optional[str] = None
+    trd_j_subgroup: Optional[str] = None
+    trd_c_call: Optional[str] = None
+    trd_junction_aa: Optional[str] = None
+    trd_cdr1_aa: Optional[str] = None
+    trd_cdr2_aa: Optional[str] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self.trd_akc_id is not None and not isinstance(self.trd_akc_id, CanonicalDeltaChainAkcId):
+            self.trd_akc_id = CanonicalDeltaChainAkcId(self.trd_akc_id)
+
+        if self.trd_sequence is not None and not isinstance(self.trd_sequence, str):
+            self.trd_sequence = str(self.trd_sequence)
+
+        if self.trd_sequence_aa is not None and not isinstance(self.trd_sequence_aa, str):
+            self.trd_sequence_aa = str(self.trd_sequence_aa)
+
+        if self.trd_v_call is not None and not isinstance(self.trd_v_call, str):
+            self.trd_v_call = str(self.trd_v_call)
+
+        if self.trd_v_gene is not None and not isinstance(self.trd_v_gene, str):
+            self.trd_v_gene = str(self.trd_v_gene)
+
+        if self.trd_v_subgroup is not None and not isinstance(self.trd_v_subgroup, str):
+            self.trd_v_subgroup = str(self.trd_v_subgroup)
+
+        if self.trd_d_call is not None and not isinstance(self.trd_d_call, str):
+            self.trd_d_call = str(self.trd_d_call)
+
+        if self.trd_j_call is not None and not isinstance(self.trd_j_call, str):
+            self.trd_j_call = str(self.trd_j_call)
+
+        if self.trd_j_gene is not None and not isinstance(self.trd_j_gene, str):
+            self.trd_j_gene = str(self.trd_j_gene)
+
+        if self.trd_j_subgroup is not None and not isinstance(self.trd_j_subgroup, str):
+            self.trd_j_subgroup = str(self.trd_j_subgroup)
+
+        if self.trd_c_call is not None and not isinstance(self.trd_c_call, str):
+            self.trd_c_call = str(self.trd_c_call)
+
+        if self.trd_junction_aa is not None and not isinstance(self.trd_junction_aa, str):
+            self.trd_junction_aa = str(self.trd_junction_aa)
+
+        if self.trd_cdr1_aa is not None and not isinstance(self.trd_cdr1_aa, str):
+            self.trd_cdr1_aa = str(self.trd_cdr1_aa)
+
+        if self.trd_cdr2_aa is not None and not isinstance(self.trd_cdr2_aa, str):
+            self.trd_cdr2_aa = str(self.trd_cdr2_aa)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class GammaChainComposite(ChainComposite):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["GammaChainComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:GammaChainComposite"
+    class_name: ClassVar[str] = "GammaChainComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.GammaChainComposite
+
+    akc_id: Union[str, GammaChainCompositeAkcId] = None
+    trg_akc_id: Optional[Union[str, CanonicalGammaChainAkcId]] = None
+    trg_sequence: Optional[str] = None
+    trg_sequence_aa: Optional[str] = None
+    trg_v_call: Optional[str] = None
+    trg_v_gene: Optional[str] = None
+    trg_v_subgroup: Optional[str] = None
+    trg_j_call: Optional[str] = None
+    trg_j_gene: Optional[str] = None
+    trg_j_subgroup: Optional[str] = None
+    trg_c_call: Optional[str] = None
+    trg_junction_aa: Optional[str] = None
+    trg_cdr1_aa: Optional[str] = None
+    trg_cdr2_aa: Optional[str] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self.trg_akc_id is not None and not isinstance(self.trg_akc_id, CanonicalGammaChainAkcId):
+            self.trg_akc_id = CanonicalGammaChainAkcId(self.trg_akc_id)
+
+        if self.trg_sequence is not None and not isinstance(self.trg_sequence, str):
+            self.trg_sequence = str(self.trg_sequence)
+
+        if self.trg_sequence_aa is not None and not isinstance(self.trg_sequence_aa, str):
+            self.trg_sequence_aa = str(self.trg_sequence_aa)
+
+        if self.trg_v_call is not None and not isinstance(self.trg_v_call, str):
+            self.trg_v_call = str(self.trg_v_call)
+
+        if self.trg_v_gene is not None and not isinstance(self.trg_v_gene, str):
+            self.trg_v_gene = str(self.trg_v_gene)
+
+        if self.trg_v_subgroup is not None and not isinstance(self.trg_v_subgroup, str):
+            self.trg_v_subgroup = str(self.trg_v_subgroup)
+
+        if self.trg_j_call is not None and not isinstance(self.trg_j_call, str):
+            self.trg_j_call = str(self.trg_j_call)
+
+        if self.trg_j_gene is not None and not isinstance(self.trg_j_gene, str):
+            self.trg_j_gene = str(self.trg_j_gene)
+
+        if self.trg_j_subgroup is not None and not isinstance(self.trg_j_subgroup, str):
+            self.trg_j_subgroup = str(self.trg_j_subgroup)
+
+        if self.trg_c_call is not None and not isinstance(self.trg_c_call, str):
+            self.trg_c_call = str(self.trg_c_call)
+
+        if self.trg_junction_aa is not None and not isinstance(self.trg_junction_aa, str):
+            self.trg_junction_aa = str(self.trg_junction_aa)
+
+        if self.trg_cdr1_aa is not None and not isinstance(self.trg_cdr1_aa, str):
+            self.trg_cdr1_aa = str(self.trg_cdr1_aa)
+
+        if self.trg_cdr2_aa is not None and not isinstance(self.trg_cdr2_aa, str):
+            self.trg_cdr2_aa = str(self.trg_cdr2_aa)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class AlphaBetaTCRComplexComposite(AKObject):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["AlphaBetaTCRComplexComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:AlphaBetaTCRComplexComposite"
+    class_name: ClassVar[str] = "AlphaBetaTCRComplexComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.AlphaBetaTCRComplexComposite
+
+    akc_id: Union[str, AlphaBetaTCRComplexCompositeAkcId] = None
     antigen: Optional[Union[str, AntigenAkcId]] = None
     epitope: Optional[Union[str, EpitopeAkcId]] = None
     mhc: Optional[Union[str, MajorHistocompatibilityComplexAkcId]] = None
-    paired_chain: Optional[Union[bool, Bool]] = None
-    tra_chain: Optional[Union[str, URIorCURIE]] = None
-    trb_chain: Optional[Union[str, URIorCURIE]] = None
-    trg_chain: Optional[Union[str, URIorCURIE]] = None
-    trd_chain: Optional[Union[str, URIorCURIE]] = None
-    igh_chain: Optional[Union[str, URIorCURIE]] = None
-    igk_chain: Optional[Union[str, URIorCURIE]] = None
-    igl_chain: Optional[Union[str, URIorCURIE]] = None
+    species: Optional[Union[str, "SpeciesOntology"]] = None
+    tra_akc_id: Optional[Union[str, CanonicalAlphaChainAkcId]] = None
+    tra_sequence: Optional[str] = None
+    tra_sequence_aa: Optional[str] = None
+    tra_v_call: Optional[str] = None
+    tra_v_gene: Optional[str] = None
+    tra_v_subgroup: Optional[str] = None
+    tra_j_call: Optional[str] = None
+    tra_j_gene: Optional[str] = None
+    tra_j_subgroup: Optional[str] = None
+    tra_c_call: Optional[str] = None
+    tra_junction_aa: Optional[str] = None
+    tra_cdr1_aa: Optional[str] = None
+    tra_cdr2_aa: Optional[str] = None
+    trb_akc_id: Optional[Union[str, CanonicalBetaChainAkcId]] = None
+    trb_sequence: Optional[str] = None
+    trb_sequence_aa: Optional[str] = None
+    trb_v_call: Optional[str] = None
+    trb_v_gene: Optional[str] = None
+    trb_v_subgroup: Optional[str] = None
+    trb_d_call: Optional[str] = None
+    trb_j_call: Optional[str] = None
+    trb_j_gene: Optional[str] = None
+    trb_j_subgroup: Optional[str] = None
+    trb_c_call: Optional[str] = None
+    trb_junction_aa: Optional[str] = None
+    trb_cdr1_aa: Optional[str] = None
+    trb_cdr2_aa: Optional[str] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
-        if not isinstance(self.akc_id, ReceptorCompositeAkcId):
-            self.akc_id = ReceptorCompositeAkcId(self.akc_id)
-
-        if self.tcr_complex is not None and not isinstance(self.tcr_complex, TCRpMHCComplexAkcId):
-            self.tcr_complex = TCRpMHCComplexAkcId(self.tcr_complex)
-
-        if self.antibody_complex is not None and not isinstance(self.antibody_complex, AntibodyAntigenComplexAkcId):
-            self.antibody_complex = AntibodyAntigenComplexAkcId(self.antibody_complex)
+        if not isinstance(self.akc_id, AlphaBetaTCRComplexCompositeAkcId):
+            self.akc_id = AlphaBetaTCRComplexCompositeAkcId(self.akc_id)
 
         if self.antigen is not None and not isinstance(self.antigen, AntigenAkcId):
             self.antigen = AntigenAkcId(self.antigen)
@@ -2998,60 +3797,137 @@ class ReceptorComposite(AKObject):
         if self.mhc is not None and not isinstance(self.mhc, MajorHistocompatibilityComplexAkcId):
             self.mhc = MajorHistocompatibilityComplexAkcId(self.mhc)
 
-        if self.paired_chain is not None and not isinstance(self.paired_chain, Bool):
-            self.paired_chain = Bool(self.paired_chain)
+        if self.tra_akc_id is not None and not isinstance(self.tra_akc_id, CanonicalAlphaChainAkcId):
+            self.tra_akc_id = CanonicalAlphaChainAkcId(self.tra_akc_id)
 
-        if self.tra_chain is not None and not isinstance(self.tra_chain, URIorCURIE):
-            self.tra_chain = URIorCURIE(self.tra_chain)
+        if self.tra_sequence is not None and not isinstance(self.tra_sequence, str):
+            self.tra_sequence = str(self.tra_sequence)
 
-        if self.trb_chain is not None and not isinstance(self.trb_chain, URIorCURIE):
-            self.trb_chain = URIorCURIE(self.trb_chain)
+        if self.tra_sequence_aa is not None and not isinstance(self.tra_sequence_aa, str):
+            self.tra_sequence_aa = str(self.tra_sequence_aa)
 
-        if self.trg_chain is not None and not isinstance(self.trg_chain, URIorCURIE):
-            self.trg_chain = URIorCURIE(self.trg_chain)
+        if self.tra_v_call is not None and not isinstance(self.tra_v_call, str):
+            self.tra_v_call = str(self.tra_v_call)
 
-        if self.trd_chain is not None and not isinstance(self.trd_chain, URIorCURIE):
-            self.trd_chain = URIorCURIE(self.trd_chain)
+        if self.tra_v_gene is not None and not isinstance(self.tra_v_gene, str):
+            self.tra_v_gene = str(self.tra_v_gene)
 
-        if self.igh_chain is not None and not isinstance(self.igh_chain, URIorCURIE):
-            self.igh_chain = URIorCURIE(self.igh_chain)
+        if self.tra_v_subgroup is not None and not isinstance(self.tra_v_subgroup, str):
+            self.tra_v_subgroup = str(self.tra_v_subgroup)
 
-        if self.igk_chain is not None and not isinstance(self.igk_chain, URIorCURIE):
-            self.igk_chain = URIorCURIE(self.igk_chain)
+        if self.tra_j_call is not None and not isinstance(self.tra_j_call, str):
+            self.tra_j_call = str(self.tra_j_call)
 
-        if self.igl_chain is not None and not isinstance(self.igl_chain, URIorCURIE):
-            self.igl_chain = URIorCURIE(self.igl_chain)
+        if self.tra_j_gene is not None and not isinstance(self.tra_j_gene, str):
+            self.tra_j_gene = str(self.tra_j_gene)
+
+        if self.tra_j_subgroup is not None and not isinstance(self.tra_j_subgroup, str):
+            self.tra_j_subgroup = str(self.tra_j_subgroup)
+
+        if self.tra_c_call is not None and not isinstance(self.tra_c_call, str):
+            self.tra_c_call = str(self.tra_c_call)
+
+        if self.tra_junction_aa is not None and not isinstance(self.tra_junction_aa, str):
+            self.tra_junction_aa = str(self.tra_junction_aa)
+
+        if self.tra_cdr1_aa is not None and not isinstance(self.tra_cdr1_aa, str):
+            self.tra_cdr1_aa = str(self.tra_cdr1_aa)
+
+        if self.tra_cdr2_aa is not None and not isinstance(self.tra_cdr2_aa, str):
+            self.tra_cdr2_aa = str(self.tra_cdr2_aa)
+
+        if self.trb_akc_id is not None and not isinstance(self.trb_akc_id, CanonicalBetaChainAkcId):
+            self.trb_akc_id = CanonicalBetaChainAkcId(self.trb_akc_id)
+
+        if self.trb_sequence is not None and not isinstance(self.trb_sequence, str):
+            self.trb_sequence = str(self.trb_sequence)
+
+        if self.trb_sequence_aa is not None and not isinstance(self.trb_sequence_aa, str):
+            self.trb_sequence_aa = str(self.trb_sequence_aa)
+
+        if self.trb_v_call is not None and not isinstance(self.trb_v_call, str):
+            self.trb_v_call = str(self.trb_v_call)
+
+        if self.trb_v_gene is not None and not isinstance(self.trb_v_gene, str):
+            self.trb_v_gene = str(self.trb_v_gene)
+
+        if self.trb_v_subgroup is not None and not isinstance(self.trb_v_subgroup, str):
+            self.trb_v_subgroup = str(self.trb_v_subgroup)
+
+        if self.trb_d_call is not None and not isinstance(self.trb_d_call, str):
+            self.trb_d_call = str(self.trb_d_call)
+
+        if self.trb_j_call is not None and not isinstance(self.trb_j_call, str):
+            self.trb_j_call = str(self.trb_j_call)
+
+        if self.trb_j_gene is not None and not isinstance(self.trb_j_gene, str):
+            self.trb_j_gene = str(self.trb_j_gene)
+
+        if self.trb_j_subgroup is not None and not isinstance(self.trb_j_subgroup, str):
+            self.trb_j_subgroup = str(self.trb_j_subgroup)
+
+        if self.trb_c_call is not None and not isinstance(self.trb_c_call, str):
+            self.trb_c_call = str(self.trb_c_call)
+
+        if self.trb_junction_aa is not None and not isinstance(self.trb_junction_aa, str):
+            self.trb_junction_aa = str(self.trb_junction_aa)
+
+        if self.trb_cdr1_aa is not None and not isinstance(self.trb_cdr1_aa, str):
+            self.trb_cdr1_aa = str(self.trb_cdr1_aa)
+
+        if self.trb_cdr2_aa is not None and not isinstance(self.trb_cdr2_aa, str):
+            self.trb_cdr2_aa = str(self.trb_cdr2_aa)
 
         super().__post_init__(**kwargs)
 
 
 @dataclass(repr=False)
-class AlphaBetaReceptorComposite(AKObject):
+class GammaDeltaTCRComplexComposite(AKObject):
     _inherited_slots: ClassVar[List[str]] = []
 
-    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["AlphaBetaReceptorComposite"]
-    class_class_curie: ClassVar[str] = "ak_schema:AlphaBetaReceptorComposite"
-    class_name: ClassVar[str] = "AlphaBetaReceptorComposite"
-    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.AlphaBetaReceptorComposite
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["GammaDeltaTCRComplexComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:GammaDeltaTCRComplexComposite"
+    class_name: ClassVar[str] = "GammaDeltaTCRComplexComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.GammaDeltaTCRComplexComposite
 
-    akc_id: Union[str, AlphaBetaReceptorCompositeAkcId] = None
-    species: Optional[Union[str, "SpeciesOntology"]] = None
-    tcr_complex: Optional[Union[str, TCRpMHCComplexAkcId]] = None
+    akc_id: Union[str, GammaDeltaTCRComplexCompositeAkcId] = None
     antigen: Optional[Union[str, AntigenAkcId]] = None
     epitope: Optional[Union[str, EpitopeAkcId]] = None
     mhc: Optional[Union[str, MajorHistocompatibilityComplexAkcId]] = None
-    paired_chain: Optional[Union[bool, Bool]] = None
-    tra_chain: Optional[Union[str, URIorCURIE]] = None
-    trb_chain: Optional[Union[str, URIorCURIE]] = None
+    species: Optional[Union[str, "SpeciesOntology"]] = None
+    trg_akc_id: Optional[Union[str, CanonicalGammaChainAkcId]] = None
+    trg_sequence: Optional[str] = None
+    trg_sequence_aa: Optional[str] = None
+    trg_v_call: Optional[str] = None
+    trg_v_gene: Optional[str] = None
+    trg_v_subgroup: Optional[str] = None
+    trg_j_call: Optional[str] = None
+    trg_j_gene: Optional[str] = None
+    trg_j_subgroup: Optional[str] = None
+    trg_c_call: Optional[str] = None
+    trg_junction_aa: Optional[str] = None
+    trg_cdr1_aa: Optional[str] = None
+    trg_cdr2_aa: Optional[str] = None
+    trd_akc_id: Optional[Union[str, CanonicalDeltaChainAkcId]] = None
+    trd_sequence: Optional[str] = None
+    trd_sequence_aa: Optional[str] = None
+    trd_v_call: Optional[str] = None
+    trd_v_gene: Optional[str] = None
+    trd_v_subgroup: Optional[str] = None
+    trd_d_call: Optional[str] = None
+    trd_j_call: Optional[str] = None
+    trd_j_gene: Optional[str] = None
+    trd_j_subgroup: Optional[str] = None
+    trd_c_call: Optional[str] = None
+    trd_junction_aa: Optional[str] = None
+    trd_cdr1_aa: Optional[str] = None
+    trd_cdr2_aa: Optional[str] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
-        if not isinstance(self.akc_id, AlphaBetaReceptorCompositeAkcId):
-            self.akc_id = AlphaBetaReceptorCompositeAkcId(self.akc_id)
-
-        if self.tcr_complex is not None and not isinstance(self.tcr_complex, TCRpMHCComplexAkcId):
-            self.tcr_complex = TCRpMHCComplexAkcId(self.tcr_complex)
+        if not isinstance(self.akc_id, GammaDeltaTCRComplexCompositeAkcId):
+            self.akc_id = GammaDeltaTCRComplexCompositeAkcId(self.akc_id)
 
         if self.antigen is not None and not isinstance(self.antigen, AntigenAkcId):
             self.antigen = AntigenAkcId(self.antigen)
@@ -3062,45 +3938,356 @@ class AlphaBetaReceptorComposite(AKObject):
         if self.mhc is not None and not isinstance(self.mhc, MajorHistocompatibilityComplexAkcId):
             self.mhc = MajorHistocompatibilityComplexAkcId(self.mhc)
 
-        if self.paired_chain is not None and not isinstance(self.paired_chain, Bool):
-            self.paired_chain = Bool(self.paired_chain)
+        if self.trg_akc_id is not None and not isinstance(self.trg_akc_id, CanonicalGammaChainAkcId):
+            self.trg_akc_id = CanonicalGammaChainAkcId(self.trg_akc_id)
 
-        if self.tra_chain is not None and not isinstance(self.tra_chain, URIorCURIE):
-            self.tra_chain = URIorCURIE(self.tra_chain)
+        if self.trg_sequence is not None and not isinstance(self.trg_sequence, str):
+            self.trg_sequence = str(self.trg_sequence)
 
-        if self.trb_chain is not None and not isinstance(self.trb_chain, URIorCURIE):
-            self.trb_chain = URIorCURIE(self.trb_chain)
+        if self.trg_sequence_aa is not None and not isinstance(self.trg_sequence_aa, str):
+            self.trg_sequence_aa = str(self.trg_sequence_aa)
+
+        if self.trg_v_call is not None and not isinstance(self.trg_v_call, str):
+            self.trg_v_call = str(self.trg_v_call)
+
+        if self.trg_v_gene is not None and not isinstance(self.trg_v_gene, str):
+            self.trg_v_gene = str(self.trg_v_gene)
+
+        if self.trg_v_subgroup is not None and not isinstance(self.trg_v_subgroup, str):
+            self.trg_v_subgroup = str(self.trg_v_subgroup)
+
+        if self.trg_j_call is not None and not isinstance(self.trg_j_call, str):
+            self.trg_j_call = str(self.trg_j_call)
+
+        if self.trg_j_gene is not None and not isinstance(self.trg_j_gene, str):
+            self.trg_j_gene = str(self.trg_j_gene)
+
+        if self.trg_j_subgroup is not None and not isinstance(self.trg_j_subgroup, str):
+            self.trg_j_subgroup = str(self.trg_j_subgroup)
+
+        if self.trg_c_call is not None and not isinstance(self.trg_c_call, str):
+            self.trg_c_call = str(self.trg_c_call)
+
+        if self.trg_junction_aa is not None and not isinstance(self.trg_junction_aa, str):
+            self.trg_junction_aa = str(self.trg_junction_aa)
+
+        if self.trg_cdr1_aa is not None and not isinstance(self.trg_cdr1_aa, str):
+            self.trg_cdr1_aa = str(self.trg_cdr1_aa)
+
+        if self.trg_cdr2_aa is not None and not isinstance(self.trg_cdr2_aa, str):
+            self.trg_cdr2_aa = str(self.trg_cdr2_aa)
+
+        if self.trd_akc_id is not None and not isinstance(self.trd_akc_id, CanonicalDeltaChainAkcId):
+            self.trd_akc_id = CanonicalDeltaChainAkcId(self.trd_akc_id)
+
+        if self.trd_sequence is not None and not isinstance(self.trd_sequence, str):
+            self.trd_sequence = str(self.trd_sequence)
+
+        if self.trd_sequence_aa is not None and not isinstance(self.trd_sequence_aa, str):
+            self.trd_sequence_aa = str(self.trd_sequence_aa)
+
+        if self.trd_v_call is not None and not isinstance(self.trd_v_call, str):
+            self.trd_v_call = str(self.trd_v_call)
+
+        if self.trd_v_gene is not None and not isinstance(self.trd_v_gene, str):
+            self.trd_v_gene = str(self.trd_v_gene)
+
+        if self.trd_v_subgroup is not None and not isinstance(self.trd_v_subgroup, str):
+            self.trd_v_subgroup = str(self.trd_v_subgroup)
+
+        if self.trd_d_call is not None and not isinstance(self.trd_d_call, str):
+            self.trd_d_call = str(self.trd_d_call)
+
+        if self.trd_j_call is not None and not isinstance(self.trd_j_call, str):
+            self.trd_j_call = str(self.trd_j_call)
+
+        if self.trd_j_gene is not None and not isinstance(self.trd_j_gene, str):
+            self.trd_j_gene = str(self.trd_j_gene)
+
+        if self.trd_j_subgroup is not None and not isinstance(self.trd_j_subgroup, str):
+            self.trd_j_subgroup = str(self.trd_j_subgroup)
+
+        if self.trd_c_call is not None and not isinstance(self.trd_c_call, str):
+            self.trd_c_call = str(self.trd_c_call)
+
+        if self.trd_junction_aa is not None and not isinstance(self.trd_junction_aa, str):
+            self.trd_junction_aa = str(self.trd_junction_aa)
+
+        if self.trd_cdr1_aa is not None and not isinstance(self.trd_cdr1_aa, str):
+            self.trd_cdr1_aa = str(self.trd_cdr1_aa)
+
+        if self.trd_cdr2_aa is not None and not isinstance(self.trd_cdr2_aa, str):
+            self.trd_cdr2_aa = str(self.trd_cdr2_aa)
 
         super().__post_init__(**kwargs)
 
 
 @dataclass(repr=False)
-class GammaDeltaReceptorComposite(AKObject):
+class HeavyChainComposite(ChainComposite):
     _inherited_slots: ClassVar[List[str]] = []
 
-    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["GammaDeltaReceptorComposite"]
-    class_class_curie: ClassVar[str] = "ak_schema:GammaDeltaReceptorComposite"
-    class_name: ClassVar[str] = "GammaDeltaReceptorComposite"
-    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.GammaDeltaReceptorComposite
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["HeavyChainComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:HeavyChainComposite"
+    class_name: ClassVar[str] = "HeavyChainComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.HeavyChainComposite
 
-    akc_id: Union[str, GammaDeltaReceptorCompositeAkcId] = None
-    species: Optional[Union[str, "SpeciesOntology"]] = None
-    tcr_complex: Optional[Union[str, TCRpMHCComplexAkcId]] = None
-    antigen: Optional[Union[str, AntigenAkcId]] = None
-    epitope: Optional[Union[str, EpitopeAkcId]] = None
-    mhc: Optional[Union[str, MajorHistocompatibilityComplexAkcId]] = None
-    paired_chain: Optional[Union[bool, Bool]] = None
-    trg_chain: Optional[Union[str, URIorCURIE]] = None
-    trd_chain: Optional[Union[str, URIorCURIE]] = None
+    akc_id: Union[str, HeavyChainCompositeAkcId] = None
+    igh_akc_id: Optional[Union[str, CanonicalHeavyChainAkcId]] = None
+    igh_sequence: Optional[str] = None
+    igh_sequence_aa: Optional[str] = None
+    igh_v_call: Optional[str] = None
+    igh_v_gene: Optional[str] = None
+    igh_v_subgroup: Optional[str] = None
+    igh_d_call: Optional[str] = None
+    igh_j_call: Optional[str] = None
+    igh_j_gene: Optional[str] = None
+    igh_j_subgroup: Optional[str] = None
+    igh_c_call: Optional[str] = None
+    igh_junction_aa: Optional[str] = None
+    igh_cdr1_aa: Optional[str] = None
+    igh_cdr2_aa: Optional[str] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
-        if not isinstance(self.akc_id, GammaDeltaReceptorCompositeAkcId):
-            self.akc_id = GammaDeltaReceptorCompositeAkcId(self.akc_id)
+        if not isinstance(self.akc_id, HeavyChainCompositeAkcId):
+            self.akc_id = HeavyChainCompositeAkcId(self.akc_id)
 
-        if self.tcr_complex is not None and not isinstance(self.tcr_complex, TCRpMHCComplexAkcId):
-            self.tcr_complex = TCRpMHCComplexAkcId(self.tcr_complex)
+        if self.igh_akc_id is not None and not isinstance(self.igh_akc_id, CanonicalHeavyChainAkcId):
+            self.igh_akc_id = CanonicalHeavyChainAkcId(self.igh_akc_id)
+
+        if self.igh_sequence is not None and not isinstance(self.igh_sequence, str):
+            self.igh_sequence = str(self.igh_sequence)
+
+        if self.igh_sequence_aa is not None and not isinstance(self.igh_sequence_aa, str):
+            self.igh_sequence_aa = str(self.igh_sequence_aa)
+
+        if self.igh_v_call is not None and not isinstance(self.igh_v_call, str):
+            self.igh_v_call = str(self.igh_v_call)
+
+        if self.igh_v_gene is not None and not isinstance(self.igh_v_gene, str):
+            self.igh_v_gene = str(self.igh_v_gene)
+
+        if self.igh_v_subgroup is not None and not isinstance(self.igh_v_subgroup, str):
+            self.igh_v_subgroup = str(self.igh_v_subgroup)
+
+        if self.igh_d_call is not None and not isinstance(self.igh_d_call, str):
+            self.igh_d_call = str(self.igh_d_call)
+
+        if self.igh_j_call is not None and not isinstance(self.igh_j_call, str):
+            self.igh_j_call = str(self.igh_j_call)
+
+        if self.igh_j_gene is not None and not isinstance(self.igh_j_gene, str):
+            self.igh_j_gene = str(self.igh_j_gene)
+
+        if self.igh_j_subgroup is not None and not isinstance(self.igh_j_subgroup, str):
+            self.igh_j_subgroup = str(self.igh_j_subgroup)
+
+        if self.igh_c_call is not None and not isinstance(self.igh_c_call, str):
+            self.igh_c_call = str(self.igh_c_call)
+
+        if self.igh_junction_aa is not None and not isinstance(self.igh_junction_aa, str):
+            self.igh_junction_aa = str(self.igh_junction_aa)
+
+        if self.igh_cdr1_aa is not None and not isinstance(self.igh_cdr1_aa, str):
+            self.igh_cdr1_aa = str(self.igh_cdr1_aa)
+
+        if self.igh_cdr2_aa is not None and not isinstance(self.igh_cdr2_aa, str):
+            self.igh_cdr2_aa = str(self.igh_cdr2_aa)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class KappaChainComposite(ChainComposite):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["KappaChainComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:KappaChainComposite"
+    class_name: ClassVar[str] = "KappaChainComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.KappaChainComposite
+
+    akc_id: Union[str, KappaChainCompositeAkcId] = None
+    igk_akc_id: Optional[Union[str, CanonicalKappaChainAkcId]] = None
+    igk_sequence: Optional[str] = None
+    igk_sequence_aa: Optional[str] = None
+    igk_v_call: Optional[str] = None
+    igk_v_gene: Optional[str] = None
+    igk_v_subgroup: Optional[str] = None
+    igk_j_call: Optional[str] = None
+    igk_j_gene: Optional[str] = None
+    igk_j_subgroup: Optional[str] = None
+    igk_c_call: Optional[str] = None
+    igk_junction_aa: Optional[str] = None
+    igk_cdr1_aa: Optional[str] = None
+    igk_cdr2_aa: Optional[str] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self._is_empty(self.akc_id):
+            self.MissingRequiredField("akc_id")
+        if not isinstance(self.akc_id, KappaChainCompositeAkcId):
+            self.akc_id = KappaChainCompositeAkcId(self.akc_id)
+
+        if self.igk_akc_id is not None and not isinstance(self.igk_akc_id, CanonicalKappaChainAkcId):
+            self.igk_akc_id = CanonicalKappaChainAkcId(self.igk_akc_id)
+
+        if self.igk_sequence is not None and not isinstance(self.igk_sequence, str):
+            self.igk_sequence = str(self.igk_sequence)
+
+        if self.igk_sequence_aa is not None and not isinstance(self.igk_sequence_aa, str):
+            self.igk_sequence_aa = str(self.igk_sequence_aa)
+
+        if self.igk_v_call is not None and not isinstance(self.igk_v_call, str):
+            self.igk_v_call = str(self.igk_v_call)
+
+        if self.igk_v_gene is not None and not isinstance(self.igk_v_gene, str):
+            self.igk_v_gene = str(self.igk_v_gene)
+
+        if self.igk_v_subgroup is not None and not isinstance(self.igk_v_subgroup, str):
+            self.igk_v_subgroup = str(self.igk_v_subgroup)
+
+        if self.igk_j_call is not None and not isinstance(self.igk_j_call, str):
+            self.igk_j_call = str(self.igk_j_call)
+
+        if self.igk_j_gene is not None and not isinstance(self.igk_j_gene, str):
+            self.igk_j_gene = str(self.igk_j_gene)
+
+        if self.igk_j_subgroup is not None and not isinstance(self.igk_j_subgroup, str):
+            self.igk_j_subgroup = str(self.igk_j_subgroup)
+
+        if self.igk_c_call is not None and not isinstance(self.igk_c_call, str):
+            self.igk_c_call = str(self.igk_c_call)
+
+        if self.igk_junction_aa is not None and not isinstance(self.igk_junction_aa, str):
+            self.igk_junction_aa = str(self.igk_junction_aa)
+
+        if self.igk_cdr1_aa is not None and not isinstance(self.igk_cdr1_aa, str):
+            self.igk_cdr1_aa = str(self.igk_cdr1_aa)
+
+        if self.igk_cdr2_aa is not None and not isinstance(self.igk_cdr2_aa, str):
+            self.igk_cdr2_aa = str(self.igk_cdr2_aa)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class LambdaChainComposite(ChainComposite):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["LambdaChainComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:LambdaChainComposite"
+    class_name: ClassVar[str] = "LambdaChainComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.LambdaChainComposite
+
+    akc_id: Union[str, LambdaChainCompositeAkcId] = None
+    igl_akc_id: Optional[Union[str, CanonicalLambdaChainAkcId]] = None
+    igl_sequence: Optional[str] = None
+    igl_sequence_aa: Optional[str] = None
+    igl_v_call: Optional[str] = None
+    igl_v_gene: Optional[str] = None
+    igl_v_subgroup: Optional[str] = None
+    igl_j_call: Optional[str] = None
+    igl_j_gene: Optional[str] = None
+    igl_j_subgroup: Optional[str] = None
+    igl_c_call: Optional[str] = None
+    igl_junction_aa: Optional[str] = None
+    igl_cdr1_aa: Optional[str] = None
+    igl_cdr2_aa: Optional[str] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self._is_empty(self.akc_id):
+            self.MissingRequiredField("akc_id")
+        if not isinstance(self.akc_id, LambdaChainCompositeAkcId):
+            self.akc_id = LambdaChainCompositeAkcId(self.akc_id)
+
+        if self.igl_akc_id is not None and not isinstance(self.igl_akc_id, CanonicalLambdaChainAkcId):
+            self.igl_akc_id = CanonicalLambdaChainAkcId(self.igl_akc_id)
+
+        if self.igl_sequence is not None and not isinstance(self.igl_sequence, str):
+            self.igl_sequence = str(self.igl_sequence)
+
+        if self.igl_sequence_aa is not None and not isinstance(self.igl_sequence_aa, str):
+            self.igl_sequence_aa = str(self.igl_sequence_aa)
+
+        if self.igl_v_call is not None and not isinstance(self.igl_v_call, str):
+            self.igl_v_call = str(self.igl_v_call)
+
+        if self.igl_v_gene is not None and not isinstance(self.igl_v_gene, str):
+            self.igl_v_gene = str(self.igl_v_gene)
+
+        if self.igl_v_subgroup is not None and not isinstance(self.igl_v_subgroup, str):
+            self.igl_v_subgroup = str(self.igl_v_subgroup)
+
+        if self.igl_j_call is not None and not isinstance(self.igl_j_call, str):
+            self.igl_j_call = str(self.igl_j_call)
+
+        if self.igl_j_gene is not None and not isinstance(self.igl_j_gene, str):
+            self.igl_j_gene = str(self.igl_j_gene)
+
+        if self.igl_j_subgroup is not None and not isinstance(self.igl_j_subgroup, str):
+            self.igl_j_subgroup = str(self.igl_j_subgroup)
+
+        if self.igl_c_call is not None and not isinstance(self.igl_c_call, str):
+            self.igl_c_call = str(self.igl_c_call)
+
+        if self.igl_junction_aa is not None and not isinstance(self.igl_junction_aa, str):
+            self.igl_junction_aa = str(self.igl_junction_aa)
+
+        if self.igl_cdr1_aa is not None and not isinstance(self.igl_cdr1_aa, str):
+            self.igl_cdr1_aa = str(self.igl_cdr1_aa)
+
+        if self.igl_cdr2_aa is not None and not isinstance(self.igl_cdr2_aa, str):
+            self.igl_cdr2_aa = str(self.igl_cdr2_aa)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class HeavyKappaBCRComplexComposite(AKObject):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["HeavyKappaBCRComplexComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:HeavyKappaBCRComplexComposite"
+    class_name: ClassVar[str] = "HeavyKappaBCRComplexComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.HeavyKappaBCRComplexComposite
+
+    akc_id: Union[str, HeavyKappaBCRComplexCompositeAkcId] = None
+    antigen: Optional[Union[str, AntigenAkcId]] = None
+    epitope: Optional[Union[str, EpitopeAkcId]] = None
+    species: Optional[Union[str, "SpeciesOntology"]] = None
+    igh_akc_id: Optional[Union[str, CanonicalHeavyChainAkcId]] = None
+    igh_sequence: Optional[str] = None
+    igh_sequence_aa: Optional[str] = None
+    igh_v_call: Optional[str] = None
+    igh_v_gene: Optional[str] = None
+    igh_v_subgroup: Optional[str] = None
+    igh_d_call: Optional[str] = None
+    igh_j_call: Optional[str] = None
+    igh_j_gene: Optional[str] = None
+    igh_j_subgroup: Optional[str] = None
+    igh_c_call: Optional[str] = None
+    igh_junction_aa: Optional[str] = None
+    igh_cdr1_aa: Optional[str] = None
+    igh_cdr2_aa: Optional[str] = None
+    igk_akc_id: Optional[Union[str, CanonicalKappaChainAkcId]] = None
+    igk_sequence: Optional[str] = None
+    igk_sequence_aa: Optional[str] = None
+    igk_v_call: Optional[str] = None
+    igk_v_gene: Optional[str] = None
+    igk_v_subgroup: Optional[str] = None
+    igk_j_call: Optional[str] = None
+    igk_j_gene: Optional[str] = None
+    igk_j_subgroup: Optional[str] = None
+    igk_c_call: Optional[str] = None
+    igk_junction_aa: Optional[str] = None
+    igk_cdr1_aa: Optional[str] = None
+    igk_cdr2_aa: Optional[str] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self._is_empty(self.akc_id):
+            self.MissingRequiredField("akc_id")
+        if not isinstance(self.akc_id, HeavyKappaBCRComplexCompositeAkcId):
+            self.akc_id = HeavyKappaBCRComplexCompositeAkcId(self.akc_id)
 
         if self.antigen is not None and not isinstance(self.antigen, AntigenAkcId):
             self.antigen = AntigenAkcId(self.antigen)
@@ -3108,49 +4295,136 @@ class GammaDeltaReceptorComposite(AKObject):
         if self.epitope is not None and not isinstance(self.epitope, EpitopeAkcId):
             self.epitope = EpitopeAkcId(self.epitope)
 
-        if self.mhc is not None and not isinstance(self.mhc, MajorHistocompatibilityComplexAkcId):
-            self.mhc = MajorHistocompatibilityComplexAkcId(self.mhc)
+        if self.igh_akc_id is not None and not isinstance(self.igh_akc_id, CanonicalHeavyChainAkcId):
+            self.igh_akc_id = CanonicalHeavyChainAkcId(self.igh_akc_id)
 
-        if self.paired_chain is not None and not isinstance(self.paired_chain, Bool):
-            self.paired_chain = Bool(self.paired_chain)
+        if self.igh_sequence is not None and not isinstance(self.igh_sequence, str):
+            self.igh_sequence = str(self.igh_sequence)
 
-        if self.trg_chain is not None and not isinstance(self.trg_chain, URIorCURIE):
-            self.trg_chain = URIorCURIE(self.trg_chain)
+        if self.igh_sequence_aa is not None and not isinstance(self.igh_sequence_aa, str):
+            self.igh_sequence_aa = str(self.igh_sequence_aa)
 
-        if self.trd_chain is not None and not isinstance(self.trd_chain, URIorCURIE):
-            self.trd_chain = URIorCURIE(self.trd_chain)
+        if self.igh_v_call is not None and not isinstance(self.igh_v_call, str):
+            self.igh_v_call = str(self.igh_v_call)
+
+        if self.igh_v_gene is not None and not isinstance(self.igh_v_gene, str):
+            self.igh_v_gene = str(self.igh_v_gene)
+
+        if self.igh_v_subgroup is not None and not isinstance(self.igh_v_subgroup, str):
+            self.igh_v_subgroup = str(self.igh_v_subgroup)
+
+        if self.igh_d_call is not None and not isinstance(self.igh_d_call, str):
+            self.igh_d_call = str(self.igh_d_call)
+
+        if self.igh_j_call is not None and not isinstance(self.igh_j_call, str):
+            self.igh_j_call = str(self.igh_j_call)
+
+        if self.igh_j_gene is not None and not isinstance(self.igh_j_gene, str):
+            self.igh_j_gene = str(self.igh_j_gene)
+
+        if self.igh_j_subgroup is not None and not isinstance(self.igh_j_subgroup, str):
+            self.igh_j_subgroup = str(self.igh_j_subgroup)
+
+        if self.igh_c_call is not None and not isinstance(self.igh_c_call, str):
+            self.igh_c_call = str(self.igh_c_call)
+
+        if self.igh_junction_aa is not None and not isinstance(self.igh_junction_aa, str):
+            self.igh_junction_aa = str(self.igh_junction_aa)
+
+        if self.igh_cdr1_aa is not None and not isinstance(self.igh_cdr1_aa, str):
+            self.igh_cdr1_aa = str(self.igh_cdr1_aa)
+
+        if self.igh_cdr2_aa is not None and not isinstance(self.igh_cdr2_aa, str):
+            self.igh_cdr2_aa = str(self.igh_cdr2_aa)
+
+        if self.igk_akc_id is not None and not isinstance(self.igk_akc_id, CanonicalKappaChainAkcId):
+            self.igk_akc_id = CanonicalKappaChainAkcId(self.igk_akc_id)
+
+        if self.igk_sequence is not None and not isinstance(self.igk_sequence, str):
+            self.igk_sequence = str(self.igk_sequence)
+
+        if self.igk_sequence_aa is not None and not isinstance(self.igk_sequence_aa, str):
+            self.igk_sequence_aa = str(self.igk_sequence_aa)
+
+        if self.igk_v_call is not None and not isinstance(self.igk_v_call, str):
+            self.igk_v_call = str(self.igk_v_call)
+
+        if self.igk_v_gene is not None and not isinstance(self.igk_v_gene, str):
+            self.igk_v_gene = str(self.igk_v_gene)
+
+        if self.igk_v_subgroup is not None and not isinstance(self.igk_v_subgroup, str):
+            self.igk_v_subgroup = str(self.igk_v_subgroup)
+
+        if self.igk_j_call is not None and not isinstance(self.igk_j_call, str):
+            self.igk_j_call = str(self.igk_j_call)
+
+        if self.igk_j_gene is not None and not isinstance(self.igk_j_gene, str):
+            self.igk_j_gene = str(self.igk_j_gene)
+
+        if self.igk_j_subgroup is not None and not isinstance(self.igk_j_subgroup, str):
+            self.igk_j_subgroup = str(self.igk_j_subgroup)
+
+        if self.igk_c_call is not None and not isinstance(self.igk_c_call, str):
+            self.igk_c_call = str(self.igk_c_call)
+
+        if self.igk_junction_aa is not None and not isinstance(self.igk_junction_aa, str):
+            self.igk_junction_aa = str(self.igk_junction_aa)
+
+        if self.igk_cdr1_aa is not None and not isinstance(self.igk_cdr1_aa, str):
+            self.igk_cdr1_aa = str(self.igk_cdr1_aa)
+
+        if self.igk_cdr2_aa is not None and not isinstance(self.igk_cdr2_aa, str):
+            self.igk_cdr2_aa = str(self.igk_cdr2_aa)
 
         super().__post_init__(**kwargs)
 
 
 @dataclass(repr=False)
-class BCellReceptorComposite(AKObject):
+class HeavyLambdaBCRComplexComposite(AKObject):
     _inherited_slots: ClassVar[List[str]] = []
 
-    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["BCellReceptorComposite"]
-    class_class_curie: ClassVar[str] = "ak_schema:BCellReceptorComposite"
-    class_name: ClassVar[str] = "BCellReceptorComposite"
-    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.BCellReceptorComposite
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["HeavyLambdaBCRComplexComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:HeavyLambdaBCRComplexComposite"
+    class_name: ClassVar[str] = "HeavyLambdaBCRComplexComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.HeavyLambdaBCRComplexComposite
 
-    akc_id: Union[str, BCellReceptorCompositeAkcId] = None
-    species: Optional[Union[str, "SpeciesOntology"]] = None
-    antibody_complex: Optional[Union[str, AntibodyAntigenComplexAkcId]] = None
+    akc_id: Union[str, HeavyLambdaBCRComplexCompositeAkcId] = None
     antigen: Optional[Union[str, AntigenAkcId]] = None
     epitope: Optional[Union[str, EpitopeAkcId]] = None
-    mhc: Optional[Union[str, MajorHistocompatibilityComplexAkcId]] = None
-    paired_chain: Optional[Union[bool, Bool]] = None
-    igh_chain: Optional[Union[str, URIorCURIE]] = None
-    igk_chain: Optional[Union[str, URIorCURIE]] = None
-    igl_chain: Optional[Union[str, URIorCURIE]] = None
+    species: Optional[Union[str, "SpeciesOntology"]] = None
+    igh_akc_id: Optional[Union[str, CanonicalHeavyChainAkcId]] = None
+    igh_sequence: Optional[str] = None
+    igh_sequence_aa: Optional[str] = None
+    igh_v_call: Optional[str] = None
+    igh_v_gene: Optional[str] = None
+    igh_v_subgroup: Optional[str] = None
+    igh_d_call: Optional[str] = None
+    igh_j_call: Optional[str] = None
+    igh_j_gene: Optional[str] = None
+    igh_j_subgroup: Optional[str] = None
+    igh_c_call: Optional[str] = None
+    igh_junction_aa: Optional[str] = None
+    igh_cdr1_aa: Optional[str] = None
+    igh_cdr2_aa: Optional[str] = None
+    igl_akc_id: Optional[Union[str, CanonicalLambdaChainAkcId]] = None
+    igl_sequence: Optional[str] = None
+    igl_sequence_aa: Optional[str] = None
+    igl_v_call: Optional[str] = None
+    igl_v_gene: Optional[str] = None
+    igl_v_subgroup: Optional[str] = None
+    igl_j_call: Optional[str] = None
+    igl_j_gene: Optional[str] = None
+    igl_j_subgroup: Optional[str] = None
+    igl_c_call: Optional[str] = None
+    igl_junction_aa: Optional[str] = None
+    igl_cdr1_aa: Optional[str] = None
+    igl_cdr2_aa: Optional[str] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
-        if not isinstance(self.akc_id, BCellReceptorCompositeAkcId):
-            self.akc_id = BCellReceptorCompositeAkcId(self.akc_id)
-
-        if self.antibody_complex is not None and not isinstance(self.antibody_complex, AntibodyAntigenComplexAkcId):
-            self.antibody_complex = AntibodyAntigenComplexAkcId(self.antibody_complex)
+        if not isinstance(self.akc_id, HeavyLambdaBCRComplexCompositeAkcId):
+            self.akc_id = HeavyLambdaBCRComplexCompositeAkcId(self.akc_id)
 
         if self.antigen is not None and not isinstance(self.antigen, AntigenAkcId):
             self.antigen = AntigenAkcId(self.antigen)
@@ -3158,100 +4432,166 @@ class BCellReceptorComposite(AKObject):
         if self.epitope is not None and not isinstance(self.epitope, EpitopeAkcId):
             self.epitope = EpitopeAkcId(self.epitope)
 
-        if self.mhc is not None and not isinstance(self.mhc, MajorHistocompatibilityComplexAkcId):
-            self.mhc = MajorHistocompatibilityComplexAkcId(self.mhc)
+        if self.igh_akc_id is not None and not isinstance(self.igh_akc_id, CanonicalHeavyChainAkcId):
+            self.igh_akc_id = CanonicalHeavyChainAkcId(self.igh_akc_id)
 
-        if self.paired_chain is not None and not isinstance(self.paired_chain, Bool):
-            self.paired_chain = Bool(self.paired_chain)
+        if self.igh_sequence is not None and not isinstance(self.igh_sequence, str):
+            self.igh_sequence = str(self.igh_sequence)
 
-        if self.igh_chain is not None and not isinstance(self.igh_chain, URIorCURIE):
-            self.igh_chain = URIorCURIE(self.igh_chain)
+        if self.igh_sequence_aa is not None and not isinstance(self.igh_sequence_aa, str):
+            self.igh_sequence_aa = str(self.igh_sequence_aa)
 
-        if self.igk_chain is not None and not isinstance(self.igk_chain, URIorCURIE):
-            self.igk_chain = URIorCURIE(self.igk_chain)
+        if self.igh_v_call is not None and not isinstance(self.igh_v_call, str):
+            self.igh_v_call = str(self.igh_v_call)
 
-        if self.igl_chain is not None and not isinstance(self.igl_chain, URIorCURIE):
-            self.igl_chain = URIorCURIE(self.igl_chain)
+        if self.igh_v_gene is not None and not isinstance(self.igh_v_gene, str):
+            self.igh_v_gene = str(self.igh_v_gene)
+
+        if self.igh_v_subgroup is not None and not isinstance(self.igh_v_subgroup, str):
+            self.igh_v_subgroup = str(self.igh_v_subgroup)
+
+        if self.igh_d_call is not None and not isinstance(self.igh_d_call, str):
+            self.igh_d_call = str(self.igh_d_call)
+
+        if self.igh_j_call is not None and not isinstance(self.igh_j_call, str):
+            self.igh_j_call = str(self.igh_j_call)
+
+        if self.igh_j_gene is not None and not isinstance(self.igh_j_gene, str):
+            self.igh_j_gene = str(self.igh_j_gene)
+
+        if self.igh_j_subgroup is not None and not isinstance(self.igh_j_subgroup, str):
+            self.igh_j_subgroup = str(self.igh_j_subgroup)
+
+        if self.igh_c_call is not None and not isinstance(self.igh_c_call, str):
+            self.igh_c_call = str(self.igh_c_call)
+
+        if self.igh_junction_aa is not None and not isinstance(self.igh_junction_aa, str):
+            self.igh_junction_aa = str(self.igh_junction_aa)
+
+        if self.igh_cdr1_aa is not None and not isinstance(self.igh_cdr1_aa, str):
+            self.igh_cdr1_aa = str(self.igh_cdr1_aa)
+
+        if self.igh_cdr2_aa is not None and not isinstance(self.igh_cdr2_aa, str):
+            self.igh_cdr2_aa = str(self.igh_cdr2_aa)
+
+        if self.igl_akc_id is not None and not isinstance(self.igl_akc_id, CanonicalLambdaChainAkcId):
+            self.igl_akc_id = CanonicalLambdaChainAkcId(self.igl_akc_id)
+
+        if self.igl_sequence is not None and not isinstance(self.igl_sequence, str):
+            self.igl_sequence = str(self.igl_sequence)
+
+        if self.igl_sequence_aa is not None and not isinstance(self.igl_sequence_aa, str):
+            self.igl_sequence_aa = str(self.igl_sequence_aa)
+
+        if self.igl_v_call is not None and not isinstance(self.igl_v_call, str):
+            self.igl_v_call = str(self.igl_v_call)
+
+        if self.igl_v_gene is not None and not isinstance(self.igl_v_gene, str):
+            self.igl_v_gene = str(self.igl_v_gene)
+
+        if self.igl_v_subgroup is not None and not isinstance(self.igl_v_subgroup, str):
+            self.igl_v_subgroup = str(self.igl_v_subgroup)
+
+        if self.igl_j_call is not None and not isinstance(self.igl_j_call, str):
+            self.igl_j_call = str(self.igl_j_call)
+
+        if self.igl_j_gene is not None and not isinstance(self.igl_j_gene, str):
+            self.igl_j_gene = str(self.igl_j_gene)
+
+        if self.igl_j_subgroup is not None and not isinstance(self.igl_j_subgroup, str):
+            self.igl_j_subgroup = str(self.igl_j_subgroup)
+
+        if self.igl_c_call is not None and not isinstance(self.igl_c_call, str):
+            self.igl_c_call = str(self.igl_c_call)
+
+        if self.igl_junction_aa is not None and not isinstance(self.igl_junction_aa, str):
+            self.igl_junction_aa = str(self.igl_junction_aa)
+
+        if self.igl_cdr1_aa is not None and not isinstance(self.igl_cdr1_aa, str):
+            self.igl_cdr1_aa = str(self.igl_cdr1_aa)
+
+        if self.igl_cdr2_aa is not None and not isinstance(self.igl_cdr2_aa, str):
+            self.igl_cdr2_aa = str(self.igl_cdr2_aa)
 
         super().__post_init__(**kwargs)
 
 
 @dataclass(repr=False)
-class PairedReceptorComposite(ReceptorComposite):
+class PairedAlphaBetaTCRComplexComposite(AlphaBetaTCRComplexComposite):
     _inherited_slots: ClassVar[List[str]] = []
 
-    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["PairedReceptorComposite"]
-    class_class_curie: ClassVar[str] = "ak_schema:PairedReceptorComposite"
-    class_name: ClassVar[str] = "PairedReceptorComposite"
-    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.PairedReceptorComposite
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["PairedAlphaBetaTCRComplexComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:PairedAlphaBetaTCRComplexComposite"
+    class_name: ClassVar[str] = "PairedAlphaBetaTCRComplexComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.PairedAlphaBetaTCRComplexComposite
 
-    akc_id: Union[str, PairedReceptorCompositeAkcId] = None
+    akc_id: Union[str, PairedAlphaBetaTCRComplexCompositeAkcId] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
-        if not isinstance(self.akc_id, PairedReceptorCompositeAkcId):
-            self.akc_id = PairedReceptorCompositeAkcId(self.akc_id)
+        if not isinstance(self.akc_id, PairedAlphaBetaTCRComplexCompositeAkcId):
+            self.akc_id = PairedAlphaBetaTCRComplexCompositeAkcId(self.akc_id)
 
         super().__post_init__(**kwargs)
 
 
 @dataclass(repr=False)
-class PairedAlphaBetaReceptorComposite(AlphaBetaReceptorComposite):
+class PairedGammaDeltaTCRComplexComposite(GammaDeltaTCRComplexComposite):
     _inherited_slots: ClassVar[List[str]] = []
 
-    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["PairedAlphaBetaReceptorComposite"]
-    class_class_curie: ClassVar[str] = "ak_schema:PairedAlphaBetaReceptorComposite"
-    class_name: ClassVar[str] = "PairedAlphaBetaReceptorComposite"
-    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.PairedAlphaBetaReceptorComposite
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["PairedGammaDeltaTCRComplexComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:PairedGammaDeltaTCRComplexComposite"
+    class_name: ClassVar[str] = "PairedGammaDeltaTCRComplexComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.PairedGammaDeltaTCRComplexComposite
 
-    akc_id: Union[str, PairedAlphaBetaReceptorCompositeAkcId] = None
+    akc_id: Union[str, PairedGammaDeltaTCRComplexCompositeAkcId] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
-        if not isinstance(self.akc_id, PairedAlphaBetaReceptorCompositeAkcId):
-            self.akc_id = PairedAlphaBetaReceptorCompositeAkcId(self.akc_id)
+        if not isinstance(self.akc_id, PairedGammaDeltaTCRComplexCompositeAkcId):
+            self.akc_id = PairedGammaDeltaTCRComplexCompositeAkcId(self.akc_id)
 
         super().__post_init__(**kwargs)
 
 
 @dataclass(repr=False)
-class PairedGammaDeltaReceptorComposite(GammaDeltaReceptorComposite):
+class PairedHeavyKappaBCRComplexComposite(HeavyKappaBCRComplexComposite):
     _inherited_slots: ClassVar[List[str]] = []
 
-    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["PairedGammaDeltaReceptorComposite"]
-    class_class_curie: ClassVar[str] = "ak_schema:PairedGammaDeltaReceptorComposite"
-    class_name: ClassVar[str] = "PairedGammaDeltaReceptorComposite"
-    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.PairedGammaDeltaReceptorComposite
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["PairedHeavyKappaBCRComplexComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:PairedHeavyKappaBCRComplexComposite"
+    class_name: ClassVar[str] = "PairedHeavyKappaBCRComplexComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.PairedHeavyKappaBCRComplexComposite
 
-    akc_id: Union[str, PairedGammaDeltaReceptorCompositeAkcId] = None
+    akc_id: Union[str, PairedHeavyKappaBCRComplexCompositeAkcId] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
-        if not isinstance(self.akc_id, PairedGammaDeltaReceptorCompositeAkcId):
-            self.akc_id = PairedGammaDeltaReceptorCompositeAkcId(self.akc_id)
+        if not isinstance(self.akc_id, PairedHeavyKappaBCRComplexCompositeAkcId):
+            self.akc_id = PairedHeavyKappaBCRComplexCompositeAkcId(self.akc_id)
 
         super().__post_init__(**kwargs)
 
 
 @dataclass(repr=False)
-class PairedBCellReceptorComposite(BCellReceptorComposite):
+class PairedHeavyLambdaBCRComplexComposite(HeavyLambdaBCRComplexComposite):
     _inherited_slots: ClassVar[List[str]] = []
 
-    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["PairedBCellReceptorComposite"]
-    class_class_curie: ClassVar[str] = "ak_schema:PairedBCellReceptorComposite"
-    class_name: ClassVar[str] = "PairedBCellReceptorComposite"
-    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.PairedBCellReceptorComposite
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["PairedHeavyLambdaBCRComplexComposite"]
+    class_class_curie: ClassVar[str] = "ak_schema:PairedHeavyLambdaBCRComplexComposite"
+    class_name: ClassVar[str] = "PairedHeavyLambdaBCRComplexComposite"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.PairedHeavyLambdaBCRComplexComposite
 
-    akc_id: Union[str, PairedBCellReceptorCompositeAkcId] = None
+    akc_id: Union[str, PairedHeavyLambdaBCRComplexCompositeAkcId] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
             self.MissingRequiredField("akc_id")
-        if not isinstance(self.akc_id, PairedBCellReceptorCompositeAkcId):
-            self.akc_id = PairedBCellReceptorCompositeAkcId(self.akc_id)
+        if not isinstance(self.akc_id, PairedHeavyLambdaBCRComplexCompositeAkcId):
+            self.akc_id = PairedHeavyLambdaBCRComplexCompositeAkcId(self.akc_id)
 
         super().__post_init__(**kwargs)
 
@@ -3397,6 +4737,96 @@ class ChainSimilarity(SimilarityCalculation):
 
         if self.chain_similarity_type is not None and not isinstance(self.chain_similarity_type, ChainSimilarityTypeEnum):
             self.chain_similarity_type = ChainSimilarityTypeEnum(self.chain_similarity_type)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
+class SummaryStatistics(YAMLRoot):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["SummaryStatistics"]
+    class_class_curie: ClassVar[str] = "ak_schema:SummaryStatistics"
+    class_name: ClassVar[str] = "SummaryStatistics"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.SummaryStatistics
+
+    host_species: Optional[Union[str, TaxonomicSpeciesTermId]] = None
+    receptor_key: Optional[Union[str, "ReceptorKeyEnum"]] = None
+    num_of_complexes: Optional[int] = None
+    num_of_receptors: Optional[int] = None
+    num_of_paired_chains: Optional[int] = None
+    num_of_alpha_chains: Optional[int] = None
+    num_of_beta_chains: Optional[int] = None
+    num_of_gamma_chains: Optional[int] = None
+    num_of_delta_chains: Optional[int] = None
+    num_of_heavy_chains: Optional[int] = None
+    num_of_kappa_chains: Optional[int] = None
+    num_of_lambda_chains: Optional[int] = None
+    num_of_antigens: Optional[int] = None
+    num_of_epitopes: Optional[int] = None
+    num_of_epitope_antigens: Optional[int] = None
+    num_of_assays: Optional[int] = None
+    num_of_investigations: Optional[int] = None
+    num_of_participants: Optional[int] = None
+    num_of_specimens: Optional[int] = None
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self.host_species is not None and not isinstance(self.host_species, TaxonomicSpeciesTermId):
+            self.host_species = TaxonomicSpeciesTermId(self.host_species)
+
+        if self.receptor_key is not None and not isinstance(self.receptor_key, ReceptorKeyEnum):
+            self.receptor_key = ReceptorKeyEnum(self.receptor_key)
+
+        if self.num_of_complexes is not None and not isinstance(self.num_of_complexes, int):
+            self.num_of_complexes = int(self.num_of_complexes)
+
+        if self.num_of_receptors is not None and not isinstance(self.num_of_receptors, int):
+            self.num_of_receptors = int(self.num_of_receptors)
+
+        if self.num_of_paired_chains is not None and not isinstance(self.num_of_paired_chains, int):
+            self.num_of_paired_chains = int(self.num_of_paired_chains)
+
+        if self.num_of_alpha_chains is not None and not isinstance(self.num_of_alpha_chains, int):
+            self.num_of_alpha_chains = int(self.num_of_alpha_chains)
+
+        if self.num_of_beta_chains is not None and not isinstance(self.num_of_beta_chains, int):
+            self.num_of_beta_chains = int(self.num_of_beta_chains)
+
+        if self.num_of_gamma_chains is not None and not isinstance(self.num_of_gamma_chains, int):
+            self.num_of_gamma_chains = int(self.num_of_gamma_chains)
+
+        if self.num_of_delta_chains is not None and not isinstance(self.num_of_delta_chains, int):
+            self.num_of_delta_chains = int(self.num_of_delta_chains)
+
+        if self.num_of_heavy_chains is not None and not isinstance(self.num_of_heavy_chains, int):
+            self.num_of_heavy_chains = int(self.num_of_heavy_chains)
+
+        if self.num_of_kappa_chains is not None and not isinstance(self.num_of_kappa_chains, int):
+            self.num_of_kappa_chains = int(self.num_of_kappa_chains)
+
+        if self.num_of_lambda_chains is not None and not isinstance(self.num_of_lambda_chains, int):
+            self.num_of_lambda_chains = int(self.num_of_lambda_chains)
+
+        if self.num_of_antigens is not None and not isinstance(self.num_of_antigens, int):
+            self.num_of_antigens = int(self.num_of_antigens)
+
+        if self.num_of_epitopes is not None and not isinstance(self.num_of_epitopes, int):
+            self.num_of_epitopes = int(self.num_of_epitopes)
+
+        if self.num_of_epitope_antigens is not None and not isinstance(self.num_of_epitope_antigens, int):
+            self.num_of_epitope_antigens = int(self.num_of_epitope_antigens)
+
+        if self.num_of_assays is not None and not isinstance(self.num_of_assays, int):
+            self.num_of_assays = int(self.num_of_assays)
+
+        if self.num_of_investigations is not None and not isinstance(self.num_of_investigations, int):
+            self.num_of_investigations = int(self.num_of_investigations)
+
+        if self.num_of_participants is not None and not isinstance(self.num_of_participants, int):
+            self.num_of_participants = int(self.num_of_participants)
+
+        if self.num_of_specimens is not None and not isinstance(self.num_of_specimens, int):
+            self.num_of_specimens = int(self.num_of_specimens)
 
         super().__post_init__(**kwargs)
 
@@ -4568,7 +5998,7 @@ class SequencingRun(AIRRStandards):
     sequencing_facility: Optional[str] = None
     sequencing_run_date: Optional[Union[str, XSDDateTime]] = None
     sequencing_kit: Optional[str] = None
-    sequencing_files: Optional[Union[str, SequencingDataSequencingDataId]] = None
+    sequencing_files: Optional[Union[dict, "SequencingData"]] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self.sequencing_run_id is not None and not isinstance(self.sequencing_run_id, str):
@@ -4589,8 +6019,8 @@ class SequencingRun(AIRRStandards):
         if self.sequencing_kit is not None and not isinstance(self.sequencing_kit, str):
             self.sequencing_kit = str(self.sequencing_kit)
 
-        if self.sequencing_files is not None and not isinstance(self.sequencing_files, SequencingDataSequencingDataId):
-            self.sequencing_files = SequencingDataSequencingDataId(self.sequencing_files)
+        if self.sequencing_files is not None and not isinstance(self.sequencing_files, SequencingData):
+            self.sequencing_files = SequencingData(**as_dict(self.sequencing_files))
 
         super().__post_init__(**kwargs)
 
@@ -5952,7 +7382,7 @@ class SampleProcessing(AIRRStandards):
     sequencing_facility: Optional[str] = None
     sequencing_run_date: Optional[Union[str, XSDDateTime]] = None
     sequencing_kit: Optional[str] = None
-    sequencing_files: Optional[Union[str, SequencingDataSequencingDataId]] = None
+    sequencing_files: Optional[Union[dict, SequencingData]] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.sample_processing_id):
@@ -6054,8 +7484,8 @@ class SampleProcessing(AIRRStandards):
         if self.sequencing_kit is not None and not isinstance(self.sequencing_kit, str):
             self.sequencing_kit = str(self.sequencing_kit)
 
-        if self.sequencing_files is not None and not isinstance(self.sequencing_files, SequencingDataSequencingDataId):
-            self.sequencing_files = SequencingDataSequencingDataId(self.sequencing_files)
+        if self.sequencing_files is not None and not isinstance(self.sequencing_files, SequencingData):
+            self.sequencing_files = SequencingData(**as_dict(self.sequencing_files))
 
         super().__post_init__(**kwargs)
 
@@ -6192,12 +7622,16 @@ class QueryExperiment(QueryAPI):
     participant: Optional[Union[dict, Participant]] = None
     investigation: Optional[Union[dict, Investigation]] = None
     life_events: Optional[Union[Dict[Union[str, LifeEventAkcId], Union[dict, LifeEvent]], List[Union[dict, LifeEvent]]]] = empty_dict()
+    specimen_processing: Optional[Union[Dict[Union[str, SpecimenProcessingAkcId], Union[dict, SpecimenProcessing]], List[Union[dict, SpecimenProcessing]]]] = empty_dict()
     name: Optional[str] = None
     description: Optional[str] = None
-    specimen_processing: Optional[Union[Union[str, SpecimenProcessingAkcId], List[Union[str, SpecimenProcessingAkcId]]]] = empty_list()
     type: Optional[str] = None
     assay_type: Optional[Union[str, "AssayTypeOntology"]] = None
     has_specified_output: Optional[Union[str, AKDataItemAkcId]] = None
+    ab_tcell_complexes: Optional[Union[Union[str, AlphaBetaTCRpMHCComplexAkcId], List[Union[str, AlphaBetaTCRpMHCComplexAkcId]]]] = empty_list()
+    gd_tcell_complexes: Optional[Union[Union[str, GammaDeltaTCRpMHCComplexAkcId], List[Union[str, GammaDeltaTCRpMHCComplexAkcId]]]] = empty_list()
+    hk_bcell_complexes: Optional[Union[Union[str, HeavyKappaBCRAntigenComplexAkcId], List[Union[str, HeavyKappaBCRAntigenComplexAkcId]]]] = empty_list()
+    hl_bcell_complexes: Optional[Union[Union[str, HeavyLambdaBCRAntigenComplexAkcId], List[Union[str, HeavyLambdaBCRAntigenComplexAkcId]]]] = empty_list()
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
         if self._is_empty(self.akc_id):
@@ -6216,20 +7650,34 @@ class QueryExperiment(QueryAPI):
 
         self._normalize_inlined_as_dict(slot_name="life_events", slot_type=LifeEvent, key_name="akc_id", keyed=True)
 
+        self._normalize_inlined_as_list(slot_name="specimen_processing", slot_type=SpecimenProcessing, key_name="akc_id", keyed=True)
+
         if self.name is not None and not isinstance(self.name, str):
             self.name = str(self.name)
 
         if self.description is not None and not isinstance(self.description, str):
             self.description = str(self.description)
 
-        if not isinstance(self.specimen_processing, list):
-            self.specimen_processing = [self.specimen_processing] if self.specimen_processing is not None else []
-        self.specimen_processing = [v if isinstance(v, SpecimenProcessingAkcId) else SpecimenProcessingAkcId(v) for v in self.specimen_processing]
-
         self.type = str(self.class_name)
 
         if self.has_specified_output is not None and not isinstance(self.has_specified_output, AKDataItemAkcId):
             self.has_specified_output = AKDataItemAkcId(self.has_specified_output)
+
+        if not isinstance(self.ab_tcell_complexes, list):
+            self.ab_tcell_complexes = [self.ab_tcell_complexes] if self.ab_tcell_complexes is not None else []
+        self.ab_tcell_complexes = [v if isinstance(v, AlphaBetaTCRpMHCComplexAkcId) else AlphaBetaTCRpMHCComplexAkcId(v) for v in self.ab_tcell_complexes]
+
+        if not isinstance(self.gd_tcell_complexes, list):
+            self.gd_tcell_complexes = [self.gd_tcell_complexes] if self.gd_tcell_complexes is not None else []
+        self.gd_tcell_complexes = [v if isinstance(v, GammaDeltaTCRpMHCComplexAkcId) else GammaDeltaTCRpMHCComplexAkcId(v) for v in self.gd_tcell_complexes]
+
+        if not isinstance(self.hk_bcell_complexes, list):
+            self.hk_bcell_complexes = [self.hk_bcell_complexes] if self.hk_bcell_complexes is not None else []
+        self.hk_bcell_complexes = [v if isinstance(v, HeavyKappaBCRAntigenComplexAkcId) else HeavyKappaBCRAntigenComplexAkcId(v) for v in self.hk_bcell_complexes]
+
+        if not isinstance(self.hl_bcell_complexes, list):
+            self.hl_bcell_complexes = [self.hl_bcell_complexes] if self.hl_bcell_complexes is not None else []
+        self.hl_bcell_complexes = [v if isinstance(v, HeavyLambdaBCRAntigenComplexAkcId) else HeavyLambdaBCRAntigenComplexAkcId(v) for v in self.hl_bcell_complexes]
 
         super().__post_init__(**kwargs)
 
@@ -6403,33 +7851,114 @@ class EthnicityOntology(EnumDefinitionImpl):
 
 class GeolocationOntology(EnumDefinitionImpl):
 
-    Canada = PermissibleValue(
-        text="Canada",
-        meaning=GAZ["00002560"])
-    Nicaragua = PermissibleValue(
-        text="Nicaragua",
-        meaning=GAZ["00002978"])
-    Uganda = PermissibleValue(
-        text="Uganda",
-        meaning=GAZ["00001102"])
-    China = PermissibleValue(
-        text="China",
-        meaning=GAZ["00002845"])
+    Italy = PermissibleValue(
+        text="Italy",
+        meaning=GAZ["00002650"])
+    Russia = PermissibleValue(
+        text="Russia",
+        meaning=GAZ["00002721"])
+    Germany = PermissibleValue(
+        text="Germany",
+        meaning=GAZ["00002646"])
     England = PermissibleValue(
         text="England",
         meaning=GAZ["00002641"])
+    Mali = PermissibleValue(
+        text="Mali",
+        meaning=GAZ["00000584"])
     India = PermissibleValue(
         text="India",
         meaning=GAZ["00002839"])
-    Gambia = PermissibleValue(
-        text="Gambia",
-        meaning=GAZ["00000907"])
-    Switzerland = PermissibleValue(
-        text="Switzerland",
-        meaning=GAZ["00002941"])
+    Austria = PermissibleValue(
+        text="Austria",
+        meaning=GAZ["00002942"])
+    Chile = PermissibleValue(
+        text="Chile",
+        meaning=GAZ["00002825"])
+    China = PermissibleValue(
+        text="China",
+        meaning=GAZ["00002845"])
+    Africa = PermissibleValue(
+        text="Africa",
+        meaning=GAZ["00000457"])
     Colombia = PermissibleValue(
         text="Colombia",
         meaning=GAZ["00002929"])
+    Mexico = PermissibleValue(
+        text="Mexico",
+        meaning=GAZ["00002852"])
+    Sweden = PermissibleValue(
+        text="Sweden",
+        meaning=GAZ["00002729"])
+    Cambodia = PermissibleValue(
+        text="Cambodia",
+        meaning=GAZ["00006888"])
+    Guinea = PermissibleValue(
+        text="Guinea",
+        meaning=GAZ["00000909"])
+    Kenya = PermissibleValue(
+        text="Kenya",
+        meaning=GAZ["00001101"])
+    Tanzania = PermissibleValue(
+        text="Tanzania",
+        meaning=GAZ["00001103"])
+    Malawi = PermissibleValue(
+        text="Malawi",
+        meaning=GAZ["00001105"])
+    Gabon = PermissibleValue(
+        text="Gabon",
+        meaning=GAZ["00001092"])
+    Angola = PermissibleValue(
+        text="Angola",
+        meaning=GAZ["00001095"])
+    Brazil = PermissibleValue(
+        text="Brazil",
+        meaning=GAZ["00002828"])
+    Australia = PermissibleValue(
+        text="Australia",
+        meaning=GAZ["00000463"])
+    Turkey = PermissibleValue(
+        text="Turkey",
+        meaning=GAZ["00000558"])
+    Venezuela = PermissibleValue(
+        text="Venezuela",
+        meaning=GAZ["00002931"])
+    Singapore = PermissibleValue(
+        text="Singapore",
+        meaning=GAZ["00003923"])
+    Nigeria = PermissibleValue(
+        text="Nigeria",
+        meaning=GAZ["00000912"])
+    Japan = PermissibleValue(
+        text="Japan",
+        meaning=GAZ["00002747"])
+    Haiti = PermissibleValue(
+        text="Haiti",
+        meaning=GAZ["00003953"])
+    Uganda = PermissibleValue(
+        text="Uganda",
+        meaning=GAZ["00001102"])
+    Indonesia = PermissibleValue(
+        text="Indonesia",
+        meaning=GAZ["00003727"])
+    Nicaragua = PermissibleValue(
+        text="Nicaragua",
+        meaning=GAZ["00002978"])
+    Switzerland = PermissibleValue(
+        text="Switzerland",
+        meaning=GAZ["00002941"])
+    Europe = PermissibleValue(
+        text="Europe",
+        meaning=GAZ["00000464"])
+    Israel = PermissibleValue(
+        text="Israel",
+        meaning=GAZ["00002476"])
+    Thailand = PermissibleValue(
+        text="Thailand",
+        meaning=GAZ["00003744"])
+    Poland = PermissibleValue(
+        text="Poland",
+        meaning=GAZ["00002939"])
 
     _defn = EnumDefinition(
         name="GeolocationOntology",
@@ -6437,74 +7966,62 @@ class GeolocationOntology(EnumDefinitionImpl):
 
     @classmethod
     def _addvals(cls):
-        setattr(cls, "US: New York",
+        setattr(cls, "Sierra Leone",
             PermissibleValue(
-                text="US: New York",
-                meaning=GAZ["00002514"]))
-        setattr(cls, "US: California",
+                text="Sierra Leone",
+                meaning=GAZ["00000914"]))
+        setattr(cls, "United Kingdom",
             PermissibleValue(
-                text="US: California",
-                meaning=GAZ["00002461"]))
-        setattr(cls, "US: Connecticut",
+                text="United Kingdom",
+                meaning=GAZ["00002637"]))
+        setattr(cls, "Southwest Asia",
             PermissibleValue(
-                text="US: Connecticut",
-                meaning=GAZ["00002591"]))
-        setattr(cls, "US: Georgia",
+                text="Southwest Asia",
+                meaning=GAZ["00002464"]))
+        setattr(cls, "West Africa",
             PermissibleValue(
-                text="US: Georgia",
-                meaning=GAZ["00002611"]))
-        setattr(cls, "US: Texas",
+                text="West Africa",
+                meaning=GAZ["00000554"]))
+        setattr(cls, "South America",
             PermissibleValue(
-                text="US: Texas",
-                meaning=GAZ["00002580"]))
-        setattr(cls, "US: Maryland",
+                text="South America",
+                meaning=GAZ["00000459"]))
+        setattr(cls, "contiguous United States of America",
             PermissibleValue(
-                text="US: Maryland",
-                meaning=GAZ["00002519"]))
-        setattr(cls, "US: Minnesota",
+                text="contiguous United States of America",
+                meaning=GAZ["00003937"]))
+        setattr(cls, "South Africa",
             PermissibleValue(
-                text="US: Minnesota",
-                meaning=GAZ["00002539"]))
-        setattr(cls, "United States of America",
+                text="South Africa",
+                meaning=GAZ["00000553"]))
+        setattr(cls, "Democratic Republic of the Congo",
             PermissibleValue(
-                text="United States of America",
-                meaning=GAZ["00002459"]))
-        setattr(cls, "US: Massachusetts",
+                text="Democratic Republic of the Congo",
+                meaning=GAZ["00001086"]))
+        setattr(cls, "Viet Nam",
             PermissibleValue(
-                text="US: Massachusetts",
-                meaning=GAZ["00002537"]))
-        setattr(cls, "US: Colorado",
+                text="Viet Nam",
+                meaning=GAZ["00003756"]))
+        setattr(cls, "The Netherlands",
             PermissibleValue(
-                text="US: Colorado",
-                meaning=GAZ["00006254"]))
-        setattr(cls, "Papua New Guinea",
+                text="The Netherlands",
+                meaning=GAZ["00002946"]))
+        setattr(cls, "Czech Republic",
             PermissibleValue(
-                text="Papua New Guinea",
-                meaning=GAZ["00003922"]))
-        setattr(cls, "Metropolitan France",
+                text="Czech Republic",
+                meaning=GAZ["00002954"]))
+        setattr(cls, "Republic of Congo",
             PermissibleValue(
-                text="Metropolitan France",
-                meaning=GAZ["00003940"]))
-        setattr(cls, "Sri Lanka",
+                text="Republic of Congo",
+                meaning=GAZ["00001088"]))
+        setattr(cls, "Saudi Arabia",
             PermissibleValue(
-                text="Sri Lanka",
-                meaning=GAZ["00003924"]))
-        setattr(cls, "US: Washington",
+                text="Saudi Arabia",
+                meaning=GAZ["00005279"]))
+        setattr(cls, "South Korea",
             PermissibleValue(
-                text="US: Washington",
-                meaning=GAZ["00002553"]))
-        setattr(cls, "geographic location",
-            PermissibleValue(
-                text="geographic location",
-                meaning=GAZ["00000448"]))
-        setattr(cls, "US: Florida",
-            PermissibleValue(
-                text="US: Florida",
-                meaning=GAZ["00002888"]))
-        setattr(cls, "US: Kansas",
-            PermissibleValue(
-                text="US: Kansas",
-                meaning=GAZ["00004435"]))
+                text="South Korea",
+                meaning=GAZ["00002802"]))
 
 class StrainEnum(EnumDefinitionImpl):
 
@@ -6671,6 +8188,23 @@ class ChainSimilarityTypeEnum(EnumDefinitionImpl):
     _defn = EnumDefinition(
         name="ChainSimilarityTypeEnum",
     )
+
+class ReceptorKeyEnum(EnumDefinitionImpl):
+
+    _defn = EnumDefinition(
+        name="ReceptorKeyEnum",
+    )
+
+    @classmethod
+    def _addvals(cls):
+        setattr(cls, "alpha-beta",
+            PermissibleValue(text="alpha-beta"))
+        setattr(cls, "gamma-delta",
+            PermissibleValue(text="gamma-delta"))
+        setattr(cls, "heavy-kappa",
+            PermissibleValue(text="heavy-kappa"))
+        setattr(cls, "heavy-lambda",
+            PermissibleValue(text="heavy-lambda"))
 
 class TimePointUnitOntology(EnumDefinitionImpl):
 
@@ -7295,20 +8829,23 @@ slots.assay_type = Slot(uri=RDF.type, name="assay_type", curie=RDF.curie('type')
 slots.target_entity_type = Slot(uri=AK_SCHEMA.target_entity_type, name="target_entity_type", curie=AK_SCHEMA.curie('target_entity_type'),
                    model_uri=AK_SCHEMA.target_entity_type, domain=None, range=Optional[str])
 
+slots.ab_tcell_complexes = Slot(uri=AK_SCHEMA.ab_tcell_complexes, name="ab_tcell_complexes", curie=AK_SCHEMA.curie('ab_tcell_complexes'),
+                   model_uri=AK_SCHEMA.ab_tcell_complexes, domain=None, range=Optional[Union[Union[str, AlphaBetaTCRpMHCComplexAkcId], List[Union[str, AlphaBetaTCRpMHCComplexAkcId]]]])
+
+slots.gd_tcell_complexes = Slot(uri=AK_SCHEMA.gd_tcell_complexes, name="gd_tcell_complexes", curie=AK_SCHEMA.curie('gd_tcell_complexes'),
+                   model_uri=AK_SCHEMA.gd_tcell_complexes, domain=None, range=Optional[Union[Union[str, GammaDeltaTCRpMHCComplexAkcId], List[Union[str, GammaDeltaTCRpMHCComplexAkcId]]]])
+
+slots.hk_bcell_complexes = Slot(uri=AK_SCHEMA.hk_bcell_complexes, name="hk_bcell_complexes", curie=AK_SCHEMA.curie('hk_bcell_complexes'),
+                   model_uri=AK_SCHEMA.hk_bcell_complexes, domain=None, range=Optional[Union[Union[str, HeavyKappaBCRAntigenComplexAkcId], List[Union[str, HeavyKappaBCRAntigenComplexAkcId]]]])
+
+slots.hl_bcell_complexes = Slot(uri=AK_SCHEMA.hl_bcell_complexes, name="hl_bcell_complexes", curie=AK_SCHEMA.curie('hl_bcell_complexes'),
+                   model_uri=AK_SCHEMA.hl_bcell_complexes, domain=None, range=Optional[Union[Union[str, HeavyLambdaBCRAntigenComplexAkcId], List[Union[str, HeavyLambdaBCRAntigenComplexAkcId]]]])
+
 slots.mhc_evidence = Slot(uri=AK_SCHEMA.mhc_evidence, name="mhc_evidence", curie=AK_SCHEMA.curie('mhc_evidence'),
                    model_uri=AK_SCHEMA.mhc_evidence, domain=None, range=Optional[Union[str, URIorCURIE]])
 
-slots.tcell_receptors = Slot(uri=AK_SCHEMA.tcell_receptors, name="tcell_receptors", curie=AK_SCHEMA.curie('tcell_receptors'),
-                   model_uri=AK_SCHEMA.tcell_receptors, domain=None, range=Optional[Union[Union[str, TCellReceptorAkcId], List[Union[str, TCellReceptorAkcId]]]])
-
-slots.tcr_complexes = Slot(uri=AK_SCHEMA.tcr_complexes, name="tcr_complexes", curie=AK_SCHEMA.curie('tcr_complexes'),
-                   model_uri=AK_SCHEMA.tcr_complexes, domain=None, range=Optional[Union[Union[str, TCRpMHCComplexAkcId], List[Union[str, TCRpMHCComplexAkcId]]]])
-
-slots.antibody_complexes = Slot(uri=AK_SCHEMA.antibody_complexes, name="antibody_complexes", curie=AK_SCHEMA.curie('antibody_complexes'),
-                   model_uri=AK_SCHEMA.antibody_complexes, domain=None, range=Optional[Union[Union[str, AntibodyAntigenComplexAkcId], List[Union[str, AntibodyAntigenComplexAkcId]]]])
-
-slots.receptor_composites = Slot(uri=AK_SCHEMA.receptor_composites, name="receptor_composites", curie=AK_SCHEMA.curie('receptor_composites'),
-                   model_uri=AK_SCHEMA.receptor_composites, domain=None, range=Optional[Union[Union[str, ReceptorCompositeAkcId], List[Union[str, ReceptorCompositeAkcId]]]])
+slots.sequence_files = Slot(uri=AK_SCHEMA.sequence_files, name="sequence_files", curie=AK_SCHEMA.curie('sequence_files'),
+                   model_uri=AK_SCHEMA.sequence_files, domain=None, range=Optional[Union[str, AIRRSequencingDataAkcId]])
 
 slots.measurement_value = Slot(uri=AK_SCHEMA.measurement_value, name="measurement_value", curie=AK_SCHEMA.curie('measurement_value'),
                    model_uri=AK_SCHEMA.measurement_value, domain=None, range=Optional[Decimal])
@@ -7398,25 +8935,25 @@ slots.isotype = Slot(uri=AK_SCHEMA.isotype, name="isotype", curie=AK_SCHEMA.curi
                    model_uri=AK_SCHEMA.isotype, domain=None, range=Optional[str])
 
 slots.igh_chain = Slot(uri=AK_SCHEMA.igh_chain, name="igh_chain", curie=AK_SCHEMA.curie('igh_chain'),
-                   model_uri=AK_SCHEMA.igh_chain, domain=None, range=Optional[Union[str, URIorCURIE]])
+                   model_uri=AK_SCHEMA.igh_chain, domain=None, range=Optional[Union[str, CanonicalHeavyChainAkcId]])
 
 slots.igl_chain = Slot(uri=AK_SCHEMA.igl_chain, name="igl_chain", curie=AK_SCHEMA.curie('igl_chain'),
-                   model_uri=AK_SCHEMA.igl_chain, domain=None, range=Optional[Union[str, URIorCURIE]])
+                   model_uri=AK_SCHEMA.igl_chain, domain=None, range=Optional[Union[str, CanonicalLambdaChainAkcId]])
 
 slots.igk_chain = Slot(uri=AK_SCHEMA.igk_chain, name="igk_chain", curie=AK_SCHEMA.curie('igk_chain'),
-                   model_uri=AK_SCHEMA.igk_chain, domain=None, range=Optional[Union[str, URIorCURIE]])
+                   model_uri=AK_SCHEMA.igk_chain, domain=None, range=Optional[Union[str, CanonicalKappaChainAkcId]])
 
 slots.tra_chain = Slot(uri=AK_SCHEMA.tra_chain, name="tra_chain", curie=AK_SCHEMA.curie('tra_chain'),
-                   model_uri=AK_SCHEMA.tra_chain, domain=None, range=Optional[Union[str, URIorCURIE]])
+                   model_uri=AK_SCHEMA.tra_chain, domain=None, range=Optional[Union[str, CanonicalAlphaChainAkcId]])
 
 slots.trb_chain = Slot(uri=AK_SCHEMA.trb_chain, name="trb_chain", curie=AK_SCHEMA.curie('trb_chain'),
-                   model_uri=AK_SCHEMA.trb_chain, domain=None, range=Optional[Union[str, URIorCURIE]])
+                   model_uri=AK_SCHEMA.trb_chain, domain=None, range=Optional[Union[str, CanonicalBetaChainAkcId]])
 
 slots.trd_chain = Slot(uri=AK_SCHEMA.trd_chain, name="trd_chain", curie=AK_SCHEMA.curie('trd_chain'),
-                   model_uri=AK_SCHEMA.trd_chain, domain=None, range=Optional[Union[str, URIorCURIE]])
+                   model_uri=AK_SCHEMA.trd_chain, domain=None, range=Optional[Union[str, CanonicalDeltaChainAkcId]])
 
 slots.trg_chain = Slot(uri=AK_SCHEMA.trg_chain, name="trg_chain", curie=AK_SCHEMA.curie('trg_chain'),
-                   model_uri=AK_SCHEMA.trg_chain, domain=None, range=Optional[Union[str, URIorCURIE]])
+                   model_uri=AK_SCHEMA.trg_chain, domain=None, range=Optional[Union[str, CanonicalGammaChainAkcId]])
 
 slots.ab_tcr = Slot(uri=AK_SCHEMA.ab_tcr, name="ab_tcr", curie=AK_SCHEMA.curie('ab_tcr'),
                    model_uri=AK_SCHEMA.ab_tcr, domain=None, range=Optional[Union[str, AlphaBetaTCRAkcId]])
@@ -7424,11 +8961,35 @@ slots.ab_tcr = Slot(uri=AK_SCHEMA.ab_tcr, name="ab_tcr", curie=AK_SCHEMA.curie('
 slots.gd_tcr = Slot(uri=AK_SCHEMA.gd_tcr, name="gd_tcr", curie=AK_SCHEMA.curie('gd_tcr'),
                    model_uri=AK_SCHEMA.gd_tcr, domain=None, range=Optional[Union[str, GammaDeltaTCRAkcId]])
 
+slots.hk_bcr = Slot(uri=AK_SCHEMA.hk_bcr, name="hk_bcr", curie=AK_SCHEMA.curie('hk_bcr'),
+                   model_uri=AK_SCHEMA.hk_bcr, domain=None, range=Optional[Union[str, HeavyKappaBCRAkcId]])
+
+slots.hl_bcr = Slot(uri=AK_SCHEMA.hl_bcr, name="hl_bcr", curie=AK_SCHEMA.curie('hl_bcr'),
+                   model_uri=AK_SCHEMA.hl_bcr, domain=None, range=Optional[Union[str, HeavyLambdaBCRAkcId]])
+
 slots.source_molecule = Slot(uri=AK_SCHEMA.source_molecule, name="source_molecule", curie=AK_SCHEMA.curie('source_molecule'),
                    model_uri=AK_SCHEMA.source_molecule, domain=None, range=Optional[str])
 
+slots.source_molecule_iri = Slot(uri=AK_SCHEMA.source_molecule_iri, name="source_molecule_iri", curie=AK_SCHEMA.curie('source_molecule_iri'),
+                   model_uri=AK_SCHEMA.source_molecule_iri, domain=None, range=Optional[str])
+
+slots.parent_molecule = Slot(uri=AK_SCHEMA.parent_molecule, name="parent_molecule", curie=AK_SCHEMA.curie('parent_molecule'),
+                   model_uri=AK_SCHEMA.parent_molecule, domain=None, range=Optional[str])
+
+slots.parent_molecule_iri = Slot(uri=AK_SCHEMA.parent_molecule_iri, name="parent_molecule_iri", curie=AK_SCHEMA.curie('parent_molecule_iri'),
+                   model_uri=AK_SCHEMA.parent_molecule_iri, domain=None, range=Optional[str])
+
+slots.source_organism = Slot(uri=AK_SCHEMA.source_organism, name="source_organism", curie=AK_SCHEMA.curie('source_organism'),
+                   model_uri=AK_SCHEMA.source_organism, domain=None, range=Optional[str])
+
+slots.source_organism_iri = Slot(uri=AK_SCHEMA.source_organism_iri, name="source_organism_iri", curie=AK_SCHEMA.curie('source_organism_iri'),
+                   model_uri=AK_SCHEMA.source_organism_iri, domain=None, range=Optional[Union[str, TaxonomicSpeciesTermId]])
+
 slots.source_species = Slot(uri=AK_SCHEMA.source_species, name="source_species", curie=AK_SCHEMA.curie('source_species'),
-                   model_uri=AK_SCHEMA.source_species, domain=None, range=Optional[Union[str, TaxonomicSpeciesTermId]])
+                   model_uri=AK_SCHEMA.source_species, domain=None, range=Optional[str])
+
+slots.source_species_iri = Slot(uri=AK_SCHEMA.source_species_iri, name="source_species_iri", curie=AK_SCHEMA.curie('source_species_iri'),
+                   model_uri=AK_SCHEMA.source_species_iri, domain=None, range=Optional[Union[str, TaxonomicSpeciesTermId]])
 
 slots.antibody = Slot(uri=AK_SCHEMA.antibody, name="antibody", curie=AK_SCHEMA.curie('antibody'),
                    model_uri=AK_SCHEMA.antibody, domain=None, range=Optional[Union[str, BCellReceptorAkcId]])
@@ -7466,11 +9027,287 @@ slots.mhc_label = Slot(uri=AK_SCHEMA.mhc_label, name="mhc_label", curie=AK_SCHEM
 slots.mhc_class = Slot(uri=AK_SCHEMA.mhc_class, name="mhc_class", curie=AK_SCHEMA.curie('mhc_class'),
                    model_uri=AK_SCHEMA.mhc_class, domain=None, range=Optional[Union[str, "MhcClassEnum"]])
 
-slots.tcr_complex = Slot(uri=AK_SCHEMA.tcr_complex, name="tcr_complex", curie=AK_SCHEMA.curie('tcr_complex'),
-                   model_uri=AK_SCHEMA.tcr_complex, domain=None, range=Optional[Union[str, TCRpMHCComplexAkcId]])
+slots.tra_akc_id = Slot(uri=AK_SCHEMA.tra_akc_id, name="tra_akc_id", curie=AK_SCHEMA.curie('tra_akc_id'),
+                   model_uri=AK_SCHEMA.tra_akc_id, domain=None, range=Optional[Union[str, CanonicalAlphaChainAkcId]])
 
-slots.antibody_complex = Slot(uri=AK_SCHEMA.antibody_complex, name="antibody_complex", curie=AK_SCHEMA.curie('antibody_complex'),
-                   model_uri=AK_SCHEMA.antibody_complex, domain=None, range=Optional[Union[str, AntibodyAntigenComplexAkcId]])
+slots.tra_sequence = Slot(uri=AK_SCHEMA.tra_sequence, name="tra_sequence", curie=AK_SCHEMA.curie('tra_sequence'),
+                   model_uri=AK_SCHEMA.tra_sequence, domain=None, range=Optional[str])
+
+slots.tra_sequence_aa = Slot(uri=AK_SCHEMA.tra_sequence_aa, name="tra_sequence_aa", curie=AK_SCHEMA.curie('tra_sequence_aa'),
+                   model_uri=AK_SCHEMA.tra_sequence_aa, domain=None, range=Optional[str])
+
+slots.tra_v_call = Slot(uri=AK_SCHEMA.tra_v_call, name="tra_v_call", curie=AK_SCHEMA.curie('tra_v_call'),
+                   model_uri=AK_SCHEMA.tra_v_call, domain=None, range=Optional[str])
+
+slots.tra_v_gene = Slot(uri=AK_SCHEMA.tra_v_gene, name="tra_v_gene", curie=AK_SCHEMA.curie('tra_v_gene'),
+                   model_uri=AK_SCHEMA.tra_v_gene, domain=None, range=Optional[str])
+
+slots.tra_v_subgroup = Slot(uri=AK_SCHEMA.tra_v_subgroup, name="tra_v_subgroup", curie=AK_SCHEMA.curie('tra_v_subgroup'),
+                   model_uri=AK_SCHEMA.tra_v_subgroup, domain=None, range=Optional[str])
+
+slots.tra_j_call = Slot(uri=AK_SCHEMA.tra_j_call, name="tra_j_call", curie=AK_SCHEMA.curie('tra_j_call'),
+                   model_uri=AK_SCHEMA.tra_j_call, domain=None, range=Optional[str])
+
+slots.tra_j_gene = Slot(uri=AK_SCHEMA.tra_j_gene, name="tra_j_gene", curie=AK_SCHEMA.curie('tra_j_gene'),
+                   model_uri=AK_SCHEMA.tra_j_gene, domain=None, range=Optional[str])
+
+slots.tra_j_subgroup = Slot(uri=AK_SCHEMA.tra_j_subgroup, name="tra_j_subgroup", curie=AK_SCHEMA.curie('tra_j_subgroup'),
+                   model_uri=AK_SCHEMA.tra_j_subgroup, domain=None, range=Optional[str])
+
+slots.tra_c_call = Slot(uri=AK_SCHEMA.tra_c_call, name="tra_c_call", curie=AK_SCHEMA.curie('tra_c_call'),
+                   model_uri=AK_SCHEMA.tra_c_call, domain=None, range=Optional[str])
+
+slots.tra_junction_aa = Slot(uri=AK_SCHEMA.tra_junction_aa, name="tra_junction_aa", curie=AK_SCHEMA.curie('tra_junction_aa'),
+                   model_uri=AK_SCHEMA.tra_junction_aa, domain=None, range=Optional[str])
+
+slots.tra_cdr1_aa = Slot(uri=AK_SCHEMA.tra_cdr1_aa, name="tra_cdr1_aa", curie=AK_SCHEMA.curie('tra_cdr1_aa'),
+                   model_uri=AK_SCHEMA.tra_cdr1_aa, domain=None, range=Optional[str])
+
+slots.tra_cdr2_aa = Slot(uri=AK_SCHEMA.tra_cdr2_aa, name="tra_cdr2_aa", curie=AK_SCHEMA.curie('tra_cdr2_aa'),
+                   model_uri=AK_SCHEMA.tra_cdr2_aa, domain=None, range=Optional[str])
+
+slots.trb_akc_id = Slot(uri=AK_SCHEMA.trb_akc_id, name="trb_akc_id", curie=AK_SCHEMA.curie('trb_akc_id'),
+                   model_uri=AK_SCHEMA.trb_akc_id, domain=None, range=Optional[Union[str, CanonicalBetaChainAkcId]])
+
+slots.trb_sequence = Slot(uri=AK_SCHEMA.trb_sequence, name="trb_sequence", curie=AK_SCHEMA.curie('trb_sequence'),
+                   model_uri=AK_SCHEMA.trb_sequence, domain=None, range=Optional[str])
+
+slots.trb_sequence_aa = Slot(uri=AK_SCHEMA.trb_sequence_aa, name="trb_sequence_aa", curie=AK_SCHEMA.curie('trb_sequence_aa'),
+                   model_uri=AK_SCHEMA.trb_sequence_aa, domain=None, range=Optional[str])
+
+slots.trb_v_call = Slot(uri=AK_SCHEMA.trb_v_call, name="trb_v_call", curie=AK_SCHEMA.curie('trb_v_call'),
+                   model_uri=AK_SCHEMA.trb_v_call, domain=None, range=Optional[str])
+
+slots.trb_v_gene = Slot(uri=AK_SCHEMA.trb_v_gene, name="trb_v_gene", curie=AK_SCHEMA.curie('trb_v_gene'),
+                   model_uri=AK_SCHEMA.trb_v_gene, domain=None, range=Optional[str])
+
+slots.trb_v_subgroup = Slot(uri=AK_SCHEMA.trb_v_subgroup, name="trb_v_subgroup", curie=AK_SCHEMA.curie('trb_v_subgroup'),
+                   model_uri=AK_SCHEMA.trb_v_subgroup, domain=None, range=Optional[str])
+
+slots.trb_d_call = Slot(uri=AK_SCHEMA.trb_d_call, name="trb_d_call", curie=AK_SCHEMA.curie('trb_d_call'),
+                   model_uri=AK_SCHEMA.trb_d_call, domain=None, range=Optional[str])
+
+slots.trb_j_call = Slot(uri=AK_SCHEMA.trb_j_call, name="trb_j_call", curie=AK_SCHEMA.curie('trb_j_call'),
+                   model_uri=AK_SCHEMA.trb_j_call, domain=None, range=Optional[str])
+
+slots.trb_j_gene = Slot(uri=AK_SCHEMA.trb_j_gene, name="trb_j_gene", curie=AK_SCHEMA.curie('trb_j_gene'),
+                   model_uri=AK_SCHEMA.trb_j_gene, domain=None, range=Optional[str])
+
+slots.trb_j_subgroup = Slot(uri=AK_SCHEMA.trb_j_subgroup, name="trb_j_subgroup", curie=AK_SCHEMA.curie('trb_j_subgroup'),
+                   model_uri=AK_SCHEMA.trb_j_subgroup, domain=None, range=Optional[str])
+
+slots.trb_c_call = Slot(uri=AK_SCHEMA.trb_c_call, name="trb_c_call", curie=AK_SCHEMA.curie('trb_c_call'),
+                   model_uri=AK_SCHEMA.trb_c_call, domain=None, range=Optional[str])
+
+slots.trb_junction_aa = Slot(uri=AK_SCHEMA.trb_junction_aa, name="trb_junction_aa", curie=AK_SCHEMA.curie('trb_junction_aa'),
+                   model_uri=AK_SCHEMA.trb_junction_aa, domain=None, range=Optional[str])
+
+slots.trb_cdr1_aa = Slot(uri=AK_SCHEMA.trb_cdr1_aa, name="trb_cdr1_aa", curie=AK_SCHEMA.curie('trb_cdr1_aa'),
+                   model_uri=AK_SCHEMA.trb_cdr1_aa, domain=None, range=Optional[str])
+
+slots.trb_cdr2_aa = Slot(uri=AK_SCHEMA.trb_cdr2_aa, name="trb_cdr2_aa", curie=AK_SCHEMA.curie('trb_cdr2_aa'),
+                   model_uri=AK_SCHEMA.trb_cdr2_aa, domain=None, range=Optional[str])
+
+slots.trd_akc_id = Slot(uri=AK_SCHEMA.trd_akc_id, name="trd_akc_id", curie=AK_SCHEMA.curie('trd_akc_id'),
+                   model_uri=AK_SCHEMA.trd_akc_id, domain=None, range=Optional[Union[str, CanonicalDeltaChainAkcId]])
+
+slots.trd_sequence = Slot(uri=AK_SCHEMA.trd_sequence, name="trd_sequence", curie=AK_SCHEMA.curie('trd_sequence'),
+                   model_uri=AK_SCHEMA.trd_sequence, domain=None, range=Optional[str])
+
+slots.trd_sequence_aa = Slot(uri=AK_SCHEMA.trd_sequence_aa, name="trd_sequence_aa", curie=AK_SCHEMA.curie('trd_sequence_aa'),
+                   model_uri=AK_SCHEMA.trd_sequence_aa, domain=None, range=Optional[str])
+
+slots.trd_v_call = Slot(uri=AK_SCHEMA.trd_v_call, name="trd_v_call", curie=AK_SCHEMA.curie('trd_v_call'),
+                   model_uri=AK_SCHEMA.trd_v_call, domain=None, range=Optional[str])
+
+slots.trd_v_gene = Slot(uri=AK_SCHEMA.trd_v_gene, name="trd_v_gene", curie=AK_SCHEMA.curie('trd_v_gene'),
+                   model_uri=AK_SCHEMA.trd_v_gene, domain=None, range=Optional[str])
+
+slots.trd_v_subgroup = Slot(uri=AK_SCHEMA.trd_v_subgroup, name="trd_v_subgroup", curie=AK_SCHEMA.curie('trd_v_subgroup'),
+                   model_uri=AK_SCHEMA.trd_v_subgroup, domain=None, range=Optional[str])
+
+slots.trd_d_call = Slot(uri=AK_SCHEMA.trd_d_call, name="trd_d_call", curie=AK_SCHEMA.curie('trd_d_call'),
+                   model_uri=AK_SCHEMA.trd_d_call, domain=None, range=Optional[str])
+
+slots.trd_j_call = Slot(uri=AK_SCHEMA.trd_j_call, name="trd_j_call", curie=AK_SCHEMA.curie('trd_j_call'),
+                   model_uri=AK_SCHEMA.trd_j_call, domain=None, range=Optional[str])
+
+slots.trd_j_gene = Slot(uri=AK_SCHEMA.trd_j_gene, name="trd_j_gene", curie=AK_SCHEMA.curie('trd_j_gene'),
+                   model_uri=AK_SCHEMA.trd_j_gene, domain=None, range=Optional[str])
+
+slots.trd_j_subgroup = Slot(uri=AK_SCHEMA.trd_j_subgroup, name="trd_j_subgroup", curie=AK_SCHEMA.curie('trd_j_subgroup'),
+                   model_uri=AK_SCHEMA.trd_j_subgroup, domain=None, range=Optional[str])
+
+slots.trd_c_call = Slot(uri=AK_SCHEMA.trd_c_call, name="trd_c_call", curie=AK_SCHEMA.curie('trd_c_call'),
+                   model_uri=AK_SCHEMA.trd_c_call, domain=None, range=Optional[str])
+
+slots.trd_junction_aa = Slot(uri=AK_SCHEMA.trd_junction_aa, name="trd_junction_aa", curie=AK_SCHEMA.curie('trd_junction_aa'),
+                   model_uri=AK_SCHEMA.trd_junction_aa, domain=None, range=Optional[str])
+
+slots.trd_cdr1_aa = Slot(uri=AK_SCHEMA.trd_cdr1_aa, name="trd_cdr1_aa", curie=AK_SCHEMA.curie('trd_cdr1_aa'),
+                   model_uri=AK_SCHEMA.trd_cdr1_aa, domain=None, range=Optional[str])
+
+slots.trd_cdr2_aa = Slot(uri=AK_SCHEMA.trd_cdr2_aa, name="trd_cdr2_aa", curie=AK_SCHEMA.curie('trd_cdr2_aa'),
+                   model_uri=AK_SCHEMA.trd_cdr2_aa, domain=None, range=Optional[str])
+
+slots.trg_akc_id = Slot(uri=AK_SCHEMA.trg_akc_id, name="trg_akc_id", curie=AK_SCHEMA.curie('trg_akc_id'),
+                   model_uri=AK_SCHEMA.trg_akc_id, domain=None, range=Optional[Union[str, CanonicalGammaChainAkcId]])
+
+slots.trg_sequence = Slot(uri=AK_SCHEMA.trg_sequence, name="trg_sequence", curie=AK_SCHEMA.curie('trg_sequence'),
+                   model_uri=AK_SCHEMA.trg_sequence, domain=None, range=Optional[str])
+
+slots.trg_sequence_aa = Slot(uri=AK_SCHEMA.trg_sequence_aa, name="trg_sequence_aa", curie=AK_SCHEMA.curie('trg_sequence_aa'),
+                   model_uri=AK_SCHEMA.trg_sequence_aa, domain=None, range=Optional[str])
+
+slots.trg_v_call = Slot(uri=AK_SCHEMA.trg_v_call, name="trg_v_call", curie=AK_SCHEMA.curie('trg_v_call'),
+                   model_uri=AK_SCHEMA.trg_v_call, domain=None, range=Optional[str])
+
+slots.trg_v_gene = Slot(uri=AK_SCHEMA.trg_v_gene, name="trg_v_gene", curie=AK_SCHEMA.curie('trg_v_gene'),
+                   model_uri=AK_SCHEMA.trg_v_gene, domain=None, range=Optional[str])
+
+slots.trg_v_subgroup = Slot(uri=AK_SCHEMA.trg_v_subgroup, name="trg_v_subgroup", curie=AK_SCHEMA.curie('trg_v_subgroup'),
+                   model_uri=AK_SCHEMA.trg_v_subgroup, domain=None, range=Optional[str])
+
+slots.trg_j_call = Slot(uri=AK_SCHEMA.trg_j_call, name="trg_j_call", curie=AK_SCHEMA.curie('trg_j_call'),
+                   model_uri=AK_SCHEMA.trg_j_call, domain=None, range=Optional[str])
+
+slots.trg_j_gene = Slot(uri=AK_SCHEMA.trg_j_gene, name="trg_j_gene", curie=AK_SCHEMA.curie('trg_j_gene'),
+                   model_uri=AK_SCHEMA.trg_j_gene, domain=None, range=Optional[str])
+
+slots.trg_j_subgroup = Slot(uri=AK_SCHEMA.trg_j_subgroup, name="trg_j_subgroup", curie=AK_SCHEMA.curie('trg_j_subgroup'),
+                   model_uri=AK_SCHEMA.trg_j_subgroup, domain=None, range=Optional[str])
+
+slots.trg_c_call = Slot(uri=AK_SCHEMA.trg_c_call, name="trg_c_call", curie=AK_SCHEMA.curie('trg_c_call'),
+                   model_uri=AK_SCHEMA.trg_c_call, domain=None, range=Optional[str])
+
+slots.trg_junction_aa = Slot(uri=AK_SCHEMA.trg_junction_aa, name="trg_junction_aa", curie=AK_SCHEMA.curie('trg_junction_aa'),
+                   model_uri=AK_SCHEMA.trg_junction_aa, domain=None, range=Optional[str])
+
+slots.trg_cdr1_aa = Slot(uri=AK_SCHEMA.trg_cdr1_aa, name="trg_cdr1_aa", curie=AK_SCHEMA.curie('trg_cdr1_aa'),
+                   model_uri=AK_SCHEMA.trg_cdr1_aa, domain=None, range=Optional[str])
+
+slots.trg_cdr2_aa = Slot(uri=AK_SCHEMA.trg_cdr2_aa, name="trg_cdr2_aa", curie=AK_SCHEMA.curie('trg_cdr2_aa'),
+                   model_uri=AK_SCHEMA.trg_cdr2_aa, domain=None, range=Optional[str])
+
+slots.igh_akc_id = Slot(uri=AK_SCHEMA.igh_akc_id, name="igh_akc_id", curie=AK_SCHEMA.curie('igh_akc_id'),
+                   model_uri=AK_SCHEMA.igh_akc_id, domain=None, range=Optional[Union[str, CanonicalHeavyChainAkcId]])
+
+slots.igh_sequence = Slot(uri=AK_SCHEMA.igh_sequence, name="igh_sequence", curie=AK_SCHEMA.curie('igh_sequence'),
+                   model_uri=AK_SCHEMA.igh_sequence, domain=None, range=Optional[str])
+
+slots.igh_sequence_aa = Slot(uri=AK_SCHEMA.igh_sequence_aa, name="igh_sequence_aa", curie=AK_SCHEMA.curie('igh_sequence_aa'),
+                   model_uri=AK_SCHEMA.igh_sequence_aa, domain=None, range=Optional[str])
+
+slots.igh_v_call = Slot(uri=AK_SCHEMA.igh_v_call, name="igh_v_call", curie=AK_SCHEMA.curie('igh_v_call'),
+                   model_uri=AK_SCHEMA.igh_v_call, domain=None, range=Optional[str])
+
+slots.igh_v_gene = Slot(uri=AK_SCHEMA.igh_v_gene, name="igh_v_gene", curie=AK_SCHEMA.curie('igh_v_gene'),
+                   model_uri=AK_SCHEMA.igh_v_gene, domain=None, range=Optional[str])
+
+slots.igh_v_subgroup = Slot(uri=AK_SCHEMA.igh_v_subgroup, name="igh_v_subgroup", curie=AK_SCHEMA.curie('igh_v_subgroup'),
+                   model_uri=AK_SCHEMA.igh_v_subgroup, domain=None, range=Optional[str])
+
+slots.igh_d_call = Slot(uri=AK_SCHEMA.igh_d_call, name="igh_d_call", curie=AK_SCHEMA.curie('igh_d_call'),
+                   model_uri=AK_SCHEMA.igh_d_call, domain=None, range=Optional[str])
+
+slots.igh_j_call = Slot(uri=AK_SCHEMA.igh_j_call, name="igh_j_call", curie=AK_SCHEMA.curie('igh_j_call'),
+                   model_uri=AK_SCHEMA.igh_j_call, domain=None, range=Optional[str])
+
+slots.igh_j_gene = Slot(uri=AK_SCHEMA.igh_j_gene, name="igh_j_gene", curie=AK_SCHEMA.curie('igh_j_gene'),
+                   model_uri=AK_SCHEMA.igh_j_gene, domain=None, range=Optional[str])
+
+slots.igh_j_subgroup = Slot(uri=AK_SCHEMA.igh_j_subgroup, name="igh_j_subgroup", curie=AK_SCHEMA.curie('igh_j_subgroup'),
+                   model_uri=AK_SCHEMA.igh_j_subgroup, domain=None, range=Optional[str])
+
+slots.igh_c_call = Slot(uri=AK_SCHEMA.igh_c_call, name="igh_c_call", curie=AK_SCHEMA.curie('igh_c_call'),
+                   model_uri=AK_SCHEMA.igh_c_call, domain=None, range=Optional[str])
+
+slots.igh_junction_aa = Slot(uri=AK_SCHEMA.igh_junction_aa, name="igh_junction_aa", curie=AK_SCHEMA.curie('igh_junction_aa'),
+                   model_uri=AK_SCHEMA.igh_junction_aa, domain=None, range=Optional[str])
+
+slots.igh_cdr1_aa = Slot(uri=AK_SCHEMA.igh_cdr1_aa, name="igh_cdr1_aa", curie=AK_SCHEMA.curie('igh_cdr1_aa'),
+                   model_uri=AK_SCHEMA.igh_cdr1_aa, domain=None, range=Optional[str])
+
+slots.igh_cdr2_aa = Slot(uri=AK_SCHEMA.igh_cdr2_aa, name="igh_cdr2_aa", curie=AK_SCHEMA.curie('igh_cdr2_aa'),
+                   model_uri=AK_SCHEMA.igh_cdr2_aa, domain=None, range=Optional[str])
+
+slots.igk_akc_id = Slot(uri=AK_SCHEMA.igk_akc_id, name="igk_akc_id", curie=AK_SCHEMA.curie('igk_akc_id'),
+                   model_uri=AK_SCHEMA.igk_akc_id, domain=None, range=Optional[Union[str, CanonicalKappaChainAkcId]])
+
+slots.igk_sequence = Slot(uri=AK_SCHEMA.igk_sequence, name="igk_sequence", curie=AK_SCHEMA.curie('igk_sequence'),
+                   model_uri=AK_SCHEMA.igk_sequence, domain=None, range=Optional[str])
+
+slots.igk_sequence_aa = Slot(uri=AK_SCHEMA.igk_sequence_aa, name="igk_sequence_aa", curie=AK_SCHEMA.curie('igk_sequence_aa'),
+                   model_uri=AK_SCHEMA.igk_sequence_aa, domain=None, range=Optional[str])
+
+slots.igk_v_call = Slot(uri=AK_SCHEMA.igk_v_call, name="igk_v_call", curie=AK_SCHEMA.curie('igk_v_call'),
+                   model_uri=AK_SCHEMA.igk_v_call, domain=None, range=Optional[str])
+
+slots.igk_v_gene = Slot(uri=AK_SCHEMA.igk_v_gene, name="igk_v_gene", curie=AK_SCHEMA.curie('igk_v_gene'),
+                   model_uri=AK_SCHEMA.igk_v_gene, domain=None, range=Optional[str])
+
+slots.igk_v_subgroup = Slot(uri=AK_SCHEMA.igk_v_subgroup, name="igk_v_subgroup", curie=AK_SCHEMA.curie('igk_v_subgroup'),
+                   model_uri=AK_SCHEMA.igk_v_subgroup, domain=None, range=Optional[str])
+
+slots.igk_j_call = Slot(uri=AK_SCHEMA.igk_j_call, name="igk_j_call", curie=AK_SCHEMA.curie('igk_j_call'),
+                   model_uri=AK_SCHEMA.igk_j_call, domain=None, range=Optional[str])
+
+slots.igk_j_gene = Slot(uri=AK_SCHEMA.igk_j_gene, name="igk_j_gene", curie=AK_SCHEMA.curie('igk_j_gene'),
+                   model_uri=AK_SCHEMA.igk_j_gene, domain=None, range=Optional[str])
+
+slots.igk_j_subgroup = Slot(uri=AK_SCHEMA.igk_j_subgroup, name="igk_j_subgroup", curie=AK_SCHEMA.curie('igk_j_subgroup'),
+                   model_uri=AK_SCHEMA.igk_j_subgroup, domain=None, range=Optional[str])
+
+slots.igk_c_call = Slot(uri=AK_SCHEMA.igk_c_call, name="igk_c_call", curie=AK_SCHEMA.curie('igk_c_call'),
+                   model_uri=AK_SCHEMA.igk_c_call, domain=None, range=Optional[str])
+
+slots.igk_junction_aa = Slot(uri=AK_SCHEMA.igk_junction_aa, name="igk_junction_aa", curie=AK_SCHEMA.curie('igk_junction_aa'),
+                   model_uri=AK_SCHEMA.igk_junction_aa, domain=None, range=Optional[str])
+
+slots.igk_cdr1_aa = Slot(uri=AK_SCHEMA.igk_cdr1_aa, name="igk_cdr1_aa", curie=AK_SCHEMA.curie('igk_cdr1_aa'),
+                   model_uri=AK_SCHEMA.igk_cdr1_aa, domain=None, range=Optional[str])
+
+slots.igk_cdr2_aa = Slot(uri=AK_SCHEMA.igk_cdr2_aa, name="igk_cdr2_aa", curie=AK_SCHEMA.curie('igk_cdr2_aa'),
+                   model_uri=AK_SCHEMA.igk_cdr2_aa, domain=None, range=Optional[str])
+
+slots.igl_akc_id = Slot(uri=AK_SCHEMA.igl_akc_id, name="igl_akc_id", curie=AK_SCHEMA.curie('igl_akc_id'),
+                   model_uri=AK_SCHEMA.igl_akc_id, domain=None, range=Optional[Union[str, CanonicalLambdaChainAkcId]])
+
+slots.igl_sequence = Slot(uri=AK_SCHEMA.igl_sequence, name="igl_sequence", curie=AK_SCHEMA.curie('igl_sequence'),
+                   model_uri=AK_SCHEMA.igl_sequence, domain=None, range=Optional[str])
+
+slots.igl_sequence_aa = Slot(uri=AK_SCHEMA.igl_sequence_aa, name="igl_sequence_aa", curie=AK_SCHEMA.curie('igl_sequence_aa'),
+                   model_uri=AK_SCHEMA.igl_sequence_aa, domain=None, range=Optional[str])
+
+slots.igl_v_call = Slot(uri=AK_SCHEMA.igl_v_call, name="igl_v_call", curie=AK_SCHEMA.curie('igl_v_call'),
+                   model_uri=AK_SCHEMA.igl_v_call, domain=None, range=Optional[str])
+
+slots.igl_v_gene = Slot(uri=AK_SCHEMA.igl_v_gene, name="igl_v_gene", curie=AK_SCHEMA.curie('igl_v_gene'),
+                   model_uri=AK_SCHEMA.igl_v_gene, domain=None, range=Optional[str])
+
+slots.igl_v_subgroup = Slot(uri=AK_SCHEMA.igl_v_subgroup, name="igl_v_subgroup", curie=AK_SCHEMA.curie('igl_v_subgroup'),
+                   model_uri=AK_SCHEMA.igl_v_subgroup, domain=None, range=Optional[str])
+
+slots.igl_j_call = Slot(uri=AK_SCHEMA.igl_j_call, name="igl_j_call", curie=AK_SCHEMA.curie('igl_j_call'),
+                   model_uri=AK_SCHEMA.igl_j_call, domain=None, range=Optional[str])
+
+slots.igl_j_gene = Slot(uri=AK_SCHEMA.igl_j_gene, name="igl_j_gene", curie=AK_SCHEMA.curie('igl_j_gene'),
+                   model_uri=AK_SCHEMA.igl_j_gene, domain=None, range=Optional[str])
+
+slots.igl_j_subgroup = Slot(uri=AK_SCHEMA.igl_j_subgroup, name="igl_j_subgroup", curie=AK_SCHEMA.curie('igl_j_subgroup'),
+                   model_uri=AK_SCHEMA.igl_j_subgroup, domain=None, range=Optional[str])
+
+slots.igl_c_call = Slot(uri=AK_SCHEMA.igl_c_call, name="igl_c_call", curie=AK_SCHEMA.curie('igl_c_call'),
+                   model_uri=AK_SCHEMA.igl_c_call, domain=None, range=Optional[str])
+
+slots.igl_junction_aa = Slot(uri=AK_SCHEMA.igl_junction_aa, name="igl_junction_aa", curie=AK_SCHEMA.curie('igl_junction_aa'),
+                   model_uri=AK_SCHEMA.igl_junction_aa, domain=None, range=Optional[str])
+
+slots.igl_cdr1_aa = Slot(uri=AK_SCHEMA.igl_cdr1_aa, name="igl_cdr1_aa", curie=AK_SCHEMA.curie('igl_cdr1_aa'),
+                   model_uri=AK_SCHEMA.igl_cdr1_aa, domain=None, range=Optional[str])
+
+slots.igl_cdr2_aa = Slot(uri=AK_SCHEMA.igl_cdr2_aa, name="igl_cdr2_aa", curie=AK_SCHEMA.curie('igl_cdr2_aa'),
+                   model_uri=AK_SCHEMA.igl_cdr2_aa, domain=None, range=Optional[str])
 
 slots.chain_domain = Slot(uri=AK_SCHEMA.chain_domain, name="chain_domain", curie=AK_SCHEMA.curie('chain_domain'),
                    model_uri=AK_SCHEMA.chain_domain, domain=None, range=Optional[Union[str, ChainAkcId]])
@@ -7480,6 +9317,69 @@ slots.chain_codomain = Slot(uri=AK_SCHEMA.chain_codomain, name="chain_codomain",
 
 slots.chain_similarity_type = Slot(uri=RDF.type, name="chain_similarity_type", curie=RDF.curie('type'),
                    model_uri=AK_SCHEMA.chain_similarity_type, domain=None, range=Optional[Union[str, "ChainSimilarityTypeEnum"]])
+
+slots.host_species = Slot(uri=AK_SCHEMA.host_species, name="host_species", curie=AK_SCHEMA.curie('host_species'),
+                   model_uri=AK_SCHEMA.host_species, domain=None, range=Optional[Union[str, TaxonomicSpeciesTermId]])
+
+slots.receptor_key = Slot(uri=AK_SCHEMA.receptor_key, name="receptor_key", curie=AK_SCHEMA.curie('receptor_key'),
+                   model_uri=AK_SCHEMA.receptor_key, domain=None, range=Optional[Union[str, "ReceptorKeyEnum"]])
+
+slots.num_of_complexes = Slot(uri=AK_SCHEMA.num_of_complexes, name="num_of_complexes", curie=AK_SCHEMA.curie('num_of_complexes'),
+                   model_uri=AK_SCHEMA.num_of_complexes, domain=None, range=Optional[int])
+
+slots.num_of_receptors = Slot(uri=AK_SCHEMA.num_of_receptors, name="num_of_receptors", curie=AK_SCHEMA.curie('num_of_receptors'),
+                   model_uri=AK_SCHEMA.num_of_receptors, domain=None, range=Optional[int])
+
+slots.num_of_paired_chains = Slot(uri=AK_SCHEMA.num_of_paired_chains, name="num_of_paired_chains", curie=AK_SCHEMA.curie('num_of_paired_chains'),
+                   model_uri=AK_SCHEMA.num_of_paired_chains, domain=None, range=Optional[int])
+
+slots.num_of_alpha_chains = Slot(uri=AK_SCHEMA.num_of_alpha_chains, name="num_of_alpha_chains", curie=AK_SCHEMA.curie('num_of_alpha_chains'),
+                   model_uri=AK_SCHEMA.num_of_alpha_chains, domain=None, range=Optional[int])
+
+slots.num_of_beta_chains = Slot(uri=AK_SCHEMA.num_of_beta_chains, name="num_of_beta_chains", curie=AK_SCHEMA.curie('num_of_beta_chains'),
+                   model_uri=AK_SCHEMA.num_of_beta_chains, domain=None, range=Optional[int])
+
+slots.num_of_gamma_chains = Slot(uri=AK_SCHEMA.num_of_gamma_chains, name="num_of_gamma_chains", curie=AK_SCHEMA.curie('num_of_gamma_chains'),
+                   model_uri=AK_SCHEMA.num_of_gamma_chains, domain=None, range=Optional[int])
+
+slots.num_of_delta_chains = Slot(uri=AK_SCHEMA.num_of_delta_chains, name="num_of_delta_chains", curie=AK_SCHEMA.curie('num_of_delta_chains'),
+                   model_uri=AK_SCHEMA.num_of_delta_chains, domain=None, range=Optional[int])
+
+slots.num_of_heavy_chains = Slot(uri=AK_SCHEMA.num_of_heavy_chains, name="num_of_heavy_chains", curie=AK_SCHEMA.curie('num_of_heavy_chains'),
+                   model_uri=AK_SCHEMA.num_of_heavy_chains, domain=None, range=Optional[int])
+
+slots.num_of_kappa_chains = Slot(uri=AK_SCHEMA.num_of_kappa_chains, name="num_of_kappa_chains", curie=AK_SCHEMA.curie('num_of_kappa_chains'),
+                   model_uri=AK_SCHEMA.num_of_kappa_chains, domain=None, range=Optional[int])
+
+slots.num_of_lambda_chains = Slot(uri=AK_SCHEMA.num_of_lambda_chains, name="num_of_lambda_chains", curie=AK_SCHEMA.curie('num_of_lambda_chains'),
+                   model_uri=AK_SCHEMA.num_of_lambda_chains, domain=None, range=Optional[int])
+
+slots.num_of_antigens = Slot(uri=AK_SCHEMA.num_of_antigens, name="num_of_antigens", curie=AK_SCHEMA.curie('num_of_antigens'),
+                   model_uri=AK_SCHEMA.num_of_antigens, domain=None, range=Optional[int])
+
+slots.num_of_epitopes = Slot(uri=AK_SCHEMA.num_of_epitopes, name="num_of_epitopes", curie=AK_SCHEMA.curie('num_of_epitopes'),
+                   model_uri=AK_SCHEMA.num_of_epitopes, domain=None, range=Optional[int])
+
+slots.num_of_epitope_antigens = Slot(uri=AK_SCHEMA.num_of_epitope_antigens, name="num_of_epitope_antigens", curie=AK_SCHEMA.curie('num_of_epitope_antigens'),
+                   model_uri=AK_SCHEMA.num_of_epitope_antigens, domain=None, range=Optional[int])
+
+slots.num_of_assays = Slot(uri=AK_SCHEMA.num_of_assays, name="num_of_assays", curie=AK_SCHEMA.curie('num_of_assays'),
+                   model_uri=AK_SCHEMA.num_of_assays, domain=None, range=Optional[int])
+
+slots.num_of_investigations = Slot(uri=AK_SCHEMA.num_of_investigations, name="num_of_investigations", curie=AK_SCHEMA.curie('num_of_investigations'),
+                   model_uri=AK_SCHEMA.num_of_investigations, domain=None, range=Optional[int])
+
+slots.num_of_participants = Slot(uri=AK_SCHEMA.num_of_participants, name="num_of_participants", curie=AK_SCHEMA.curie('num_of_participants'),
+                   model_uri=AK_SCHEMA.num_of_participants, domain=None, range=Optional[int])
+
+slots.num_of_humans = Slot(uri=AK_SCHEMA.num_of_humans, name="num_of_humans", curie=AK_SCHEMA.curie('num_of_humans'),
+                   model_uri=AK_SCHEMA.num_of_humans, domain=None, range=Optional[int])
+
+slots.num_of_mice = Slot(uri=AK_SCHEMA.num_of_mice, name="num_of_mice", curie=AK_SCHEMA.curie('num_of_mice'),
+                   model_uri=AK_SCHEMA.num_of_mice, domain=None, range=Optional[int])
+
+slots.num_of_specimens = Slot(uri=AK_SCHEMA.num_of_specimens, name="num_of_specimens", curie=AK_SCHEMA.curie('num_of_specimens'),
+                   model_uri=AK_SCHEMA.num_of_specimens, domain=None, range=Optional[int])
 
 slots.time_point_label = Slot(uri=AK_SCHEMA.time_point_label, name="time_point_label", curie=AK_SCHEMA.curie('time_point_label'),
                    model_uri=AK_SCHEMA.time_point_label, domain=None, range=Optional[str])
@@ -8037,7 +9937,7 @@ slots.sequencing_kit = Slot(uri=AK_SCHEMA.sequencing_kit, name="sequencing_kit",
                    model_uri=AK_SCHEMA.sequencing_kit, domain=None, range=Optional[str])
 
 slots.sequencing_files = Slot(uri=AK_SCHEMA.sequencing_files, name="sequencing_files", curie=AK_SCHEMA.curie('sequencing_files'),
-                   model_uri=AK_SCHEMA.sequencing_files, domain=None, range=Optional[Union[str, SequencingDataSequencingDataId]])
+                   model_uri=AK_SCHEMA.sequencing_files, domain=None, range=Optional[Union[dict, SequencingData]])
 
 slots.sequencing_data_id = Slot(uri=AK_SCHEMA.sequencing_data_id, name="sequencing_data_id", curie=AK_SCHEMA.curie('sequencing_data_id'),
                    model_uri=AK_SCHEMA.sequencing_data_id, domain=None, range=Optional[str])
@@ -8744,8 +10644,14 @@ slots.aIRRKnowledgeCommons__conclusions = Slot(uri=AK_SCHEMA.conclusions, name="
 slots.aIRRKnowledgeCommons__alpha_chains = Slot(uri=AK_SCHEMA.alpha_chains, name="aIRRKnowledgeCommons__alpha_chains", curie=AK_SCHEMA.curie('alpha_chains'),
                    model_uri=AK_SCHEMA.aIRRKnowledgeCommons__alpha_chains, domain=None, range=Optional[Union[Dict[Union[str, AlphaChainAkcId], Union[dict, AlphaChain]], List[Union[dict, AlphaChain]]]])
 
+slots.aIRRKnowledgeCommons__canonical_alpha_chains = Slot(uri=AK_SCHEMA.canonical_alpha_chains, name="aIRRKnowledgeCommons__canonical_alpha_chains", curie=AK_SCHEMA.curie('canonical_alpha_chains'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__canonical_alpha_chains, domain=None, range=Optional[Union[Dict[Union[str, CanonicalAlphaChainAkcId], Union[dict, CanonicalAlphaChain]], List[Union[dict, CanonicalAlphaChain]]]])
+
 slots.aIRRKnowledgeCommons__beta_chains = Slot(uri=AK_SCHEMA.beta_chains, name="aIRRKnowledgeCommons__beta_chains", curie=AK_SCHEMA.curie('beta_chains'),
                    model_uri=AK_SCHEMA.aIRRKnowledgeCommons__beta_chains, domain=None, range=Optional[Union[Dict[Union[str, BetaChainAkcId], Union[dict, BetaChain]], List[Union[dict, BetaChain]]]])
+
+slots.aIRRKnowledgeCommons__canonical_beta_chains = Slot(uri=AK_SCHEMA.canonical_beta_chains, name="aIRRKnowledgeCommons__canonical_beta_chains", curie=AK_SCHEMA.curie('canonical_beta_chains'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__canonical_beta_chains, domain=None, range=Optional[Union[Dict[Union[str, CanonicalBetaChainAkcId], Union[dict, CanonicalBetaChain]], List[Union[dict, CanonicalBetaChain]]]])
 
 slots.aIRRKnowledgeCommons__ab_tcell_receptors = Slot(uri=AK_SCHEMA.ab_tcell_receptors, name="aIRRKnowledgeCommons__ab_tcell_receptors", curie=AK_SCHEMA.curie('ab_tcell_receptors'),
                    model_uri=AK_SCHEMA.aIRRKnowledgeCommons__ab_tcell_receptors, domain=None, range=Optional[Union[Dict[Union[str, AlphaBetaTCRAkcId], Union[dict, AlphaBetaTCR]], List[Union[dict, AlphaBetaTCR]]]])
@@ -8753,8 +10659,14 @@ slots.aIRRKnowledgeCommons__ab_tcell_receptors = Slot(uri=AK_SCHEMA.ab_tcell_rec
 slots.aIRRKnowledgeCommons__gamma_chains = Slot(uri=AK_SCHEMA.gamma_chains, name="aIRRKnowledgeCommons__gamma_chains", curie=AK_SCHEMA.curie('gamma_chains'),
                    model_uri=AK_SCHEMA.aIRRKnowledgeCommons__gamma_chains, domain=None, range=Optional[Union[Dict[Union[str, GammaChainAkcId], Union[dict, GammaChain]], List[Union[dict, GammaChain]]]])
 
+slots.aIRRKnowledgeCommons__canonical_gamma_chains = Slot(uri=AK_SCHEMA.canonical_gamma_chains, name="aIRRKnowledgeCommons__canonical_gamma_chains", curie=AK_SCHEMA.curie('canonical_gamma_chains'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__canonical_gamma_chains, domain=None, range=Optional[Union[Dict[Union[str, CanonicalGammaChainAkcId], Union[dict, CanonicalGammaChain]], List[Union[dict, CanonicalGammaChain]]]])
+
 slots.aIRRKnowledgeCommons__delta_chains = Slot(uri=AK_SCHEMA.delta_chains, name="aIRRKnowledgeCommons__delta_chains", curie=AK_SCHEMA.curie('delta_chains'),
                    model_uri=AK_SCHEMA.aIRRKnowledgeCommons__delta_chains, domain=None, range=Optional[Union[Dict[Union[str, DeltaChainAkcId], Union[dict, DeltaChain]], List[Union[dict, DeltaChain]]]])
+
+slots.aIRRKnowledgeCommons__canonical_delta_chains = Slot(uri=AK_SCHEMA.canonical_delta_chains, name="aIRRKnowledgeCommons__canonical_delta_chains", curie=AK_SCHEMA.curie('canonical_delta_chains'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__canonical_delta_chains, domain=None, range=Optional[Union[Dict[Union[str, CanonicalDeltaChainAkcId], Union[dict, CanonicalDeltaChain]], List[Union[dict, CanonicalDeltaChain]]]])
 
 slots.aIRRKnowledgeCommons__gd_tcell_receptors = Slot(uri=AK_SCHEMA.gd_tcell_receptors, name="aIRRKnowledgeCommons__gd_tcell_receptors", curie=AK_SCHEMA.curie('gd_tcell_receptors'),
                    model_uri=AK_SCHEMA.aIRRKnowledgeCommons__gd_tcell_receptors, domain=None, range=Optional[Union[Dict[Union[str, GammaDeltaTCRAkcId], Union[dict, GammaDeltaTCR]], List[Union[dict, GammaDeltaTCR]]]])
@@ -8762,14 +10674,26 @@ slots.aIRRKnowledgeCommons__gd_tcell_receptors = Slot(uri=AK_SCHEMA.gd_tcell_rec
 slots.aIRRKnowledgeCommons__heavy_chains = Slot(uri=AK_SCHEMA.heavy_chains, name="aIRRKnowledgeCommons__heavy_chains", curie=AK_SCHEMA.curie('heavy_chains'),
                    model_uri=AK_SCHEMA.aIRRKnowledgeCommons__heavy_chains, domain=None, range=Optional[Union[Dict[Union[str, HeavyChainAkcId], Union[dict, HeavyChain]], List[Union[dict, HeavyChain]]]])
 
+slots.aIRRKnowledgeCommons__canonical_heavy_chains = Slot(uri=AK_SCHEMA.canonical_heavy_chains, name="aIRRKnowledgeCommons__canonical_heavy_chains", curie=AK_SCHEMA.curie('canonical_heavy_chains'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__canonical_heavy_chains, domain=None, range=Optional[Union[Dict[Union[str, CanonicalHeavyChainAkcId], Union[dict, CanonicalHeavyChain]], List[Union[dict, CanonicalHeavyChain]]]])
+
 slots.aIRRKnowledgeCommons__kappa_chains = Slot(uri=AK_SCHEMA.kappa_chains, name="aIRRKnowledgeCommons__kappa_chains", curie=AK_SCHEMA.curie('kappa_chains'),
                    model_uri=AK_SCHEMA.aIRRKnowledgeCommons__kappa_chains, domain=None, range=Optional[Union[Dict[Union[str, KappaChainAkcId], Union[dict, KappaChain]], List[Union[dict, KappaChain]]]])
+
+slots.aIRRKnowledgeCommons__canonical_kappa_chains = Slot(uri=AK_SCHEMA.canonical_kappa_chains, name="aIRRKnowledgeCommons__canonical_kappa_chains", curie=AK_SCHEMA.curie('canonical_kappa_chains'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__canonical_kappa_chains, domain=None, range=Optional[Union[Dict[Union[str, CanonicalKappaChainAkcId], Union[dict, CanonicalKappaChain]], List[Union[dict, CanonicalKappaChain]]]])
 
 slots.aIRRKnowledgeCommons__lambda_chains = Slot(uri=AK_SCHEMA.lambda_chains, name="aIRRKnowledgeCommons__lambda_chains", curie=AK_SCHEMA.curie('lambda_chains'),
                    model_uri=AK_SCHEMA.aIRRKnowledgeCommons__lambda_chains, domain=None, range=Optional[Union[Dict[Union[str, LambdaChainAkcId], Union[dict, LambdaChain]], List[Union[dict, LambdaChain]]]])
 
-slots.aIRRKnowledgeCommons__bcell_receptors = Slot(uri=AK_SCHEMA.bcell_receptors, name="aIRRKnowledgeCommons__bcell_receptors", curie=AK_SCHEMA.curie('bcell_receptors'),
-                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__bcell_receptors, domain=None, range=Optional[Union[Dict[Union[str, BCellReceptorAkcId], Union[dict, BCellReceptor]], List[Union[dict, BCellReceptor]]]])
+slots.aIRRKnowledgeCommons__canonical_lambda_chains = Slot(uri=AK_SCHEMA.canonical_lambda_chains, name="aIRRKnowledgeCommons__canonical_lambda_chains", curie=AK_SCHEMA.curie('canonical_lambda_chains'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__canonical_lambda_chains, domain=None, range=Optional[Union[Dict[Union[str, CanonicalLambdaChainAkcId], Union[dict, CanonicalLambdaChain]], List[Union[dict, CanonicalLambdaChain]]]])
+
+slots.aIRRKnowledgeCommons__hk_bcell_receptors = Slot(uri=AK_SCHEMA.hk_bcell_receptors, name="aIRRKnowledgeCommons__hk_bcell_receptors", curie=AK_SCHEMA.curie('hk_bcell_receptors'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__hk_bcell_receptors, domain=None, range=Optional[Union[Dict[Union[str, HeavyKappaBCRAkcId], Union[dict, HeavyKappaBCR]], List[Union[dict, HeavyKappaBCR]]]])
+
+slots.aIRRKnowledgeCommons__hl_bcell_receptors = Slot(uri=AK_SCHEMA.hl_bcell_receptors, name="aIRRKnowledgeCommons__hl_bcell_receptors", curie=AK_SCHEMA.curie('hl_bcell_receptors'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__hl_bcell_receptors, domain=None, range=Optional[Union[Dict[Union[str, HeavyLambdaBCRAkcId], Union[dict, HeavyLambdaBCR]], List[Union[dict, HeavyLambdaBCR]]]])
 
 slots.aIRRKnowledgeCommons__antigens = Slot(uri=AK_SCHEMA.antigens, name="aIRRKnowledgeCommons__antigens", curie=AK_SCHEMA.curie('antigens'),
                    model_uri=AK_SCHEMA.aIRRKnowledgeCommons__antigens, domain=None, range=Optional[Union[Dict[Union[str, AntigenAkcId], Union[dict, Antigen]], List[Union[dict, Antigen]]]])
@@ -8780,35 +10704,41 @@ slots.aIRRKnowledgeCommons__epitopes = Slot(uri=AK_SCHEMA.epitopes, name="aIRRKn
 slots.aIRRKnowledgeCommons__mhcs = Slot(uri=AK_SCHEMA.mhcs, name="aIRRKnowledgeCommons__mhcs", curie=AK_SCHEMA.curie('mhcs'),
                    model_uri=AK_SCHEMA.aIRRKnowledgeCommons__mhcs, domain=None, range=Optional[Union[Dict[Union[str, MajorHistocompatibilityComplexAkcId], Union[dict, MajorHistocompatibilityComplex]], List[Union[dict, MajorHistocompatibilityComplex]]]])
 
-slots.aIRRKnowledgeCommons__tcr_complexes = Slot(uri=AK_SCHEMA.tcr_complexes, name="aIRRKnowledgeCommons__tcr_complexes", curie=AK_SCHEMA.curie('tcr_complexes'),
-                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__tcr_complexes, domain=None, range=Optional[Union[Dict[Union[str, TCRpMHCComplexAkcId], Union[dict, TCRpMHCComplex]], List[Union[dict, TCRpMHCComplex]]]])
+slots.aIRRKnowledgeCommons__ab_tcell_complexes = Slot(uri=AK_SCHEMA.ab_tcell_complexes, name="aIRRKnowledgeCommons__ab_tcell_complexes", curie=AK_SCHEMA.curie('ab_tcell_complexes'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__ab_tcell_complexes, domain=None, range=Optional[Union[Dict[Union[str, AlphaBetaTCRpMHCComplexAkcId], Union[dict, AlphaBetaTCRpMHCComplex]], List[Union[dict, AlphaBetaTCRpMHCComplex]]]])
 
-slots.aIRRKnowledgeCommons__antibody_complexes = Slot(uri=AK_SCHEMA.antibody_complexes, name="aIRRKnowledgeCommons__antibody_complexes", curie=AK_SCHEMA.curie('antibody_complexes'),
-                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__antibody_complexes, domain=None, range=Optional[Union[Dict[Union[str, AntibodyAntigenComplexAkcId], Union[dict, AntibodyAntigenComplex]], List[Union[dict, AntibodyAntigenComplex]]]])
+slots.aIRRKnowledgeCommons__gd_tcell_complexes = Slot(uri=AK_SCHEMA.gd_tcell_complexes, name="aIRRKnowledgeCommons__gd_tcell_complexes", curie=AK_SCHEMA.curie('gd_tcell_complexes'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__gd_tcell_complexes, domain=None, range=Optional[Union[Dict[Union[str, GammaDeltaTCRpMHCComplexAkcId], Union[dict, GammaDeltaTCRpMHCComplex]], List[Union[dict, GammaDeltaTCRpMHCComplex]]]])
 
-slots.aIRRKnowledgeCommons__receptor_composites = Slot(uri=AK_SCHEMA.receptor_composites, name="aIRRKnowledgeCommons__receptor_composites", curie=AK_SCHEMA.curie('receptor_composites'),
-                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__receptor_composites, domain=None, range=Optional[Union[Dict[Union[str, ReceptorCompositeAkcId], Union[dict, ReceptorComposite]], List[Union[dict, ReceptorComposite]]]])
+slots.aIRRKnowledgeCommons__hk_bcell_complexes = Slot(uri=AK_SCHEMA.hk_bcell_complexes, name="aIRRKnowledgeCommons__hk_bcell_complexes", curie=AK_SCHEMA.curie('hk_bcell_complexes'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__hk_bcell_complexes, domain=None, range=Optional[Union[Dict[Union[str, HeavyKappaBCRAntigenComplexAkcId], Union[dict, HeavyKappaBCRAntigenComplex]], List[Union[dict, HeavyKappaBCRAntigenComplex]]]])
 
-slots.aIRRKnowledgeCommons__ab_receptor_composites = Slot(uri=AK_SCHEMA.ab_receptor_composites, name="aIRRKnowledgeCommons__ab_receptor_composites", curie=AK_SCHEMA.curie('ab_receptor_composites'),
-                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__ab_receptor_composites, domain=None, range=Optional[Union[Dict[Union[str, AlphaBetaReceptorCompositeAkcId], Union[dict, AlphaBetaReceptorComposite]], List[Union[dict, AlphaBetaReceptorComposite]]]])
+slots.aIRRKnowledgeCommons__hl_bcell_complexes = Slot(uri=AK_SCHEMA.hl_bcell_complexes, name="aIRRKnowledgeCommons__hl_bcell_complexes", curie=AK_SCHEMA.curie('hl_bcell_complexes'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__hl_bcell_complexes, domain=None, range=Optional[Union[Dict[Union[str, HeavyLambdaBCRAntigenComplexAkcId], Union[dict, HeavyLambdaBCRAntigenComplex]], List[Union[dict, HeavyLambdaBCRAntigenComplex]]]])
 
-slots.aIRRKnowledgeCommons__gd_receptor_composites = Slot(uri=AK_SCHEMA.gd_receptor_composites, name="aIRRKnowledgeCommons__gd_receptor_composites", curie=AK_SCHEMA.curie('gd_receptor_composites'),
-                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__gd_receptor_composites, domain=None, range=Optional[Union[Dict[Union[str, GammaDeltaReceptorCompositeAkcId], Union[dict, GammaDeltaReceptorComposite]], List[Union[dict, GammaDeltaReceptorComposite]]]])
+slots.aIRRKnowledgeCommons__ab_complex_composites = Slot(uri=AK_SCHEMA.ab_complex_composites, name="aIRRKnowledgeCommons__ab_complex_composites", curie=AK_SCHEMA.curie('ab_complex_composites'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__ab_complex_composites, domain=None, range=Optional[Union[Dict[Union[str, AlphaBetaTCRComplexCompositeAkcId], Union[dict, AlphaBetaTCRComplexComposite]], List[Union[dict, AlphaBetaTCRComplexComposite]]]])
 
-slots.aIRRKnowledgeCommons__bcell_receptor_composites = Slot(uri=AK_SCHEMA.bcell_receptor_composites, name="aIRRKnowledgeCommons__bcell_receptor_composites", curie=AK_SCHEMA.curie('bcell_receptor_composites'),
-                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__bcell_receptor_composites, domain=None, range=Optional[Union[Dict[Union[str, BCellReceptorCompositeAkcId], Union[dict, BCellReceptorComposite]], List[Union[dict, BCellReceptorComposite]]]])
+slots.aIRRKnowledgeCommons__gd_complex_composites = Slot(uri=AK_SCHEMA.gd_complex_composites, name="aIRRKnowledgeCommons__gd_complex_composites", curie=AK_SCHEMA.curie('gd_complex_composites'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__gd_complex_composites, domain=None, range=Optional[Union[Dict[Union[str, GammaDeltaTCRComplexCompositeAkcId], Union[dict, GammaDeltaTCRComplexComposite]], List[Union[dict, GammaDeltaTCRComplexComposite]]]])
 
-slots.aIRRKnowledgeCommons__paired_receptor_composites = Slot(uri=AK_SCHEMA.paired_receptor_composites, name="aIRRKnowledgeCommons__paired_receptor_composites", curie=AK_SCHEMA.curie('paired_receptor_composites'),
-                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__paired_receptor_composites, domain=None, range=Optional[Union[Dict[Union[str, PairedReceptorCompositeAkcId], Union[dict, PairedReceptorComposite]], List[Union[dict, PairedReceptorComposite]]]])
+slots.aIRRKnowledgeCommons__hk_complex_composites = Slot(uri=AK_SCHEMA.hk_complex_composites, name="aIRRKnowledgeCommons__hk_complex_composites", curie=AK_SCHEMA.curie('hk_complex_composites'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__hk_complex_composites, domain=None, range=Optional[Union[Dict[Union[str, HeavyKappaBCRComplexCompositeAkcId], Union[dict, HeavyKappaBCRComplexComposite]], List[Union[dict, HeavyKappaBCRComplexComposite]]]])
 
-slots.aIRRKnowledgeCommons__paired_ab_receptor_composites = Slot(uri=AK_SCHEMA.paired_ab_receptor_composites, name="aIRRKnowledgeCommons__paired_ab_receptor_composites", curie=AK_SCHEMA.curie('paired_ab_receptor_composites'),
-                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__paired_ab_receptor_composites, domain=None, range=Optional[Union[Dict[Union[str, PairedAlphaBetaReceptorCompositeAkcId], Union[dict, PairedAlphaBetaReceptorComposite]], List[Union[dict, PairedAlphaBetaReceptorComposite]]]])
+slots.aIRRKnowledgeCommons__hl_complex_composites = Slot(uri=AK_SCHEMA.hl_complex_composites, name="aIRRKnowledgeCommons__hl_complex_composites", curie=AK_SCHEMA.curie('hl_complex_composites'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__hl_complex_composites, domain=None, range=Optional[Union[Dict[Union[str, HeavyLambdaBCRComplexCompositeAkcId], Union[dict, HeavyLambdaBCRComplexComposite]], List[Union[dict, HeavyLambdaBCRComplexComposite]]]])
 
-slots.aIRRKnowledgeCommons__paired_gd_receptor_composites = Slot(uri=AK_SCHEMA.paired_gd_receptor_composites, name="aIRRKnowledgeCommons__paired_gd_receptor_composites", curie=AK_SCHEMA.curie('paired_gd_receptor_composites'),
-                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__paired_gd_receptor_composites, domain=None, range=Optional[Union[Dict[Union[str, PairedGammaDeltaReceptorCompositeAkcId], Union[dict, PairedGammaDeltaReceptorComposite]], List[Union[dict, PairedGammaDeltaReceptorComposite]]]])
+slots.aIRRKnowledgeCommons__paired_ab_complex_composites = Slot(uri=AK_SCHEMA.paired_ab_complex_composites, name="aIRRKnowledgeCommons__paired_ab_complex_composites", curie=AK_SCHEMA.curie('paired_ab_complex_composites'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__paired_ab_complex_composites, domain=None, range=Optional[Union[Dict[Union[str, PairedAlphaBetaTCRComplexCompositeAkcId], Union[dict, PairedAlphaBetaTCRComplexComposite]], List[Union[dict, PairedAlphaBetaTCRComplexComposite]]]])
 
-slots.aIRRKnowledgeCommons__paired_bcell_receptor_composites = Slot(uri=AK_SCHEMA.paired_bcell_receptor_composites, name="aIRRKnowledgeCommons__paired_bcell_receptor_composites", curie=AK_SCHEMA.curie('paired_bcell_receptor_composites'),
-                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__paired_bcell_receptor_composites, domain=None, range=Optional[Union[Dict[Union[str, PairedBCellReceptorCompositeAkcId], Union[dict, PairedBCellReceptorComposite]], List[Union[dict, PairedBCellReceptorComposite]]]])
+slots.aIRRKnowledgeCommons__paired_gd_complex_composites = Slot(uri=AK_SCHEMA.paired_gd_complex_composites, name="aIRRKnowledgeCommons__paired_gd_complex_composites", curie=AK_SCHEMA.curie('paired_gd_complex_composites'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__paired_gd_complex_composites, domain=None, range=Optional[Union[Dict[Union[str, PairedGammaDeltaTCRComplexCompositeAkcId], Union[dict, PairedGammaDeltaTCRComplexComposite]], List[Union[dict, PairedGammaDeltaTCRComplexComposite]]]])
+
+slots.aIRRKnowledgeCommons__paired_hk_complex_composites = Slot(uri=AK_SCHEMA.paired_hk_complex_composites, name="aIRRKnowledgeCommons__paired_hk_complex_composites", curie=AK_SCHEMA.curie('paired_hk_complex_composites'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__paired_hk_complex_composites, domain=None, range=Optional[Union[Dict[Union[str, PairedHeavyKappaBCRComplexCompositeAkcId], Union[dict, PairedHeavyKappaBCRComplexComposite]], List[Union[dict, PairedHeavyKappaBCRComplexComposite]]]])
+
+slots.aIRRKnowledgeCommons__paired_hl_complex_composites = Slot(uri=AK_SCHEMA.paired_hl_complex_composites, name="aIRRKnowledgeCommons__paired_hl_complex_composites", curie=AK_SCHEMA.curie('paired_hl_complex_composites'),
+                   model_uri=AK_SCHEMA.aIRRKnowledgeCommons__paired_hl_complex_composites, domain=None, range=Optional[Union[Dict[Union[str, PairedHeavyLambdaBCRComplexCompositeAkcId], Union[dict, PairedHeavyLambdaBCRComplexComposite]], List[Union[dict, PairedHeavyLambdaBCRComplexComposite]]]])
 
 slots.queryObject__tcr = Slot(uri=AK_SCHEMA.tcr, name="queryObject__tcr", curie=AK_SCHEMA.curie('tcr'),
                    model_uri=AK_SCHEMA.queryObject__tcr, domain=None, range=Optional[Union[dict, QueryTCR]])
@@ -8855,6 +10785,9 @@ slots.queryExperiment__investigation = Slot(uri=AK_SCHEMA.investigation, name="q
 slots.queryExperiment__life_events = Slot(uri=AK_SCHEMA.life_events, name="queryExperiment__life_events", curie=AK_SCHEMA.curie('life_events'),
                    model_uri=AK_SCHEMA.queryExperiment__life_events, domain=None, range=Optional[Union[Dict[Union[str, LifeEventAkcId], Union[dict, LifeEvent]], List[Union[dict, LifeEvent]]]])
 
+slots.queryExperiment__specimen_processing = Slot(uri=AK_SCHEMA.specimen_processing, name="queryExperiment__specimen_processing", curie=AK_SCHEMA.curie('specimen_processing'),
+                   model_uri=AK_SCHEMA.queryExperiment__specimen_processing, domain=None, range=Optional[Union[Dict[Union[str, SpecimenProcessingAkcId], Union[dict, SpecimenProcessing]], List[Union[dict, SpecimenProcessing]]]])
+
 slots.BiomedicalInvestigations_parent = Slot(uri=AK_SCHEMA.parent, name="BiomedicalInvestigations_parent", curie=AK_SCHEMA.curie('parent'),
                    model_uri=AK_SCHEMA.BiomedicalInvestigations_parent, domain=BiomedicalInvestigations, range=Optional[Union[Union[str, BiomedicalInvestigationsTermId], List[Union[str, BiomedicalInvestigationsTermId]]]])
 
@@ -8897,9 +10830,6 @@ slots.CellIsolationProcessing_cell_subset = Slot(uri=AK_SCHEMA.cell_subset, name
 slots.CellIsolationProcessing_cell_species = Slot(uri=AK_SCHEMA.cell_species, name="CellIsolationProcessing_cell_species", curie=AK_SCHEMA.curie('cell_species'),
                    model_uri=AK_SCHEMA.CellIsolationProcessing_cell_species, domain=CellIsolationProcessing, range=Optional[Union[str, TaxonomicSpeciesTermId]])
 
-slots.AIRRSequencingAssay_sequencing_files = Slot(uri=AK_SCHEMA.sequencing_files, name="AIRRSequencingAssay_sequencing_files", curie=AK_SCHEMA.curie('sequencing_files'),
-                   model_uri=AK_SCHEMA.AIRRSequencingAssay_sequencing_files, domain=AIRRSequencingAssay, range=Optional[Union[str, AIRRSequencingDataAkcId]])
-
 slots.TCellReceptorEpitopeSpecificityMeasurement_measurement_category = Slot(uri=AK_SCHEMA.measurement_category, name="TCellReceptorEpitopeSpecificityMeasurement_measurement_category", curie=AK_SCHEMA.curie('measurement_category'),
                    model_uri=AK_SCHEMA.TCellReceptorEpitopeSpecificityMeasurement_measurement_category, domain=TCellReceptorEpitopeSpecificityMeasurement, range=Optional[Union[str, "CategoricalSpecificityEnum"]])
 
@@ -8916,6 +10846,27 @@ slots.Chain_sequence_aa = Slot(uri=AK_SCHEMA.sequence_aa, name="Chain_sequence_a
 slots.Chain_junction_aa = Slot(uri=AK_SCHEMA.junction_aa, name="Chain_junction_aa", curie=AK_SCHEMA.curie('junction_aa'),
                    model_uri=AK_SCHEMA.Chain_junction_aa, domain=Chain, range=Optional[str],
                    pattern=re.compile(r'^C[ACDEFGHIKLMNPQRSTVWY]+$'))
+
+slots.AlphaChain_hash_infer_vdj_sequence_aa = Slot(uri=AK_SCHEMA.hash_infer_vdj_sequence_aa, name="AlphaChain_hash_infer_vdj_sequence_aa", curie=AK_SCHEMA.curie('hash_infer_vdj_sequence_aa'),
+                   model_uri=AK_SCHEMA.AlphaChain_hash_infer_vdj_sequence_aa, domain=AlphaChain, range=Optional[Union[str, CanonicalAlphaChainAkcId]])
+
+slots.BetaChain_hash_infer_vdj_sequence_aa = Slot(uri=AK_SCHEMA.hash_infer_vdj_sequence_aa, name="BetaChain_hash_infer_vdj_sequence_aa", curie=AK_SCHEMA.curie('hash_infer_vdj_sequence_aa'),
+                   model_uri=AK_SCHEMA.BetaChain_hash_infer_vdj_sequence_aa, domain=BetaChain, range=Optional[Union[str, CanonicalBetaChainAkcId]])
+
+slots.DeltaChain_hash_infer_vdj_sequence_aa = Slot(uri=AK_SCHEMA.hash_infer_vdj_sequence_aa, name="DeltaChain_hash_infer_vdj_sequence_aa", curie=AK_SCHEMA.curie('hash_infer_vdj_sequence_aa'),
+                   model_uri=AK_SCHEMA.DeltaChain_hash_infer_vdj_sequence_aa, domain=DeltaChain, range=Optional[Union[str, CanonicalDeltaChainAkcId]])
+
+slots.GammaChain_hash_infer_vdj_sequence_aa = Slot(uri=AK_SCHEMA.hash_infer_vdj_sequence_aa, name="GammaChain_hash_infer_vdj_sequence_aa", curie=AK_SCHEMA.curie('hash_infer_vdj_sequence_aa'),
+                   model_uri=AK_SCHEMA.GammaChain_hash_infer_vdj_sequence_aa, domain=GammaChain, range=Optional[Union[str, CanonicalGammaChainAkcId]])
+
+slots.HeavyChain_hash_infer_vdj_sequence_aa = Slot(uri=AK_SCHEMA.hash_infer_vdj_sequence_aa, name="HeavyChain_hash_infer_vdj_sequence_aa", curie=AK_SCHEMA.curie('hash_infer_vdj_sequence_aa'),
+                   model_uri=AK_SCHEMA.HeavyChain_hash_infer_vdj_sequence_aa, domain=HeavyChain, range=Optional[Union[str, CanonicalHeavyChainAkcId]])
+
+slots.KappaChain_hash_infer_vdj_sequence_aa = Slot(uri=AK_SCHEMA.hash_infer_vdj_sequence_aa, name="KappaChain_hash_infer_vdj_sequence_aa", curie=AK_SCHEMA.curie('hash_infer_vdj_sequence_aa'),
+                   model_uri=AK_SCHEMA.KappaChain_hash_infer_vdj_sequence_aa, domain=KappaChain, range=Optional[Union[str, CanonicalKappaChainAkcId]])
+
+slots.LambdaChain_hash_infer_vdj_sequence_aa = Slot(uri=AK_SCHEMA.hash_infer_vdj_sequence_aa, name="LambdaChain_hash_infer_vdj_sequence_aa", curie=AK_SCHEMA.curie('hash_infer_vdj_sequence_aa'),
+                   model_uri=AK_SCHEMA.LambdaChain_hash_infer_vdj_sequence_aa, domain=LambdaChain, range=Optional[Union[str, CanonicalLambdaChainAkcId]])
 
 slots.PeptidicEpitope_sequence_aa = Slot(uri=AK_SCHEMA.sequence_aa, name="PeptidicEpitope_sequence_aa", curie=AK_SCHEMA.curie('sequence_aa'),
                    model_uri=AK_SCHEMA.PeptidicEpitope_sequence_aa, domain=PeptidicEpitope, range=Optional[str],
