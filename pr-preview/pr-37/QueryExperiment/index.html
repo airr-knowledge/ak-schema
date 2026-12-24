@@ -368,8 +368,8 @@
 <tr>
 <td><a href="../specimen_processing/">specimen_processing</a></td>
 <td>* <br/> <a href="../SpecimenProcessing/">SpecimenProcessing</a></td>
-<td>A series of zero or more specimen processing steps that precede an assay</td>
-<td><a href="../Assay/">Assay</a></td>
+<td></td>
+<td>direct</td>
 </tr>
 <tr>
 <td><a href="../type/">type</a></td>
@@ -524,6 +524,16 @@ attributes:
     range: LifeEvent
     multivalued: true
     inlined: true
+  specimen_processing:
+    name: specimen_processing
+    from_schema: https://github.com/airr-knowledge/ak-schema
+    domain_of:
+    - Assay
+    - QueryExperiment
+    range: SpecimenProcessing
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
 
 </code></pre>
 </details>
@@ -583,17 +593,16 @@ attributes:
     inlined: true
   specimen_processing:
     name: specimen_processing
-    description: A series of zero or more specimen processing steps that precede an
-      assay
     from_schema: https://github.com/airr-knowledge/ak-schema
-    rank: 1000
-    slot_uri: BFO:0000051
     alias: specimen_processing
     owner: QueryExperiment
     domain_of:
     - Assay
+    - QueryExperiment
     range: SpecimenProcessing
     multivalued: true
+    inlined: true
+    inlined_as_list: true
   type:
     name: type
     from_schema: https://github.com/airr-knowledge/ak-schema

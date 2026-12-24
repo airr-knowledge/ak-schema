@@ -204,6 +204,8 @@
 <div class="mermaid"> classDiagram
     class CellIsolationProcessing
     click CellIsolationProcessing href "../CellIsolationProcessing"
+      CellProcessing &lt;|-- CellIsolationProcessing
+        click CellProcessing href "../CellProcessing"
       SpecimenProcessing &lt;|-- CellIsolationProcessing
         click SpecimenProcessing href "../SpecimenProcessing"
 
@@ -268,7 +270,7 @@
 <li><a href="../NamedThing/">NamedThing</a><ul>
 <li><a href="../Process/">Process</a><ul>
 <li><a href="../SpecimenProcessing/">SpecimenProcessing</a><ul>
-<li><strong>CellIsolationProcessing</strong></li>
+<li><strong>CellIsolationProcessing</strong> [ <a href="../CellProcessing/">CellProcessing</a>]</li>
 </ul>
 </li>
 </ul>
@@ -293,67 +295,67 @@
 <td><a href="../tissue_processing/">tissue_processing</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td>Enzymatic digestion and/or physical methods used to isolate cells from sample</td>
-<td>direct</td>
+<td><a href="../CellProcessing/">CellProcessing</a></td>
 </tr>
 <tr>
 <td><a href="../cell_subset/">cell_subset</a></td>
 <td>0..1 <br/> <a href="../Cells/">Cells</a></td>
 <td>Commonly-used designation of isolated cell population</td>
-<td>direct</td>
+<td><a href="../CellProcessing/">CellProcessing</a></td>
 </tr>
 <tr>
 <td><a href="../cell_phenotype/">cell_phenotype</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td>List of cellular markers and their expression levels used to isolate the cell...</td>
-<td>direct</td>
+<td><a href="../CellProcessing/">CellProcessing</a></td>
 </tr>
 <tr>
 <td><a href="../cell_species/">cell_species</a></td>
 <td>0..1 <br/> <a href="../TaxonomicSpecies/">TaxonomicSpecies</a></td>
 <td>Binomial designation of the species from which the analyzed cells originate</td>
-<td>direct</td>
+<td><a href="../CellProcessing/">CellProcessing</a></td>
 </tr>
 <tr>
 <td><a href="../single_cell/">single_cell</a></td>
 <td>0..1 <br/> <a href="../Boolean/">Boolean</a></td>
 <td>TRUE if single cells were isolated into separate compartments</td>
-<td>direct</td>
+<td><a href="../CellProcessing/">CellProcessing</a></td>
 </tr>
 <tr>
 <td><a href="../cell_number/">cell_number</a></td>
 <td>0..1 <br/> <a href="../Integer/">Integer</a></td>
 <td>Total number of cells that went into the experiment</td>
-<td>direct</td>
+<td><a href="../CellProcessing/">CellProcessing</a></td>
 </tr>
 <tr>
 <td><a href="../cells_per_reaction/">cells_per_reaction</a></td>
 <td>0..1 <br/> <a href="../Integer/">Integer</a></td>
 <td>Number of cells for each biological replicate</td>
-<td>direct</td>
+<td><a href="../CellProcessing/">CellProcessing</a></td>
 </tr>
 <tr>
 <td><a href="../cell_storage/">cell_storage</a></td>
 <td>0..1 <br/> <a href="../Boolean/">Boolean</a></td>
 <td>TRUE if cells were cryo-preserved between isolation and further processing</td>
-<td>direct</td>
+<td><a href="../CellProcessing/">CellProcessing</a></td>
 </tr>
 <tr>
 <td><a href="../cell_quality/">cell_quality</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td>Relative amount of viable cells after preparation and (if applicable) thawing</td>
-<td>direct</td>
+<td><a href="../CellProcessing/">CellProcessing</a></td>
 </tr>
 <tr>
 <td><a href="../cell_isolation/">cell_isolation</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td>Description of the procedure used for marker-based isolation or enrich cells</td>
-<td>direct</td>
+<td><a href="../CellProcessing/">CellProcessing</a></td>
 </tr>
 <tr>
 <td><a href="../cell_processing_protocol/">cell_processing_protocol</a></td>
 <td>0..1 <br/> <a href="../String/">String</a></td>
 <td>Description of the methods applied to the sample including cell preparation/ ...</td>
-<td>direct</td>
+<td><a href="../CellProcessing/">CellProcessing</a></td>
 </tr>
 <tr>
 <td><a href="../type/">type</a></td>
@@ -418,18 +420,8 @@
 <pre><code class="language-yaml">name: CellIsolationProcessing
 from_schema: https://github.com/airr-knowledge/ak-schema
 is_a: SpecimenProcessing
-slots:
-- tissue_processing
-- cell_subset
-- cell_phenotype
-- cell_species
-- single_cell
-- cell_number
-- cells_per_reaction
-- cell_storage
-- cell_quality
-- cell_isolation
-- cell_processing_protocol
+mixins:
+- CellProcessing
 slot_usage:
   cell_subset:
     name: cell_subset
@@ -446,6 +438,8 @@ class_uri: OBI:00000512
 <pre><code class="language-yaml">name: CellIsolationProcessing
 from_schema: https://github.com/airr-knowledge/ak-schema
 is_a: SpecimenProcessing
+mixins:
+- CellProcessing
 slot_usage:
   cell_subset:
     name: cell_subset
@@ -467,7 +461,6 @@ attributes:
     alias: tissue_processing
     owner: CellIsolationProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: string
@@ -483,7 +476,6 @@ attributes:
     alias: cell_subset
     owner: CellIsolationProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: Cells
@@ -500,7 +492,6 @@ attributes:
     alias: cell_phenotype
     owner: CellIsolationProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: string
@@ -521,7 +512,6 @@ attributes:
     alias: cell_species
     owner: CellIsolationProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: TaxonomicSpecies
@@ -537,7 +527,6 @@ attributes:
     alias: single_cell
     owner: CellIsolationProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: boolean
@@ -553,7 +542,6 @@ attributes:
     alias: cell_number
     owner: CellIsolationProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: integer
@@ -569,7 +557,6 @@ attributes:
     alias: cells_per_reaction
     owner: CellIsolationProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: integer
@@ -585,7 +572,6 @@ attributes:
     alias: cell_storage
     owner: CellIsolationProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: boolean
@@ -602,7 +588,6 @@ attributes:
     alias: cell_quality
     owner: CellIsolationProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: string
@@ -619,7 +604,6 @@ attributes:
     alias: cell_isolation
     owner: CellIsolationProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: string
@@ -637,7 +621,6 @@ attributes:
     alias: cell_processing_protocol
     owner: CellIsolationProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: string

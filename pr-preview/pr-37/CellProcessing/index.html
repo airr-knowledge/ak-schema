@@ -207,6 +207,11 @@
       AIRRStandards &lt;|-- CellProcessing
         click AIRRStandards href "../AIRRStandards"
 
+
+      CellProcessing &lt;|-- CellIsolationProcessing
+        click CellIsolationProcessing href "../CellIsolationProcessing"
+
+
       CellProcessing : cell_isolation
 
       CellProcessing : cell_number
@@ -396,7 +401,6 @@ attributes:
     alias: tissue_processing
     owner: CellProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: string
@@ -412,7 +416,6 @@ attributes:
     alias: cell_subset
     owner: CellProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: CellSubsetOntology
@@ -429,7 +432,6 @@ attributes:
     alias: cell_phenotype
     owner: CellProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: string
@@ -450,7 +452,6 @@ attributes:
     alias: cell_species
     owner: CellProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: CellSpeciesOntology
@@ -466,7 +467,6 @@ attributes:
     alias: single_cell
     owner: CellProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: boolean
@@ -482,7 +482,6 @@ attributes:
     alias: cell_number
     owner: CellProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: integer
@@ -498,7 +497,6 @@ attributes:
     alias: cells_per_reaction
     owner: CellProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: integer
@@ -514,7 +512,6 @@ attributes:
     alias: cell_storage
     owner: CellProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: boolean
@@ -531,7 +528,6 @@ attributes:
     alias: cell_quality
     owner: CellProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: string
@@ -548,7 +544,6 @@ attributes:
     alias: cell_isolation
     owner: CellProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: string
@@ -566,7 +561,6 @@ attributes:
     alias: cell_processing_protocol
     owner: CellProcessing
     domain_of:
-    - CellIsolationProcessing
     - CellProcessing
     - SampleProcessing
     range: string
