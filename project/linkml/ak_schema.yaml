@@ -6918,18 +6918,8 @@ classes:
     name: CellIsolationProcessing
     from_schema: https://github.com/airr-knowledge/ak-schema
     is_a: SpecimenProcessing
-    slots:
-    - tissue_processing
-    - cell_subset
-    - cell_phenotype
-    - cell_species
-    - single_cell
-    - cell_number
-    - cells_per_reaction
-    - cell_storage
-    - cell_quality
-    - cell_isolation
-    - cell_processing_protocol
+    mixins:
+    - CellProcessing
     slot_usage:
       cell_subset:
         name: cell_subset
@@ -8630,4 +8620,10 @@ classes:
         range: LifeEvent
         multivalued: true
         inlined: true
+      specimen_processing:
+        name: specimen_processing
+        from_schema: https://github.com/airr-knowledge/ak-schema
+        range: SpecimenProcessing
+        multivalued: true
+        inlined_as_list: true
 source_file: src/ak_schema/schema/ak_top.yaml

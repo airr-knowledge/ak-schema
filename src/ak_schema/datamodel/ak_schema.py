@@ -1,5 +1,5 @@
 # Auto generated from ak_schema.yaml by pythongen.py version: 0.0.1
-# Generation date: 2026-12-19T01:25:50
+# Generation date: 2026-12-24T19:34:12
 # Schema: ak-schema
 #
 # id: https://github.com/airr-knowledge/ak-schema
@@ -1767,10 +1767,10 @@ class CellIsolationProcessing(SpecimenProcessing):
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.CellIsolationProcessing
 
     akc_id: Union[str, CellIsolationProcessingAkcId] = None
-    tissue_processing: Optional[str] = None
     cell_subset: Optional[Union[str, CellsTermId]] = None
-    cell_phenotype: Optional[str] = None
     cell_species: Optional[Union[str, TaxonomicSpeciesTermId]] = None
+    tissue_processing: Optional[str] = None
+    cell_phenotype: Optional[str] = None
     single_cell: Optional[Union[bool, Bool]] = None
     cell_number: Optional[int] = None
     cells_per_reaction: Optional[int] = None
@@ -1785,17 +1785,17 @@ class CellIsolationProcessing(SpecimenProcessing):
         if not isinstance(self.akc_id, CellIsolationProcessingAkcId):
             self.akc_id = CellIsolationProcessingAkcId(self.akc_id)
 
-        if self.tissue_processing is not None and not isinstance(self.tissue_processing, str):
-            self.tissue_processing = str(self.tissue_processing)
-
         if self.cell_subset is not None and not isinstance(self.cell_subset, CellsTermId):
             self.cell_subset = CellsTermId(self.cell_subset)
 
-        if self.cell_phenotype is not None and not isinstance(self.cell_phenotype, str):
-            self.cell_phenotype = str(self.cell_phenotype)
-
         if self.cell_species is not None and not isinstance(self.cell_species, TaxonomicSpeciesTermId):
             self.cell_species = TaxonomicSpeciesTermId(self.cell_species)
+
+        if self.tissue_processing is not None and not isinstance(self.tissue_processing, str):
+            self.tissue_processing = str(self.tissue_processing)
+
+        if self.cell_phenotype is not None and not isinstance(self.cell_phenotype, str):
+            self.cell_phenotype = str(self.cell_phenotype)
 
         if self.single_cell is not None and not isinstance(self.single_cell, Bool):
             self.single_cell = Bool(self.single_cell)
@@ -7622,9 +7622,9 @@ class QueryExperiment(QueryAPI):
     participant: Optional[Union[dict, Participant]] = None
     investigation: Optional[Union[dict, Investigation]] = None
     life_events: Optional[Union[Dict[Union[str, LifeEventAkcId], Union[dict, LifeEvent]], List[Union[dict, LifeEvent]]]] = empty_dict()
+    specimen_processing: Optional[Union[Dict[Union[str, SpecimenProcessingAkcId], Union[dict, SpecimenProcessing]], List[Union[dict, SpecimenProcessing]]]] = empty_dict()
     name: Optional[str] = None
     description: Optional[str] = None
-    specimen_processing: Optional[Union[Union[str, SpecimenProcessingAkcId], List[Union[str, SpecimenProcessingAkcId]]]] = empty_list()
     type: Optional[str] = None
     assay_type: Optional[Union[str, "AssayTypeOntology"]] = None
     has_specified_output: Optional[Union[str, AKDataItemAkcId]] = None
@@ -7650,15 +7650,13 @@ class QueryExperiment(QueryAPI):
 
         self._normalize_inlined_as_dict(slot_name="life_events", slot_type=LifeEvent, key_name="akc_id", keyed=True)
 
+        self._normalize_inlined_as_list(slot_name="specimen_processing", slot_type=SpecimenProcessing, key_name="akc_id", keyed=True)
+
         if self.name is not None and not isinstance(self.name, str):
             self.name = str(self.name)
 
         if self.description is not None and not isinstance(self.description, str):
             self.description = str(self.description)
-
-        if not isinstance(self.specimen_processing, list):
-            self.specimen_processing = [self.specimen_processing] if self.specimen_processing is not None else []
-        self.specimen_processing = [v if isinstance(v, SpecimenProcessingAkcId) else SpecimenProcessingAkcId(v) for v in self.specimen_processing]
 
         self.type = str(self.class_name)
 
@@ -10786,6 +10784,9 @@ slots.queryExperiment__investigation = Slot(uri=AK_SCHEMA.investigation, name="q
 
 slots.queryExperiment__life_events = Slot(uri=AK_SCHEMA.life_events, name="queryExperiment__life_events", curie=AK_SCHEMA.curie('life_events'),
                    model_uri=AK_SCHEMA.queryExperiment__life_events, domain=None, range=Optional[Union[Dict[Union[str, LifeEventAkcId], Union[dict, LifeEvent]], List[Union[dict, LifeEvent]]]])
+
+slots.queryExperiment__specimen_processing = Slot(uri=AK_SCHEMA.specimen_processing, name="queryExperiment__specimen_processing", curie=AK_SCHEMA.curie('specimen_processing'),
+                   model_uri=AK_SCHEMA.queryExperiment__specimen_processing, domain=None, range=Optional[Union[Dict[Union[str, SpecimenProcessingAkcId], Union[dict, SpecimenProcessing]], List[Union[dict, SpecimenProcessing]]]])
 
 slots.BiomedicalInvestigations_parent = Slot(uri=AK_SCHEMA.parent, name="BiomedicalInvestigations_parent", curie=AK_SCHEMA.curie('parent'),
                    model_uri=AK_SCHEMA.BiomedicalInvestigations_parent, domain=BiomedicalInvestigations, range=Optional[Union[Union[str, BiomedicalInvestigationsTermId], List[Union[str, BiomedicalInvestigationsTermId]]]])

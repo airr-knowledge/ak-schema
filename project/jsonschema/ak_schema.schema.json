@@ -13963,9 +13963,18 @@
                     ]
                 },
                 "specimen_processing": {
-                    "description": "A series of zero or more specimen processing steps that precede an assay",
                     "items": {
-                        "type": "string"
+                        "anyOf": [
+                            {
+                                "$ref": "#/$defs/SpecimenProcessing"
+                            },
+                            {
+                                "$ref": "#/$defs/CellIsolationProcessing"
+                            },
+                            {
+                                "$ref": "#/$defs/LibraryPreparationProcessing"
+                            }
+                        ]
                     },
                     "type": [
                         "array",
@@ -14114,9 +14123,18 @@
                     ]
                 },
                 "specimen_processing": {
-                    "description": "A series of zero or more specimen processing steps that precede an assay",
                     "items": {
-                        "type": "string"
+                        "anyOf": [
+                            {
+                                "$ref": "#/$defs/SpecimenProcessing"
+                            },
+                            {
+                                "$ref": "#/$defs/CellIsolationProcessing"
+                            },
+                            {
+                                "$ref": "#/$defs/LibraryPreparationProcessing"
+                            }
+                        ]
                     },
                     "type": [
                         "array",

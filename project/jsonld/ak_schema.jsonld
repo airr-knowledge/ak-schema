@@ -8357,7 +8357,6 @@
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/tissue_processing",
       "owner": "SampleProcessing",
       "domain_of": [
-        "CellIsolationProcessing",
         "CellProcessing",
         "SampleProcessing"
       ],
@@ -8379,7 +8378,6 @@
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/cell_subset",
       "owner": "SampleProcessing",
       "domain_of": [
-        "CellIsolationProcessing",
         "CellProcessing",
         "SampleProcessing"
       ],
@@ -8401,7 +8399,6 @@
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/cell_phenotype",
       "owner": "SampleProcessing",
       "domain_of": [
-        "CellIsolationProcessing",
         "CellProcessing",
         "SampleProcessing"
       ],
@@ -8423,7 +8420,6 @@
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/cell_species",
       "owner": "SampleProcessing",
       "domain_of": [
-        "CellIsolationProcessing",
         "CellProcessing",
         "SampleProcessing"
       ],
@@ -8445,7 +8441,6 @@
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/single_cell",
       "owner": "SampleProcessing",
       "domain_of": [
-        "CellIsolationProcessing",
         "CellProcessing",
         "SampleProcessing"
       ],
@@ -8467,7 +8462,6 @@
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/cell_number",
       "owner": "SampleProcessing",
       "domain_of": [
-        "CellIsolationProcessing",
         "CellProcessing",
         "SampleProcessing"
       ],
@@ -8489,7 +8483,6 @@
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/cells_per_reaction",
       "owner": "SampleProcessing",
       "domain_of": [
-        "CellIsolationProcessing",
         "CellProcessing",
         "SampleProcessing"
       ],
@@ -8511,7 +8504,6 @@
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/cell_storage",
       "owner": "SampleProcessing",
       "domain_of": [
-        "CellIsolationProcessing",
         "CellProcessing",
         "SampleProcessing"
       ],
@@ -8533,7 +8525,6 @@
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/cell_quality",
       "owner": "SampleProcessing",
       "domain_of": [
-        "CellIsolationProcessing",
         "CellProcessing",
         "SampleProcessing"
       ],
@@ -8555,7 +8546,6 @@
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/cell_isolation",
       "owner": "SampleProcessing",
       "domain_of": [
-        "CellIsolationProcessing",
         "CellProcessing",
         "SampleProcessing"
       ],
@@ -8577,7 +8567,6 @@
       "slot_uri": "https://github.com/airr-knowledge/ak-schema/cell_processing_protocol",
       "owner": "SampleProcessing",
       "domain_of": [
-        "CellIsolationProcessing",
         "CellProcessing",
         "SampleProcessing"
       ],
@@ -14261,6 +14250,21 @@
       "@type": "SlotDefinition"
     },
     {
+      "name": "queryExperiment__specimen_processing",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/specimen_processing",
+      "alias": "specimen_processing",
+      "owner": "QueryExperiment",
+      "domain_of": [
+        "QueryExperiment"
+      ],
+      "range": "SpecimenProcessing",
+      "multivalued": true,
+      "inlined": true,
+      "inlined_as_list": true,
+      "@type": "SlotDefinition"
+    },
+    {
       "name": "BiomedicalInvestigations_parent",
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/parent",
       "description": "parent term ID for ontology term",
@@ -16499,16 +16503,19 @@
         "OBI:00000512"
       ],
       "is_a": "SpecimenProcessing",
+      "mixins": [
+        "CellProcessing"
+      ],
       "slots": [
         "akc_id",
         "name",
         "description",
         "type",
         "specimen",
-        "tissue_processing",
         "CellIsolationProcessing_cell_subset",
-        "cell_phenotype",
         "CellIsolationProcessing_cell_species",
+        "tissue_processing",
+        "cell_phenotype",
         "single_cell",
         "cell_number",
         "cells_per_reaction",
@@ -19586,10 +19593,10 @@
         "queryExperiment__participant",
         "queryExperiment__investigation",
         "queryExperiment__life_events",
+        "queryExperiment__specimen_processing",
         "akc_id",
         "name",
         "description",
-        "specimen_processing",
         "type",
         "assay_type",
         "has_specified_output",
@@ -19628,6 +19635,14 @@
           "multivalued": true,
           "inlined": true,
           "@type": "SlotDefinition"
+        },
+        {
+          "name": "specimen_processing",
+          "from_schema": "https://github.com/airr-knowledge/ak-schema",
+          "range": "SpecimenProcessing",
+          "multivalued": true,
+          "inlined_as_list": true,
+          "@type": "SlotDefinition"
         }
       ],
       "class_uri": "https://github.com/airr-knowledge/ak-schema/QueryExperiment",
@@ -19636,9 +19651,9 @@
   ],
   "metamodel_version": "1.7.0",
   "source_file": "ak_schema.yaml",
-  "source_file_date": "2026-12-19T01:25:44",
-  "source_file_size": 253867,
-  "generation_date": "2026-12-19T01:25:46",
+  "source_file_date": "2026-12-24T19:34:05",
+  "source_file_size": 253872,
+  "generation_date": "2026-12-24T19:34:07",
   "@type": "SchemaDefinition",
   "@context": [
     "project/jsonld/ak_schema.context.jsonld",
