@@ -8209,60 +8209,40 @@
         },
         "GeolocationOntology": {
             "description": "",
-            "enum": [
-                "Italy",
-                "Sierra Leone",
-                "United Kingdom",
-                "Russia",
-                "Germany",
-                "England",
-                "Southwest Asia",
-                "Mali",
-                "India",
-                "West Africa",
-                "Austria",
-                "Chile",
-                "China",
-                "Africa",
-                "South America",
-                "Colombia",
-                "contiguous United States of America",
-                "South Africa",
-                "Mexico",
-                "Sweden",
-                "Cambodia",
-                "Democratic Republic of the Congo",
-                "Guinea",
-                "Kenya",
-                "Tanzania",
-                "Viet Nam",
-                "Malawi",
-                "Gabon",
-                "Angola",
-                "Brazil",
-                "Australia",
-                "Turkey",
-                "Venezuela",
-                "Singapore",
-                "Nigeria",
-                "Japan",
-                "Haiti",
-                "Uganda",
-                "Indonesia",
-                "Nicaragua",
-                "The Netherlands",
-                "Czech Republic",
-                "Republic of Congo",
-                "Switzerland",
-                "Saudi Arabia",
-                "Europe",
-                "Israel",
-                "Thailand",
-                "South Korea",
-                "Poland"
-            ],
             "title": "GeolocationOntology",
             "type": "string"
+        },
+        "Geolocations": {
+            "additionalProperties": false,
+            "description": "",
+            "properties": {
+                "parent": {
+                    "description": "parent term ID for ontology term",
+                    "items": {
+                        "$ref": "#/$defs/GeolocationOntology"
+                    },
+                    "type": [
+                        "array",
+                        "null"
+                    ]
+                },
+                "term_id": {
+                    "description": "ontology term ID",
+                    "type": "string"
+                },
+                "term_label": {
+                    "description": "ontology term descriptive label",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "required": [
+                "term_id"
+            ],
+            "title": "Geolocations",
+            "type": "object"
         },
         "GermlineSet": {
             "additionalProperties": false,
@@ -9756,8 +9736,11 @@
                     "description": "The material relevant to an immune exposure"
                 },
                 "geolocation": {
-                    "$ref": "#/$defs/GeolocationOntology",
-                    "description": "The geolocation of a participant at birth"
+                    "description": "The geolocation of a participant at birth",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 },
                 "life_event_type": {
                     "$ref": "#/$defs/LifeEventProcessOntology",
@@ -9869,8 +9852,11 @@
                     "description": "The material relevant to an immune exposure"
                 },
                 "geolocation": {
-                    "$ref": "#/$defs/GeolocationOntology",
-                    "description": "The geolocation of a participant at birth"
+                    "description": "The geolocation of a participant at birth",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 },
                 "life_event_type": {
                     "$ref": "#/$defs/LifeEventProcessOntology",
@@ -11258,8 +11244,11 @@
                     ]
                 },
                 "geolocation": {
-                    "$ref": "#/$defs/GeolocationOntology",
-                    "description": "The geolocation of a participant at birth"
+                    "description": "The geolocation of a participant at birth",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 },
                 "life_event_type": {
                     "$ref": "#/$defs/LifeEventProcessOntology",
@@ -11351,8 +11340,11 @@
                     ]
                 },
                 "geolocation": {
-                    "$ref": "#/$defs/GeolocationOntology",
-                    "description": "The geolocation of a participant at birth"
+                    "description": "The geolocation of a participant at birth",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 },
                 "life_event_type": {
                     "$ref": "#/$defs/LifeEventProcessOntology",
@@ -13522,8 +13514,11 @@
                     ]
                 },
                 "geolocation": {
-                    "$ref": "#/$defs/GeolocationOntology",
-                    "description": "The geolocation of a participant at birth"
+                    "description": "The geolocation of a participant at birth",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 },
                 "life_events": {
                     "description": "The life events for a participant",
@@ -13639,8 +13634,11 @@
                     ]
                 },
                 "geolocation": {
-                    "$ref": "#/$defs/GeolocationOntology",
-                    "description": "The geolocation of a participant at birth"
+                    "description": "The geolocation of a participant at birth",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 },
                 "life_events": {
                     "description": "The life events for a participant",
@@ -16804,8 +16802,11 @@
                     ]
                 },
                 "geolocation": {
-                    "$ref": "#/$defs/GeolocationOntology",
-                    "description": "The geolocation of a participant at birth"
+                    "description": "The geolocation of a participant at birth",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 },
                 "life_event_type": {
                     "$ref": "#/$defs/LifeEventProcessOntology",
@@ -16892,8 +16893,11 @@
                     ]
                 },
                 "geolocation": {
-                    "$ref": "#/$defs/GeolocationOntology",
-                    "description": "The geolocation of a participant at birth"
+                    "description": "The geolocation of a participant at birth",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 },
                 "life_event_type": {
                     "$ref": "#/$defs/LifeEventProcessOntology",

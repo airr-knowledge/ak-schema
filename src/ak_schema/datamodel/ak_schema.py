@@ -1,5 +1,5 @@
 # Auto generated from ak_schema.yaml by pythongen.py version: 0.0.1
-# Generation date: 2026-12-24T19:34:12
+# Generation date: 2026-12-29T20:15:42
 # Schema: ak-schema
 #
 # id: https://github.com/airr-knowledge/ak-schema
@@ -281,6 +281,10 @@ class UberAnatomyTermId(OntologyTableTermId):
 
 
 class UnitsTermId(OntologyTableTermId):
+    pass
+
+
+class GeolocationsTermId(OntologyTableTermId):
     pass
 
 
@@ -1089,6 +1093,27 @@ class Units(OntologyTable):
 
 
 @dataclass(repr=False)
+class Geolocations(OntologyTable):
+    _inherited_slots: ClassVar[List[str]] = []
+
+    class_class_uri: ClassVar[URIRef] = AK_SCHEMA["Geolocations"]
+    class_class_curie: ClassVar[str] = "ak_schema:Geolocations"
+    class_name: ClassVar[str] = "Geolocations"
+    class_model_uri: ClassVar[URIRef] = AK_SCHEMA.Geolocations
+
+    term_id: Union[str, GeolocationsTermId] = None
+    parent: Optional[Union[Union[str, "GeolocationOntology"], List[Union[str, "GeolocationOntology"]]]] = empty_list()
+
+    def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
+        if self._is_empty(self.term_id):
+            self.MissingRequiredField("term_id")
+        if not isinstance(self.term_id, GeolocationsTermId):
+            self.term_id = GeolocationsTermId(self.term_id)
+
+        super().__post_init__(**kwargs)
+
+
+@dataclass(repr=False)
 class AIRRKnowledgeCommons(YAMLRoot):
     """
     A container for instances of multiple classes.
@@ -1436,7 +1461,7 @@ class Participant(NamedThing):
     age_event: Optional[str] = None
     race: Optional[str] = None
     ethnicity: Optional[str] = None
-    geolocation: Optional[Union[str, "GeolocationOntology"]] = None
+    geolocation: Optional[Union[str, GeolocationsTermId]] = None
     strain: Optional[Union[str, "StrainEnum"]] = None
     life_events: Optional[Union[Union[str, LifeEventAkcId], List[Union[str, LifeEventAkcId]]]] = empty_list()
     genotype_set: Optional[Union[str, AIRRGenotypeDataAkcId]] = None
@@ -1474,8 +1499,8 @@ class Participant(NamedThing):
         if self.ethnicity is not None and not isinstance(self.ethnicity, str):
             self.ethnicity = str(self.ethnicity)
 
-        if self.geolocation is not None and not isinstance(self.geolocation, GeolocationOntology):
-            self.geolocation = GeolocationOntology(self.geolocation)
+        if self.geolocation is not None and not isinstance(self.geolocation, GeolocationsTermId):
+            self.geolocation = GeolocationsTermId(self.geolocation)
 
         if self.strain is not None and not isinstance(self.strain, StrainEnum):
             self.strain = StrainEnum(self.strain)
@@ -1535,7 +1560,7 @@ class LifeEvent(Process):
     participant: Optional[Union[str, ParticipantAkcId]] = None
     study_event: Optional[Union[str, StudyEventAkcId]] = None
     life_event_type: Optional[Union[str, "LifeEventProcessOntology"]] = None
-    geolocation: Optional[Union[str, "GeolocationOntology"]] = None
+    geolocation: Optional[Union[str, GeolocationsTermId]] = None
     t0_event: Optional[Union[str, LifeEventAkcId]] = None
     start: Optional[Decimal] = None
     duration: Optional[Decimal] = None
@@ -1555,8 +1580,8 @@ class LifeEvent(Process):
         if self.study_event is not None and not isinstance(self.study_event, StudyEventAkcId):
             self.study_event = StudyEventAkcId(self.study_event)
 
-        if self.geolocation is not None and not isinstance(self.geolocation, GeolocationOntology):
-            self.geolocation = GeolocationOntology(self.geolocation)
+        if self.geolocation is not None and not isinstance(self.geolocation, GeolocationsTermId):
+            self.geolocation = GeolocationsTermId(self.geolocation)
 
         if self.t0_event is not None and not isinstance(self.t0_event, LifeEventAkcId):
             self.t0_event = LifeEventAkcId(self.t0_event)
@@ -7719,6 +7744,12 @@ class UnitOntology(EnumDefinitionImpl):
         name="UnitOntology",
     )
 
+class GeolocationOntology(EnumDefinitionImpl):
+
+    _defn = EnumDefinition(
+        name="GeolocationOntology",
+    )
+
 class RaceOntology(EnumDefinitionImpl):
 
     Asian = PermissibleValue(
@@ -7848,180 +7879,6 @@ class EthnicityOntology(EnumDefinitionImpl):
             PermissibleValue(text="SE Asian"))
         setattr(cls, "Unknown Ethnicity",
             PermissibleValue(text="Unknown Ethnicity"))
-
-class GeolocationOntology(EnumDefinitionImpl):
-
-    Italy = PermissibleValue(
-        text="Italy",
-        meaning=GAZ["00002650"])
-    Russia = PermissibleValue(
-        text="Russia",
-        meaning=GAZ["00002721"])
-    Germany = PermissibleValue(
-        text="Germany",
-        meaning=GAZ["00002646"])
-    England = PermissibleValue(
-        text="England",
-        meaning=GAZ["00002641"])
-    Mali = PermissibleValue(
-        text="Mali",
-        meaning=GAZ["00000584"])
-    India = PermissibleValue(
-        text="India",
-        meaning=GAZ["00002839"])
-    Austria = PermissibleValue(
-        text="Austria",
-        meaning=GAZ["00002942"])
-    Chile = PermissibleValue(
-        text="Chile",
-        meaning=GAZ["00002825"])
-    China = PermissibleValue(
-        text="China",
-        meaning=GAZ["00002845"])
-    Africa = PermissibleValue(
-        text="Africa",
-        meaning=GAZ["00000457"])
-    Colombia = PermissibleValue(
-        text="Colombia",
-        meaning=GAZ["00002929"])
-    Mexico = PermissibleValue(
-        text="Mexico",
-        meaning=GAZ["00002852"])
-    Sweden = PermissibleValue(
-        text="Sweden",
-        meaning=GAZ["00002729"])
-    Cambodia = PermissibleValue(
-        text="Cambodia",
-        meaning=GAZ["00006888"])
-    Guinea = PermissibleValue(
-        text="Guinea",
-        meaning=GAZ["00000909"])
-    Kenya = PermissibleValue(
-        text="Kenya",
-        meaning=GAZ["00001101"])
-    Tanzania = PermissibleValue(
-        text="Tanzania",
-        meaning=GAZ["00001103"])
-    Malawi = PermissibleValue(
-        text="Malawi",
-        meaning=GAZ["00001105"])
-    Gabon = PermissibleValue(
-        text="Gabon",
-        meaning=GAZ["00001092"])
-    Angola = PermissibleValue(
-        text="Angola",
-        meaning=GAZ["00001095"])
-    Brazil = PermissibleValue(
-        text="Brazil",
-        meaning=GAZ["00002828"])
-    Australia = PermissibleValue(
-        text="Australia",
-        meaning=GAZ["00000463"])
-    Turkey = PermissibleValue(
-        text="Turkey",
-        meaning=GAZ["00000558"])
-    Venezuela = PermissibleValue(
-        text="Venezuela",
-        meaning=GAZ["00002931"])
-    Singapore = PermissibleValue(
-        text="Singapore",
-        meaning=GAZ["00003923"])
-    Nigeria = PermissibleValue(
-        text="Nigeria",
-        meaning=GAZ["00000912"])
-    Japan = PermissibleValue(
-        text="Japan",
-        meaning=GAZ["00002747"])
-    Haiti = PermissibleValue(
-        text="Haiti",
-        meaning=GAZ["00003953"])
-    Uganda = PermissibleValue(
-        text="Uganda",
-        meaning=GAZ["00001102"])
-    Indonesia = PermissibleValue(
-        text="Indonesia",
-        meaning=GAZ["00003727"])
-    Nicaragua = PermissibleValue(
-        text="Nicaragua",
-        meaning=GAZ["00002978"])
-    Switzerland = PermissibleValue(
-        text="Switzerland",
-        meaning=GAZ["00002941"])
-    Europe = PermissibleValue(
-        text="Europe",
-        meaning=GAZ["00000464"])
-    Israel = PermissibleValue(
-        text="Israel",
-        meaning=GAZ["00002476"])
-    Thailand = PermissibleValue(
-        text="Thailand",
-        meaning=GAZ["00003744"])
-    Poland = PermissibleValue(
-        text="Poland",
-        meaning=GAZ["00002939"])
-
-    _defn = EnumDefinition(
-        name="GeolocationOntology",
-    )
-
-    @classmethod
-    def _addvals(cls):
-        setattr(cls, "Sierra Leone",
-            PermissibleValue(
-                text="Sierra Leone",
-                meaning=GAZ["00000914"]))
-        setattr(cls, "United Kingdom",
-            PermissibleValue(
-                text="United Kingdom",
-                meaning=GAZ["00002637"]))
-        setattr(cls, "Southwest Asia",
-            PermissibleValue(
-                text="Southwest Asia",
-                meaning=GAZ["00002464"]))
-        setattr(cls, "West Africa",
-            PermissibleValue(
-                text="West Africa",
-                meaning=GAZ["00000554"]))
-        setattr(cls, "South America",
-            PermissibleValue(
-                text="South America",
-                meaning=GAZ["00000459"]))
-        setattr(cls, "contiguous United States of America",
-            PermissibleValue(
-                text="contiguous United States of America",
-                meaning=GAZ["00003937"]))
-        setattr(cls, "South Africa",
-            PermissibleValue(
-                text="South Africa",
-                meaning=GAZ["00000553"]))
-        setattr(cls, "Democratic Republic of the Congo",
-            PermissibleValue(
-                text="Democratic Republic of the Congo",
-                meaning=GAZ["00001086"]))
-        setattr(cls, "Viet Nam",
-            PermissibleValue(
-                text="Viet Nam",
-                meaning=GAZ["00003756"]))
-        setattr(cls, "The Netherlands",
-            PermissibleValue(
-                text="The Netherlands",
-                meaning=GAZ["00002946"]))
-        setattr(cls, "Czech Republic",
-            PermissibleValue(
-                text="Czech Republic",
-                meaning=GAZ["00002954"]))
-        setattr(cls, "Republic of Congo",
-            PermissibleValue(
-                text="Republic of Congo",
-                meaning=GAZ["00001088"]))
-        setattr(cls, "Saudi Arabia",
-            PermissibleValue(
-                text="Saudi Arabia",
-                meaning=GAZ["00005279"]))
-        setattr(cls, "South Korea",
-            PermissibleValue(
-                text="South Korea",
-                meaning=GAZ["00002802"]))
 
 class StrainEnum(EnumDefinitionImpl):
 
@@ -8767,7 +8624,7 @@ slots.age = Slot(uri=AK_SCHEMA.age, name="age", curie=AK_SCHEMA.curie('age'),
                    model_uri=AK_SCHEMA.age, domain=None, range=Optional[str])
 
 slots.geolocation = Slot(uri=RO['0001025'], name="geolocation", curie=RO.curie('0001025'),
-                   model_uri=AK_SCHEMA.geolocation, domain=None, range=Optional[Union[str, "GeolocationOntology"]])
+                   model_uri=AK_SCHEMA.geolocation, domain=None, range=Optional[Union[str, GeolocationsTermId]])
 
 slots.strain = Slot(uri=AK_SCHEMA.strain, name="strain", curie=AK_SCHEMA.curie('strain'),
                    model_uri=AK_SCHEMA.strain, domain=None, range=Optional[Union[str, "StrainEnum"]])
@@ -10811,6 +10668,9 @@ slots.UberAnatomy_parent = Slot(uri=AK_SCHEMA.parent, name="UberAnatomy_parent",
 
 slots.Units_parent = Slot(uri=AK_SCHEMA.parent, name="Units_parent", curie=AK_SCHEMA.curie('parent'),
                    model_uri=AK_SCHEMA.Units_parent, domain=Units, range=Optional[Union[Union[str, UnitsTermId], List[Union[str, UnitsTermId]]]])
+
+slots.Geolocations_parent = Slot(uri=AK_SCHEMA.parent, name="Geolocations_parent", curie=AK_SCHEMA.curie('parent'),
+                   model_uri=AK_SCHEMA.Geolocations_parent, domain=Geolocations, range=Optional[Union[Union[str, "GeolocationOntology"], List[Union[str, "GeolocationOntology"]]]])
 
 slots.Participant_species = Slot(uri=AK_SCHEMA.species, name="Participant_species", curie=AK_SCHEMA.curie('species'),
                    model_uri=AK_SCHEMA.Participant_species, domain=Participant, range=Optional[Union[str, TaxonomicSpeciesTermId]])

@@ -47,6 +47,9 @@
 -- # Class: "Units" Description: ""
 --     * Slot: term_id Description: ontology term ID
 --     * Slot: term_label Description: ontology term descriptive label
+-- # Class: "Geolocations" Description: ""
+--     * Slot: term_id Description: ontology term ID
+--     * Slot: term_label Description: ontology term descriptive label
 -- # Class: "Investigation" Description: "A scientific investigation."
 --     * Slot: investigation_type Description: Type of study design
 --     * Slot: archival_id Description: Identifier for external archival resource for the investigation, e.g., BioProject
@@ -1728,6 +1731,9 @@
 -- # Class: "Units_parent" Description: ""
 --     * Slot: Units_term_id Description: Autocreated FK slot
 --     * Slot: parent_term_id Description: parent term ID for ontology term
+-- # Class: "Geolocations_parent" Description: ""
+--     * Slot: Geolocations_term_id Description: Autocreated FK slot
+--     * Slot: parent Description: parent term ID for ontology term
 -- # Class: "Investigation_participants" Description: ""
 --     * Slot: Investigation_akc_id Description: Autocreated FK slot
 --     * Slot: participants_akc_id Description: The participants involved with the investigation
@@ -1973,6 +1979,11 @@ CREATE TABLE "UberAnatomy" (
 	PRIMARY KEY (term_id)
 );
 CREATE TABLE "Units" (
+	term_id TEXT NOT NULL, 
+	term_label TEXT, 
+	PRIMARY KEY (term_id)
+);
+CREATE TABLE "Geolocations" (
 	term_id TEXT NOT NULL, 
 	term_label TEXT, 
 	PRIMARY KEY (term_id)
@@ -3288,6 +3299,12 @@ CREATE TABLE "Units_parent" (
 	FOREIGN KEY("Units_term_id") REFERENCES "Units" (term_id), 
 	FOREIGN KEY(parent_term_id) REFERENCES "Units" (term_id)
 );
+CREATE TABLE "Geolocations_parent" (
+	"Geolocations_term_id" TEXT, 
+	parent VARCHAR, 
+	PRIMARY KEY ("Geolocations_term_id", parent), 
+	FOREIGN KEY("Geolocations_term_id") REFERENCES "Geolocations" (term_id)
+);
 CREATE TABLE "Reference_sources" (
 	"Reference_source_uri" TEXT, 
 	sources TEXT, 
@@ -3989,7 +4006,7 @@ CREATE TABLE "Participant" (
 	age_event TEXT, 
 	race TEXT, 
 	ethnicity TEXT, 
-	geolocation VARCHAR(35), 
+	geolocation TEXT, 
 	strain VARCHAR(20), 
 	genotype_set TEXT, 
 	name TEXT, 
@@ -4000,6 +4017,7 @@ CREATE TABLE "Participant" (
 	FOREIGN KEY(species) REFERENCES "TaxonomicSpecies" (term_id), 
 	FOREIGN KEY(sex) REFERENCES "PhenotypeAndTraits" (term_id), 
 	FOREIGN KEY(age_unit) REFERENCES "Units" (term_id), 
+	FOREIGN KEY(geolocation) REFERENCES "Geolocations" (term_id), 
 	FOREIGN KEY(genotype_set) REFERENCES "AIRRGenotypeData" (akc_id)
 );
 CREATE TABLE "Diagnosis" (
@@ -4044,7 +4062,7 @@ CREATE TABLE "LifeEvent" (
 	participant TEXT, 
 	study_event TEXT, 
 	life_event_type VARCHAR, 
-	geolocation VARCHAR(35), 
+	geolocation TEXT, 
 	t0_event TEXT, 
 	start INTEGER, 
 	duration INTEGER, 
@@ -4055,6 +4073,7 @@ CREATE TABLE "LifeEvent" (
 	PRIMARY KEY (akc_id), 
 	FOREIGN KEY(participant) REFERENCES "Participant" (akc_id), 
 	FOREIGN KEY(study_event) REFERENCES "StudyEvent" (akc_id), 
+	FOREIGN KEY(geolocation) REFERENCES "Geolocations" (term_id), 
 	FOREIGN KEY(t0_event) REFERENCES "LifeEvent" (akc_id)
 );
 CREATE TABLE "DataProcessing" (
@@ -4132,7 +4151,7 @@ CREATE TABLE "ImmuneExposure" (
 	participant TEXT, 
 	study_event TEXT, 
 	life_event_type VARCHAR, 
-	geolocation VARCHAR(35), 
+	geolocation TEXT, 
 	t0_event TEXT, 
 	start INTEGER, 
 	duration INTEGER, 
@@ -4144,6 +4163,7 @@ CREATE TABLE "ImmuneExposure" (
 	FOREIGN KEY(disease) REFERENCES "Diseases" (term_id), 
 	FOREIGN KEY(participant) REFERENCES "Participant" (akc_id), 
 	FOREIGN KEY(study_event) REFERENCES "StudyEvent" (akc_id), 
+	FOREIGN KEY(geolocation) REFERENCES "Geolocations" (term_id), 
 	FOREIGN KEY(t0_event) REFERENCES "LifeEvent" (akc_id)
 );
 CREATE TABLE "Assessment" (
@@ -4173,7 +4193,7 @@ CREATE TABLE "SpecimenCollection" (
 	participant TEXT, 
 	study_event TEXT, 
 	life_event_type VARCHAR, 
-	geolocation VARCHAR(35), 
+	geolocation TEXT, 
 	t0_event TEXT, 
 	start INTEGER, 
 	duration INTEGER, 
@@ -4184,6 +4204,7 @@ CREATE TABLE "SpecimenCollection" (
 	PRIMARY KEY (akc_id), 
 	FOREIGN KEY(participant) REFERENCES "Participant" (akc_id), 
 	FOREIGN KEY(study_event) REFERENCES "StudyEvent" (akc_id), 
+	FOREIGN KEY(geolocation) REFERENCES "Geolocations" (term_id), 
 	FOREIGN KEY(t0_event) REFERENCES "LifeEvent" (akc_id)
 );
 CREATE TABLE "Participant_life_events" (

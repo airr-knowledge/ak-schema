@@ -547,6 +547,20 @@
       }
     },
     {
+      "name": "GeolocationOntology",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/GeolocationOntology",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "reachable_from": {
+        "source_nodes": [
+          "GAZ:0000000"
+        ],
+        "relationship_types": [
+          "rdfs:subClassOf"
+        ],
+        "include_self": true
+      }
+    },
+    {
       "name": "RaceOntology",
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/RaceOntology",
       "from_schema": "https://github.com/airr-knowledge/ak-schema",
@@ -739,213 +753,6 @@
         },
         {
           "text": "White"
-        }
-      ]
-    },
-    {
-      "name": "GeolocationOntology",
-      "definition_uri": "https://github.com/airr-knowledge/ak-schema/GeolocationOntology",
-      "from_schema": "https://github.com/airr-knowledge/ak-schema",
-      "permissible_values": [
-        {
-          "text": "Italy",
-          "meaning": "GAZ:00002650"
-        },
-        {
-          "text": "Sierra Leone",
-          "meaning": "GAZ:00000914"
-        },
-        {
-          "text": "United Kingdom",
-          "meaning": "GAZ:00002637"
-        },
-        {
-          "text": "Russia",
-          "meaning": "GAZ:00002721"
-        },
-        {
-          "text": "Germany",
-          "meaning": "GAZ:00002646"
-        },
-        {
-          "text": "England",
-          "meaning": "GAZ:00002641"
-        },
-        {
-          "text": "Southwest Asia",
-          "meaning": "GAZ:00002464"
-        },
-        {
-          "text": "Mali",
-          "meaning": "GAZ:00000584"
-        },
-        {
-          "text": "India",
-          "meaning": "GAZ:00002839"
-        },
-        {
-          "text": "West Africa",
-          "meaning": "GAZ:00000554"
-        },
-        {
-          "text": "Austria",
-          "meaning": "GAZ:00002942"
-        },
-        {
-          "text": "Chile",
-          "meaning": "GAZ:00002825"
-        },
-        {
-          "text": "China",
-          "meaning": "GAZ:00002845"
-        },
-        {
-          "text": "Africa",
-          "meaning": "GAZ:00000457"
-        },
-        {
-          "text": "South America",
-          "meaning": "GAZ:00000459"
-        },
-        {
-          "text": "Colombia",
-          "meaning": "GAZ:00002929"
-        },
-        {
-          "text": "contiguous United States of America",
-          "meaning": "GAZ:00003937"
-        },
-        {
-          "text": "South Africa",
-          "meaning": "GAZ:00000553"
-        },
-        {
-          "text": "Mexico",
-          "meaning": "GAZ:00002852"
-        },
-        {
-          "text": "Sweden",
-          "meaning": "GAZ:00002729"
-        },
-        {
-          "text": "Cambodia",
-          "meaning": "GAZ:00006888"
-        },
-        {
-          "text": "Democratic Republic of the Congo",
-          "meaning": "GAZ:00001086"
-        },
-        {
-          "text": "Guinea",
-          "meaning": "GAZ:00000909"
-        },
-        {
-          "text": "Kenya",
-          "meaning": "GAZ:00001101"
-        },
-        {
-          "text": "Tanzania",
-          "meaning": "GAZ:00001103"
-        },
-        {
-          "text": "Viet Nam",
-          "meaning": "GAZ:00003756"
-        },
-        {
-          "text": "Malawi",
-          "meaning": "GAZ:00001105"
-        },
-        {
-          "text": "Gabon",
-          "meaning": "GAZ:00001092"
-        },
-        {
-          "text": "Angola",
-          "meaning": "GAZ:00001095"
-        },
-        {
-          "text": "Brazil",
-          "meaning": "GAZ:00002828"
-        },
-        {
-          "text": "Australia",
-          "meaning": "GAZ:00000463"
-        },
-        {
-          "text": "Turkey",
-          "meaning": "GAZ:00000558"
-        },
-        {
-          "text": "Venezuela",
-          "meaning": "GAZ:00002931"
-        },
-        {
-          "text": "Singapore",
-          "meaning": "GAZ:00003923"
-        },
-        {
-          "text": "Nigeria",
-          "meaning": "GAZ:00000912"
-        },
-        {
-          "text": "Japan",
-          "meaning": "GAZ:00002747"
-        },
-        {
-          "text": "Haiti",
-          "meaning": "GAZ:00003953"
-        },
-        {
-          "text": "Uganda",
-          "meaning": "GAZ:00001102"
-        },
-        {
-          "text": "Indonesia",
-          "meaning": "GAZ:00003727"
-        },
-        {
-          "text": "Nicaragua",
-          "meaning": "GAZ:00002978"
-        },
-        {
-          "text": "The Netherlands",
-          "meaning": "GAZ:00002946"
-        },
-        {
-          "text": "Czech Republic",
-          "meaning": "GAZ:00002954"
-        },
-        {
-          "text": "Republic of Congo",
-          "meaning": "GAZ:00001088"
-        },
-        {
-          "text": "Switzerland",
-          "meaning": "GAZ:00002941"
-        },
-        {
-          "text": "Saudi Arabia",
-          "meaning": "GAZ:00005279"
-        },
-        {
-          "text": "Europe",
-          "meaning": "GAZ:00000464"
-        },
-        {
-          "text": "Israel",
-          "meaning": "GAZ:00002476"
-        },
-        {
-          "text": "Thailand",
-          "meaning": "GAZ:00003744"
-        },
-        {
-          "text": "South Korea",
-          "meaning": "GAZ:00002802"
-        },
-        {
-          "text": "Poland",
-          "meaning": "GAZ:00002939"
         }
       ]
     },
@@ -2487,7 +2294,7 @@
         "Participant",
         "LifeEvent"
       ],
-      "range": "GeolocationOntology",
+      "range": "Geolocations",
       "@type": "SlotDefinition"
     },
     {
@@ -14417,6 +14224,25 @@
       "@type": "SlotDefinition"
     },
     {
+      "name": "Geolocations_parent",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/parent",
+      "description": "parent term ID for ontology term",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "parent",
+      "domain": "Geolocations",
+      "slot_uri": "https://github.com/airr-knowledge/ak-schema/parent",
+      "alias": "parent",
+      "owner": "Geolocations",
+      "domain_of": [
+        "Geolocations"
+      ],
+      "is_usage_slot": true,
+      "usage_slot_name": "parent",
+      "range": "GeolocationOntology",
+      "multivalued": true,
+      "@type": "SlotDefinition"
+    },
+    {
       "name": "Participant_species",
       "definition_uri": "https://github.com/airr-knowledge/ak-schema/species",
       "annotations": {
@@ -15766,6 +15592,20 @@
       ],
       "slot_usage": {},
       "class_uri": "https://github.com/airr-knowledge/ak-schema/Units",
+      "@type": "ClassDefinition"
+    },
+    {
+      "name": "Geolocations",
+      "definition_uri": "https://github.com/airr-knowledge/ak-schema/Geolocations",
+      "from_schema": "https://github.com/airr-knowledge/ak-schema",
+      "is_a": "OntologyTable",
+      "slots": [
+        "term_id",
+        "term_label",
+        "Geolocations_parent"
+      ],
+      "slot_usage": {},
+      "class_uri": "https://github.com/airr-knowledge/ak-schema/Geolocations",
       "@type": "ClassDefinition"
     },
     {
@@ -19651,9 +19491,9 @@
   ],
   "metamodel_version": "1.7.0",
   "source_file": "ak_schema.yaml",
-  "source_file_date": "2026-12-24T19:34:05",
-  "source_file_size": 253872,
-  "generation_date": "2026-12-24T19:34:07",
+  "source_file_date": "2026-12-29T20:15:35",
+  "source_file_size": 250620,
+  "generation_date": "2026-12-29T20:15:37",
   "@type": "SchemaDefinition",
   "@context": [
     "project/jsonld/ak_schema.context.jsonld",
