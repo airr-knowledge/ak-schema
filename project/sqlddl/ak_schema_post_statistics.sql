@@ -13,27 +13,7 @@
 --   total number of unique chains for each type
 --   total number of unique assays/investigations/participants/specimens
 
-DELETE FROM "SummaryStatistics";
-
--- We insert blank records as placeholders
-
--- all
-INSERT INTO "SummaryStatistics" (id, receptor_key) VALUES (0, 'alpha-beta');
-INSERT INTO "SummaryStatistics" (id, receptor_key) VALUES (1, 'gamma-delta');
-INSERT INTO "SummaryStatistics" (id, receptor_key) VALUES (2, 'heavy-kappa');
-INSERT INTO "SummaryStatistics" (id, receptor_key) VALUES (3, 'heavy-lambda');
-
--- human
-INSERT INTO "SummaryStatistics" (id, host_species, receptor_key) VALUES (10, 'NCBITAXON:9606', 'alpha-beta');
-INSERT INTO "SummaryStatistics" (id, host_species, receptor_key) VALUES (11, 'NCBITAXON:9606', 'gamma-delta');
-INSERT INTO "SummaryStatistics" (id, host_species, receptor_key) VALUES (12, 'NCBITAXON:9606', 'heavy-kappa');
-INSERT INTO "SummaryStatistics" (id, host_species, receptor_key) VALUES (13, 'NCBITAXON:9606', 'heavy-lambda');
-
--- mouse
-INSERT INTO "SummaryStatistics" (id, host_species, receptor_key) VALUES (20, 'NCBITAXON:10090', 'alpha-beta');
-INSERT INTO "SummaryStatistics" (id, host_species, receptor_key) VALUES (21, 'NCBITAXON:10090', 'gamma-delta');
-INSERT INTO "SummaryStatistics" (id, host_species, receptor_key) VALUES (22, 'NCBITAXON:10090', 'heavy-kappa');
-INSERT INTO "SummaryStatistics" (id, host_species, receptor_key) VALUES (23, 'NCBITAXON:10090', 'heavy-lambda');
+-- The table and blank placeholder entries are created with the DB
 
 -- update with the actual calculations
 
