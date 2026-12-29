@@ -231,8 +231,8 @@
 
 
 
-    LifeEvent --&gt; "0..1" GeolocationOntology : geolocation
-    click GeolocationOntology href "../GeolocationOntology"
+    LifeEvent --&gt; "0..1" Geolocations : geolocation
+    click Geolocations href "../Geolocations"
 
 
       LifeEvent : life_event_type
@@ -335,7 +335,7 @@
 </tr>
 <tr>
 <td><a href="../geolocation/">geolocation</a></td>
-<td>0..1 <br/> <a href="../GeolocationOntology/">GeolocationOntology</a></td>
+<td>0..1 <br/> <a href="../Geolocations/">Geolocations</a></td>
 <td>The geolocation of a participant at birth</td>
 <td>direct</td>
 </tr>
@@ -553,7 +553,7 @@ attributes:
     domain_of:
     - Participant
     - LifeEvent
-    range: GeolocationOntology
+    range: Geolocations
   t0_event:
     name: t0_event
     description: The T0 event used to specify the time of this life event

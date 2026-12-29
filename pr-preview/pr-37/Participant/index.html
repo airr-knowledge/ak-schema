@@ -248,8 +248,8 @@
 
 
 
-    Participant --&gt; "0..1" GeolocationOntology : geolocation
-    click GeolocationOntology href "../GeolocationOntology"
+    Participant --&gt; "0..1" Geolocations : geolocation
+    click Geolocations href "../Geolocations"
 
 
       Participant : life_events
@@ -380,7 +380,7 @@
 </tr>
 <tr>
 <td><a href="../geolocation/">geolocation</a></td>
-<td>0..1 <br/> <a href="../GeolocationOntology/">GeolocationOntology</a></td>
+<td>0..1 <br/> <a href="../Geolocations/">Geolocations</a></td>
 <td>The geolocation of a participant at birth</td>
 <td>direct</td>
 </tr>
@@ -704,7 +704,7 @@ attributes:
     domain_of:
     - Participant
     - LifeEvent
-    range: GeolocationOntology
+    range: Geolocations
   strain:
     name: strain
     description: The strain of the participant (non-human study participants)
