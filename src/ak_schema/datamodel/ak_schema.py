@@ -1,5 +1,5 @@
 # Auto generated from ak_schema.yaml by pythongen.py version: 0.0.1
-# Generation date: 2026-12-29T20:15:42
+# Generation date: 2026-12-30T18:20:25
 # Schema: ak-schema
 #
 # id: https://github.com/airr-knowledge/ak-schema
@@ -1562,8 +1562,8 @@ class LifeEvent(Process):
     life_event_type: Optional[Union[str, "LifeEventProcessOntology"]] = None
     geolocation: Optional[Union[str, GeolocationsTermId]] = None
     t0_event: Optional[Union[str, LifeEventAkcId]] = None
-    start: Optional[Decimal] = None
-    duration: Optional[Decimal] = None
+    start: Optional[float] = None
+    duration: Optional[float] = None
     time_unit: Optional[str] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
@@ -1586,11 +1586,11 @@ class LifeEvent(Process):
         if self.t0_event is not None and not isinstance(self.t0_event, LifeEventAkcId):
             self.t0_event = LifeEventAkcId(self.t0_event)
 
-        if self.start is not None and not isinstance(self.start, Decimal):
-            self.start = Decimal(self.start)
+        if self.start is not None and not isinstance(self.start, float):
+            self.start = float(self.start)
 
-        if self.duration is not None and not isinstance(self.duration, Decimal):
-            self.duration = Decimal(self.duration)
+        if self.duration is not None and not isinstance(self.duration, float):
+            self.duration = float(self.duration)
 
         if self.time_unit is not None and not isinstance(self.time_unit, str):
             self.time_unit = str(self.time_unit)
@@ -1665,7 +1665,7 @@ class Assessment(Process):
     life_event: Optional[Union[str, LifeEventAkcId]] = None
     assessment_type: Optional[str] = None
     target_entity_type: Optional[str] = None
-    measurement_value: Optional[Decimal] = None
+    measurement_value: Optional[float] = None
     measurement_unit: Optional[Union[str, "MeasurementUnitOntology"]] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
@@ -1683,8 +1683,8 @@ class Assessment(Process):
         if self.target_entity_type is not None and not isinstance(self.target_entity_type, str):
             self.target_entity_type = str(self.target_entity_type)
 
-        if self.measurement_value is not None and not isinstance(self.measurement_value, Decimal):
-            self.measurement_value = Decimal(self.measurement_value)
+        if self.measurement_value is not None and not isinstance(self.measurement_value, float):
+            self.measurement_value = float(self.measurement_value)
 
         super().__post_init__(**kwargs)
 
@@ -2105,12 +2105,12 @@ class MeasurementDatum(DataItem):
     class_name: ClassVar[str] = "MeasurementDatum"
     class_model_uri: ClassVar[URIRef] = AK_SCHEMA.MeasurementDatum
 
-    measurement_value: Optional[Decimal] = None
+    measurement_value: Optional[float] = None
     measurement_unit: Optional[Union[str, "MeasurementUnitOntology"]] = None
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
-        if self.measurement_value is not None and not isinstance(self.measurement_value, Decimal):
-            self.measurement_value = Decimal(self.measurement_value)
+        if self.measurement_value is not None and not isinstance(self.measurement_value, float):
+            self.measurement_value = float(self.measurement_value)
 
         super().__post_init__(**kwargs)
 
@@ -3279,13 +3279,13 @@ class Antigen(AKObject):
 
     akc_id: Union[str, AntigenAkcId] = None
     source_molecule: Optional[str] = None
-    source_molecule_iri: Optional[str] = None
+    source_molecule_label: Optional[str] = None
     parent_molecule: Optional[str] = None
-    parent_molecule_iri: Optional[str] = None
-    source_species: Optional[str] = None
-    source_species_iri: Optional[Union[str, TaxonomicSpeciesTermId]] = None
-    source_organism: Optional[str] = None
-    source_organism_iri: Optional[Union[str, TaxonomicSpeciesTermId]] = None
+    parent_molecule_label: Optional[str] = None
+    source_species: Optional[Union[str, TaxonomicSpeciesTermId]] = None
+    source_species_label: Optional[str] = None
+    source_organism: Optional[Union[str, TaxonomicSpeciesTermId]] = None
+    source_organism_label: Optional[str] = None
     epitopes: Optional[Union[Union[str, EpitopeAkcId], List[Union[str, EpitopeAkcId]]]] = empty_list()
 
     def __post_init__(self, *_: List[str], **kwargs: Dict[str, Any]):
@@ -3297,26 +3297,26 @@ class Antigen(AKObject):
         if self.source_molecule is not None and not isinstance(self.source_molecule, str):
             self.source_molecule = str(self.source_molecule)
 
-        if self.source_molecule_iri is not None and not isinstance(self.source_molecule_iri, str):
-            self.source_molecule_iri = str(self.source_molecule_iri)
+        if self.source_molecule_label is not None and not isinstance(self.source_molecule_label, str):
+            self.source_molecule_label = str(self.source_molecule_label)
 
         if self.parent_molecule is not None and not isinstance(self.parent_molecule, str):
             self.parent_molecule = str(self.parent_molecule)
 
-        if self.parent_molecule_iri is not None and not isinstance(self.parent_molecule_iri, str):
-            self.parent_molecule_iri = str(self.parent_molecule_iri)
+        if self.parent_molecule_label is not None and not isinstance(self.parent_molecule_label, str):
+            self.parent_molecule_label = str(self.parent_molecule_label)
 
-        if self.source_species is not None and not isinstance(self.source_species, str):
-            self.source_species = str(self.source_species)
+        if self.source_species is not None and not isinstance(self.source_species, TaxonomicSpeciesTermId):
+            self.source_species = TaxonomicSpeciesTermId(self.source_species)
 
-        if self.source_species_iri is not None and not isinstance(self.source_species_iri, TaxonomicSpeciesTermId):
-            self.source_species_iri = TaxonomicSpeciesTermId(self.source_species_iri)
+        if self.source_species_label is not None and not isinstance(self.source_species_label, str):
+            self.source_species_label = str(self.source_species_label)
 
-        if self.source_organism is not None and not isinstance(self.source_organism, str):
-            self.source_organism = str(self.source_organism)
+        if self.source_organism is not None and not isinstance(self.source_organism, TaxonomicSpeciesTermId):
+            self.source_organism = TaxonomicSpeciesTermId(self.source_organism)
 
-        if self.source_organism_iri is not None and not isinstance(self.source_organism_iri, TaxonomicSpeciesTermId):
-            self.source_organism_iri = TaxonomicSpeciesTermId(self.source_organism_iri)
+        if self.source_organism_label is not None and not isinstance(self.source_organism_label, str):
+            self.source_organism_label = str(self.source_organism_label)
 
         if not isinstance(self.epitopes, list):
             self.epitopes = [self.epitopes] if self.epitopes is not None else []
@@ -8651,10 +8651,10 @@ slots.t0_event = Slot(uri=AK_SCHEMA.t0_event, name="t0_event", curie=AK_SCHEMA.c
                    model_uri=AK_SCHEMA.t0_event, domain=None, range=Optional[Union[str, LifeEventAkcId]])
 
 slots.start = Slot(uri=AK_SCHEMA.start, name="start", curie=AK_SCHEMA.curie('start'),
-                   model_uri=AK_SCHEMA.start, domain=None, range=Optional[Decimal])
+                   model_uri=AK_SCHEMA.start, domain=None, range=Optional[float])
 
 slots.duration = Slot(uri=AK_SCHEMA.duration, name="duration", curie=AK_SCHEMA.curie('duration'),
-                   model_uri=AK_SCHEMA.duration, domain=None, range=Optional[Decimal])
+                   model_uri=AK_SCHEMA.duration, domain=None, range=Optional[float])
 
 slots.time_unit = Slot(uri=AK_SCHEMA.time_unit, name="time_unit", curie=AK_SCHEMA.curie('time_unit'),
                    model_uri=AK_SCHEMA.time_unit, domain=None, range=Optional[str])
@@ -8705,7 +8705,7 @@ slots.sequence_files = Slot(uri=AK_SCHEMA.sequence_files, name="sequence_files",
                    model_uri=AK_SCHEMA.sequence_files, domain=None, range=Optional[Union[str, AIRRSequencingDataAkcId]])
 
 slots.measurement_value = Slot(uri=AK_SCHEMA.measurement_value, name="measurement_value", curie=AK_SCHEMA.curie('measurement_value'),
-                   model_uri=AK_SCHEMA.measurement_value, domain=None, range=Optional[Decimal])
+                   model_uri=AK_SCHEMA.measurement_value, domain=None, range=Optional[float])
 
 slots.measurement_unit = Slot(uri=AK_SCHEMA.measurement_unit, name="measurement_unit", curie=AK_SCHEMA.curie('measurement_unit'),
                    model_uri=AK_SCHEMA.measurement_unit, domain=None, range=Optional[Union[str, "MeasurementUnitOntology"]])
@@ -8824,29 +8824,29 @@ slots.hk_bcr = Slot(uri=AK_SCHEMA.hk_bcr, name="hk_bcr", curie=AK_SCHEMA.curie('
 slots.hl_bcr = Slot(uri=AK_SCHEMA.hl_bcr, name="hl_bcr", curie=AK_SCHEMA.curie('hl_bcr'),
                    model_uri=AK_SCHEMA.hl_bcr, domain=None, range=Optional[Union[str, HeavyLambdaBCRAkcId]])
 
+slots.source_molecule_label = Slot(uri=AK_SCHEMA.source_molecule_label, name="source_molecule_label", curie=AK_SCHEMA.curie('source_molecule_label'),
+                   model_uri=AK_SCHEMA.source_molecule_label, domain=None, range=Optional[str])
+
 slots.source_molecule = Slot(uri=AK_SCHEMA.source_molecule, name="source_molecule", curie=AK_SCHEMA.curie('source_molecule'),
                    model_uri=AK_SCHEMA.source_molecule, domain=None, range=Optional[str])
 
-slots.source_molecule_iri = Slot(uri=AK_SCHEMA.source_molecule_iri, name="source_molecule_iri", curie=AK_SCHEMA.curie('source_molecule_iri'),
-                   model_uri=AK_SCHEMA.source_molecule_iri, domain=None, range=Optional[str])
+slots.parent_molecule_label = Slot(uri=AK_SCHEMA.parent_molecule_label, name="parent_molecule_label", curie=AK_SCHEMA.curie('parent_molecule_label'),
+                   model_uri=AK_SCHEMA.parent_molecule_label, domain=None, range=Optional[str])
 
 slots.parent_molecule = Slot(uri=AK_SCHEMA.parent_molecule, name="parent_molecule", curie=AK_SCHEMA.curie('parent_molecule'),
                    model_uri=AK_SCHEMA.parent_molecule, domain=None, range=Optional[str])
 
-slots.parent_molecule_iri = Slot(uri=AK_SCHEMA.parent_molecule_iri, name="parent_molecule_iri", curie=AK_SCHEMA.curie('parent_molecule_iri'),
-                   model_uri=AK_SCHEMA.parent_molecule_iri, domain=None, range=Optional[str])
+slots.source_organism_label = Slot(uri=AK_SCHEMA.source_organism_label, name="source_organism_label", curie=AK_SCHEMA.curie('source_organism_label'),
+                   model_uri=AK_SCHEMA.source_organism_label, domain=None, range=Optional[str])
 
 slots.source_organism = Slot(uri=AK_SCHEMA.source_organism, name="source_organism", curie=AK_SCHEMA.curie('source_organism'),
-                   model_uri=AK_SCHEMA.source_organism, domain=None, range=Optional[str])
+                   model_uri=AK_SCHEMA.source_organism, domain=None, range=Optional[Union[str, TaxonomicSpeciesTermId]])
 
-slots.source_organism_iri = Slot(uri=AK_SCHEMA.source_organism_iri, name="source_organism_iri", curie=AK_SCHEMA.curie('source_organism_iri'),
-                   model_uri=AK_SCHEMA.source_organism_iri, domain=None, range=Optional[Union[str, TaxonomicSpeciesTermId]])
+slots.source_species_label = Slot(uri=AK_SCHEMA.source_species_label, name="source_species_label", curie=AK_SCHEMA.curie('source_species_label'),
+                   model_uri=AK_SCHEMA.source_species_label, domain=None, range=Optional[str])
 
 slots.source_species = Slot(uri=AK_SCHEMA.source_species, name="source_species", curie=AK_SCHEMA.curie('source_species'),
-                   model_uri=AK_SCHEMA.source_species, domain=None, range=Optional[str])
-
-slots.source_species_iri = Slot(uri=AK_SCHEMA.source_species_iri, name="source_species_iri", curie=AK_SCHEMA.curie('source_species_iri'),
-                   model_uri=AK_SCHEMA.source_species_iri, domain=None, range=Optional[Union[str, TaxonomicSpeciesTermId]])
+                   model_uri=AK_SCHEMA.source_species, domain=None, range=Optional[Union[str, TaxonomicSpeciesTermId]])
 
 slots.antibody = Slot(uri=AK_SCHEMA.antibody, name="antibody", curie=AK_SCHEMA.curie('antibody'),
                    model_uri=AK_SCHEMA.antibody, domain=None, range=Optional[Union[str, BCellReceptorAkcId]])

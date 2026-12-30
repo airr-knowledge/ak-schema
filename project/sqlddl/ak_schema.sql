@@ -656,14 +656,14 @@
 --     * Slot: epitope_ref Description: CURIE identifiers for external epitope records
 --     * Slot: akc_id Description: A unique identifier for a thing in the AKC.
 -- # Class: "Antigen" Description: ""
---     * Slot: source_molecule Description: The exact protein or other molecule that this antigen represents (e.g., the exact mutated protein)
---     * Slot: source_molecule_iri Description: The IRI for the source_molecule
---     * Slot: parent_molecule Description: The parent group of the protein or other molecule that this antigen represents, that the source_molecule was derived from
---     * Slot: parent_molecule_iri Description: The IRI for the parent_molecule
---     * Slot: source_species Description: The name of the species that the source molecule comes from
---     * Slot: source_species_iri Description: The IRI for the source_species
---     * Slot: source_organism Description: The name of the organism that the source molecule comes from (e.g., a specific strain)
---     * Slot: source_organism_iri Description: The IRI for the source_organism
+--     * Slot: source_molecule Description: The CURIE for the source_molecule
+--     * Slot: source_molecule_label Description: The exact protein or other molecule that this antigen represents (e.g., the exact mutated protein)
+--     * Slot: parent_molecule Description: The CURIE for the parent_molecule
+--     * Slot: parent_molecule_label Description: The parent group of the protein or other molecule that this antigen represents, that the source_molecule was derived from
+--     * Slot: source_species Description: The CURIE for the source_species
+--     * Slot: source_species_label Description: The name of the species that the source molecule comes from
+--     * Slot: source_organism Description: The CURIE for the source_organism
+--     * Slot: source_organism_label Description: The name of the organism that the source molecule comes from (e.g., a specific strain)
 --     * Slot: akc_id Description: A unique identifier for a thing in the AKC.
 -- # Class: "MajorHistocompatibilityComplex" Description: ""
 --     * Slot: mhc_ref Description: MHC Restriction Ontology term id
@@ -2010,7 +2010,7 @@ CREATE TABLE "DataItem" (
 );
 CREATE TABLE "MeasurementDatum" (
 	id INTEGER NOT NULL, 
-	measurement_value INTEGER, 
+	measurement_value FLOAT, 
 	measurement_unit VARCHAR, 
 	PRIMARY KEY (id)
 );
@@ -2932,17 +2932,17 @@ CREATE TABLE "HeavyLambdaBCR" (
 );
 CREATE TABLE "Antigen" (
 	source_molecule TEXT, 
-	source_molecule_iri TEXT, 
+	source_molecule_label TEXT, 
 	parent_molecule TEXT, 
-	parent_molecule_iri TEXT, 
+	parent_molecule_label TEXT, 
 	source_species TEXT, 
-	source_species_iri TEXT, 
+	source_species_label TEXT, 
 	source_organism TEXT, 
-	source_organism_iri TEXT, 
+	source_organism_label TEXT, 
 	akc_id TEXT NOT NULL, 
 	PRIMARY KEY (akc_id), 
-	FOREIGN KEY(source_species_iri) REFERENCES "TaxonomicSpecies" (term_id), 
-	FOREIGN KEY(source_organism_iri) REFERENCES "TaxonomicSpecies" (term_id)
+	FOREIGN KEY(source_species) REFERENCES "TaxonomicSpecies" (term_id), 
+	FOREIGN KEY(source_organism) REFERENCES "TaxonomicSpecies" (term_id)
 );
 CREATE TABLE "MajorHistocompatibilityComplex" (
 	mhc_ref TEXT, 
@@ -4064,8 +4064,8 @@ CREATE TABLE "LifeEvent" (
 	life_event_type VARCHAR, 
 	geolocation TEXT, 
 	t0_event TEXT, 
-	start INTEGER, 
-	duration INTEGER, 
+	start FLOAT, 
+	duration FLOAT, 
 	time_unit TEXT, 
 	name TEXT, 
 	description TEXT, 
@@ -4153,8 +4153,8 @@ CREATE TABLE "ImmuneExposure" (
 	life_event_type VARCHAR, 
 	geolocation TEXT, 
 	t0_event TEXT, 
-	start INTEGER, 
-	duration INTEGER, 
+	start FLOAT, 
+	duration FLOAT, 
 	time_unit TEXT, 
 	name TEXT, 
 	description TEXT, 
@@ -4170,7 +4170,7 @@ CREATE TABLE "Assessment" (
 	life_event TEXT, 
 	assessment_type TEXT, 
 	target_entity_type TEXT, 
-	measurement_value INTEGER, 
+	measurement_value FLOAT, 
 	measurement_unit VARCHAR, 
 	name TEXT, 
 	description TEXT, 
@@ -4195,8 +4195,8 @@ CREATE TABLE "SpecimenCollection" (
 	life_event_type VARCHAR, 
 	geolocation TEXT, 
 	t0_event TEXT, 
-	start INTEGER, 
-	duration INTEGER, 
+	start FLOAT, 
+	duration FLOAT, 
 	time_unit TEXT, 
 	name TEXT, 
 	description TEXT, 
