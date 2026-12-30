@@ -246,10 +246,10 @@ slots:
     range: LifeEvent
   start:
     description: The start time of this life event, relative to the T0 event
-    range: decimal
+    range: float
   duration:
     description: The duration of this life event
-    range: decimal
+    range: float
   time_unit:
     description: The time unit used to measure the start and duration of this life event
     # TODO: time unit enum
