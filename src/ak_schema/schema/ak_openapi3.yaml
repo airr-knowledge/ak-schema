@@ -82,6 +82,10 @@ classes:
         range: LifeEvent
         multivalued: true
         inlined: true
+      specimen_processing:
+        range: SpecimenProcessing
+        multivalued: true
+        inlined_as_list: true
 
 #  QueryInvestigation:
 #    slots:

@@ -16,7 +16,27 @@ classes:
     slots:
       - chain_similarity_type
 
-
+  SummaryStatistics:
+    slots:
+      - host_species
+      - receptor_key
+      - num_of_complexes
+      - num_of_receptors
+      - num_of_paired_chains
+      - num_of_alpha_chains
+      - num_of_beta_chains
+      - num_of_gamma_chains
+      - num_of_delta_chains
+      - num_of_heavy_chains
+      - num_of_kappa_chains
+      - num_of_lambda_chains
+      - num_of_antigens
+      - num_of_epitopes
+      - num_of_epitope_antigens
+      - num_of_assays
+      - num_of_investigations
+      - num_of_participants
+      - num_of_specimens
 
 slots:
 
@@ -33,6 +53,70 @@ slots:
     slot_uri: rdf:type
     range: ChainSimilarityTypeEnum
 
+  host_species:
+    range: TaxonomicSpecies
+    
+  receptor_key:
+    description: Receptor type
+    range: ReceptorKeyEnum
+
+  num_of_complexes:
+    range: integer
+
+  num_of_receptors:
+    range: integer
+
+  num_of_paired_chains:
+    range: integer
+
+  num_of_alpha_chains:
+    range: integer
+
+  num_of_beta_chains:
+    range: integer
+
+  num_of_gamma_chains:
+    range: integer
+
+  num_of_delta_chains:
+    range: integer
+
+  num_of_heavy_chains:
+    range: integer
+
+  num_of_kappa_chains:
+    range: integer
+
+  num_of_lambda_chains:
+    range: integer
+
+  num_of_antigens:
+    range: integer
+
+  num_of_epitopes:
+    range: integer
+
+  num_of_epitope_antigens:
+    range: integer
+
+  num_of_assays:
+    range: integer
+
+  num_of_investigations:
+    range: integer
+
+  num_of_participants:
+    range: integer
+
+  num_of_humans:
+    range: integer
+
+  num_of_mice:
+    range: integer
+
+  num_of_specimens:
+    range: integer
+
 
 enums:
 
@@ -43,3 +127,11 @@ enums:
       cdr3_exact_match:
       cdr3_exact_aa_match:
       cdr3_exact_aa_and_vj_match:
+
+  ReceptorKeyEnum:
+    permissible_values:
+      alpha-beta:
+      gamma-delta:
+      heavy-kappa:
+      heavy-lambda:
+  
