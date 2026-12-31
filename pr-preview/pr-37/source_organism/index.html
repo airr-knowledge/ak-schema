@@ -324,7 +324,7 @@
 
 
 <h1 id="slot-source_organism">Slot: source_organism</h1>
-<p><em>The name of the organism that the source molecule comes from (e.g., a specific strain)</em></p>
+<p><em>The CURIE for the source_organism</em></p>
 <p>URI: <a href="https://github.com/airr-knowledge/ak-schema/source_organism">ak_schema:source_organism</a></p>
 <!-- no inheritance hierarchy -->
 
@@ -347,7 +347,7 @@
 </table>
 <h2 id="properties">Properties</h2>
 <ul>
-<li>Range: <a href="../String/">String</a></li>
+<li>Range: <a href="../TaxonomicSpecies/">TaxonomicSpecies</a></li>
 </ul>
 <h2 id="identifier-and-mapping-information">Identifier and Mapping Information</h2>
 <h3 id="schema-source">Schema Source</h3>
@@ -377,14 +377,13 @@
 <details>
 
 <pre><code class="language-yaml">name: source_organism
-description: The name of the organism that the source molecule comes from (e.g., a
-  specific strain)
+description: The CURIE for the source_organism
 from_schema: https://github.com/airr-knowledge/ak-schema
 rank: 1000
 alias: source_organism
 domain_of:
 - Antigen
-range: string
+range: TaxonomicSpecies
 
 </code></pre>
 

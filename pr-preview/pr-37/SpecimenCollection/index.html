@@ -338,13 +338,13 @@
 </tr>
 <tr>
 <td><a href="../start/">start</a></td>
-<td>0..1 <br/> <a href="../Decimal/">Decimal</a></td>
+<td>0..1 <br/> <a href="../Float/">Float</a></td>
 <td>The start time of this life event, relative to the T0 event</td>
 <td><a href="../LifeEvent/">LifeEvent</a></td>
 </tr>
 <tr>
 <td><a href="../duration/">duration</a></td>
-<td>0..1 <br/> <a href="../Decimal/">Decimal</a></td>
+<td>0..1 <br/> <a href="../Float/">Float</a></td>
 <td>The duration of this life event</td>
 <td><a href="../LifeEvent/">LifeEvent</a></td>
 </tr>
@@ -511,7 +511,7 @@ attributes:
     owner: SpecimenCollection
     domain_of:
     - LifeEvent
-    range: decimal
+    range: float
   duration:
     name: duration
     description: The duration of this life event
@@ -521,7 +521,7 @@ attributes:
     owner: SpecimenCollection
     domain_of:
     - LifeEvent
-    range: decimal
+    range: float
   time_unit:
     name: time_unit
     description: The time unit used to measure the start and duration of this life
